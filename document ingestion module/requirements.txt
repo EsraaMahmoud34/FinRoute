@@ -1,0 +1,9 @@
+docling
+docling-parse
+pypdfium2
+jsonschema
+Pillow
+torch
+transformers>=5.0.0
+openpyxl
+rapidfuzz>=3.0.0
