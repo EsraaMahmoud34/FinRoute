@@ -2,6 +2,11 @@
 
 Extracts structured FinRoute v4.2 JSON from Arabic and English financial PDFs (Docling + Arabic table RTL fixer + optional VLM figure enrichment + schema validation) and evaluates extraction accuracy against ground truth.
 
+The chunking stage exports BGE-M3 measured baseline chunks and bilingual contexts
+authored by Codex itself, without an external LLM API. See
+[Current contextual-retrieval experiment and outputs](document%20ingestion%20module/MASTER_EXPERIMENT.md).
+It does not implement embeddings or retrieval. Previous external-API experiments are historical artifacts.
+
 ## Project Structure
 
 ```text
