@@ -11,3 +11,4 @@ rapidfuzz>=3.0.0
 FlagEmbedding>=1.2.10
 torch>=2.0
 numpy
+qdrant-client>=1.13,<2

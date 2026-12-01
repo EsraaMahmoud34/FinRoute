@@ -1,0 +1,17 @@
+<document>
+{document_content}
+</document>
+
+Here is the chunk we want to situate within the whole document:
+
+<chunk>
+{chunk_content}
+</chunk>
+
+Provide a short, succinct context that situates this chunk within its source document to improve search retrieval.
+
+Return only the contextual description.
+
+Use the same language as the target chunk. Preserve relevant banking and legal terminology. Do not introduce unsupported information.
+
+Aim for approximately 50–100 tokens of generated context per chunk. This is a guideline, not a strict acceptance interval.

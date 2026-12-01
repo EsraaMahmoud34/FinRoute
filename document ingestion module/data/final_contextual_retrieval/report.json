@@ -1,0 +1,102 @@
+{
+  "documents": 31,
+  "baseline_chunks": 553,
+  "contextualized_chunks": 553,
+  "pending_chunks": 0,
+  "completed_batches": 328,
+  "total_batches": 328,
+  "issues": [],
+  "complete": true,
+  "original_fields_preserved": true,
+  "external_api_calls_for_codex_stage": 0,
+  "tokenizer": "local BGE-M3 SentencePiece without special tokens",
+  "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+  "semantic_accuracy": "Deterministic integrity checks do not establish factual entailment; source-review samples are provided.",
+  "context_token_measurement": "BGE-M3 local tokenizer; actual Codex session token usage is not exposed",
+  "context_token_distribution_bge": {
+    "min": 36,
+    "max": 95,
+    "mean": 65.00180831826401
+  },
+  "validation": {
+    "documents": 31,
+    "chunks": 553,
+    "sources_unchanged": true,
+    "exact_source_ranges": true,
+    "all_nonwhitespace_source_content_covered": true,
+    "ids_unique": true,
+    "ordering_valid": true,
+    "all_chunk_tokens_recomputed": true,
+    "maximum_chunk_tokens": 512,
+    "maximum_overlap_tokens": 64,
+    "category_documents": {
+      "banking laws": 9,
+      "Circulars": 8,
+      "Monetary Policy Committee": 10,
+      "Regulations Book": 4
+    },
+    "language_documents": {
+      "ar": 26,
+      "en": 5
+    }
+  },
+  "source_quality_warnings": [
+    {
+      "source": "Circulars/test_01.json",
+      "warning": "Corrupted or unreadable extraction was encountered during context generation. Original data was preserved; contexts avoid reconstructing missing text or numerical values.",
+      "affected_chunks": [
+        "test_01:00000000-00001968:eb4585fa9ed3",
+        "test_01:00001790-00003467:2a72fa570af6",
+        "test_01:00003182-00005409:1b7d08bafe13",
+        "test_01:00005191-00006678:7e2a056e60f8",
+        "test_01:00006499-00008567:aa2d75232619",
+        "test_01:00008285-00009943:8a5d5b7dbd3b",
+        "test_01:00009785-00011771:fcaaec2371ec",
+        "test_01:00011567-00013154:fec1a491c147",
+        "test_01:00012904-00014477:2e6179d92a48",
+        "test_01:00014269-00015971:9e236af06d54",
+        "test_01:00015763-00017207:698710ca8345",
+        "test_01:00017030-00018529:4eec90bafa2b",
+        "test_01:00018369-00019840:b6349f411c48",
+        "test_01:00019631-00021154:a3f7bafde98d",
+        "test_01:00020955-00022508:6f8efeb738ac",
+        "test_01:00022391-00024151:8684bf436ebf",
+        "test_01:00023893-00025443:6a34539a7148",
+        "test_01:00025281-00026551:79a2f49c54cd",
+        "test_01:00026425-00027402:ac05c9075904",
+        "test_01:00027290-00028264:06a61f04eb49",
+        "test_01:00028155-00029185:023996c2cbfc",
+        "test_01:00029062-00030053:be09f8880fff",
+        "test_01:00029926-00031146:77077b827dc2",
+        "test_01:00030966-00032732:5a8102d06970",
+        "test_01:00032524-00034092:72137b03abef",
+        "test_01:00033900-00034847:d8fb563c69fb"
+      ]
+    }
+  ],
+  "input_manifest": "C:\\finroute\\FinRoute\\document ingestion module\\data\\final_contextual_retrieval\\active_input_manifest.json",
+  "baseline_dataset": "C:\\finroute\\FinRoute\\document ingestion module\\data\\final_contextual_retrieval\\dataset_a.baseline.jsonl",
+  "contextualized_dataset": "C:\\finroute\\FinRoute\\document ingestion module\\data\\final_contextual_retrieval\\dataset_b.contextualized.jsonl",
+  "baseline_sha256": "8ab71b696cbbebaac9ea02f9ff92fa7ae3a407fe37a90ac3513132532c9ebc12",
+  "contextualized_sha256": "387d983b4d91cec6e42d946fcbd7ca0bc6f83408f303858cc96355d84c3cdd45",
+  "tests_passed": 31,
+  "scope_distribution": {
+    "window_fallback": 78,
+    "article": 229,
+    "chapter": 160,
+    "full_document": 86
+  },
+  "context_language_chunks": {
+    "ar": 529,
+    "en": 24
+  },
+  "context_generation": "Codex model inference, parallel independent agents; no external APIs, credentials or spending gates",
+  "previous_external_api_contexts_reused": 0,
+  "completed_codex_contexts": 553,
+  "pending_contexts": 0,
+  "resume_validation": {
+    "byte_identical_datasets": true,
+    "network_access_forbidden_during_test": true,
+    "new_semantic_generation_calls": 0
+  }
+}

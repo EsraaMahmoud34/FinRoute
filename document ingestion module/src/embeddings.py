@@ -14,8 +14,9 @@ Usage:
     emb = Embedder()                       # loads model once
     results = emb.encode(["النص هنا"])     # list of strings → EmbeddingResult list
 
-The module reads text from your FinRoute JSON files so the rest of the
-pipeline can call  embed_document(path)  and get everything in one shot.
+The module can also consume the stable JSONL chunk contract produced by
+``src.master`` / ``src.chunking``.  Use that path for retrieval indexing:
+chunk IDs, source text, and chunk metadata are retained unchanged.
 """
 
 from __future__ import annotations
@@ -54,6 +55,27 @@ class BlockEmbedding:
     block_index: int
     block_type: str
     text: str
+    dense: list[float]
+    sparse: dict[int, float] = field(default_factory=dict)
+    colbert: Optional[list[list[float]]] = None
+
+
+@dataclass
+class ChunkEmbedding:
+    """One stable chunk record paired with its BGE-M3 embeddings.
+
+    ``chunk_id`` is supplied by the chunking stage and must never be
+    regenerated here.  ``text`` is the string actually embedded (normally
+    ``contextualized_text`` when it exists); ``original_text`` remains the
+    authoritative source text returned to users.
+    """
+
+    document_id: str
+    chunk_id: str
+    language: str
+    text: str
+    original_text: str
+    metadata: dict
     dense: list[float]
     sparse: dict[int, float] = field(default_factory=dict)
     colbert: Optional[list[list[float]]] = None
@@ -143,6 +165,87 @@ class Embedder:
     def encode_single(self, text: str) -> EmbeddingResult:
         """Convenience: embed one string."""
         return self.encode([text])[0]
+
+    def embed_chunk_records(
+        self,
+        records: list[dict],
+        *,
+        text_field: str = "contextualized_text",
+    ) -> list[ChunkEmbedding]:
+        """Embed chunk records without changing their chunking identity.
+
+        The baseline chunk file contains ``original_text`` only.  A
+        contextualized chunk file additionally contains ``contextualized_text``.
+        We prefer the requested field when it is a non-empty string and fall
+        back to ``original_text`` so both files use the same ingestion route.
+        """
+        if not records:
+            return []
+
+        validated: list[tuple[dict, str]] = []
+        seen_ids: set[str] = set()
+        for row_number, record in enumerate(records, 1):
+            for field_name in ("document_id", "chunk_id", "language", "original_text", "metadata"):
+                if field_name not in record:
+                    raise ValueError(f"Chunk record {row_number}: missing {field_name}")
+            if not isinstance(record["document_id"], str) or not record["document_id"]:
+                raise ValueError(f"Chunk record {row_number}: invalid document_id")
+            if not isinstance(record["chunk_id"], str) or not record["chunk_id"]:
+                raise ValueError(f"Chunk record {row_number}: invalid chunk_id")
+            if record["chunk_id"] in seen_ids:
+                raise ValueError(f"Chunk record {row_number}: duplicate chunk_id {record['chunk_id']}")
+            seen_ids.add(record["chunk_id"])
+            if record["language"] not in {"ar", "en"}:
+                raise ValueError(f"Chunk record {row_number}: language must be 'ar' or 'en'")
+            if not isinstance(record["original_text"], str) or not record["original_text"].strip():
+                raise ValueError(f"Chunk record {row_number}: original_text must be non-empty")
+            if not isinstance(record["metadata"], dict):
+                raise ValueError(f"Chunk record {row_number}: metadata must be an object")
+
+            candidate = record.get(text_field)
+            text = candidate if isinstance(candidate, str) and candidate.strip() else record["original_text"]
+            validated.append((record, text))
+
+        encoded = self.encode([text for _, text in validated])
+        if len(encoded) != len(validated):
+            raise RuntimeError("Embedding model returned a different number of vectors than chunk records")
+
+        return [
+            ChunkEmbedding(
+                document_id=record["document_id"],
+                chunk_id=record["chunk_id"],
+                language=record["language"],
+                text=text,
+                original_text=record["original_text"],
+                metadata=record["metadata"],
+                dense=embedding.dense,
+                sparse=embedding.sparse,
+                colbert=embedding.colbert,
+            )
+            for (record, text), embedding in zip(validated, encoded)
+        ]
+
+    def embed_chunks_jsonl(
+        self,
+        chunks_path: str | Path,
+        *,
+        text_field: str = "contextualized_text",
+    ) -> list[ChunkEmbedding]:
+        """Load and embed a baseline or contextualized chunk JSONL file."""
+        chunks_path = Path(chunks_path)
+        records: list[dict] = []
+        with chunks_path.open("r", encoding="utf-8-sig") as stream:
+            for line_number, line in enumerate(stream, 1):
+                if not line.strip():
+                    continue
+                try:
+                    record = json.loads(line)
+                except json.JSONDecodeError as error:
+                    raise ValueError(f"Invalid JSON in {chunks_path} at line {line_number}") from error
+                if not isinstance(record, dict):
+                    raise ValueError(f"Chunk record at line {line_number} must be an object")
+                records.append(record)
+        return self.embed_chunk_records(records, text_field=text_field)
 
     # ── FinRoute JSON helpers ────────────────────────────────────────
 
