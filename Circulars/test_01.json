@@ -1,0 +1,7469 @@
+{
+  "schema_version": "4.2",
+  "document": {
+    "language": "unknown",
+    "doc_id": "test_01",
+    "title": "test_01",
+    "category": "Circulars"
+  },
+  "pages": [
+    {
+      "page_no": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "CallesSh Ic] Monthly Inflation Developments",
+          "bbox": [
+            2,
+            1,
+            22,
+            2
+          ],
+          "block_id": "p0001_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "CENTRAL BANK OF EGYPT",
+          "bbox": [
+            2,
+            3,
+            14,
+            4
+          ],
+          "block_id": "p0001_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Headline and Core Inflation:* August 2026",
+          "bbox": [
+            2,
+            4,
+            21,
+            5
+          ],
+          "block_id": "p0001_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "e Annual urban headline inflation slowed to 14.5 percent in August 2026 from 14.9 percent in July 2026.",
+          "bbox": [
+            2,
+            6,
+            49,
+            7
+          ],
+          "block_id": "p0001_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "This decline is mainly attributed to a softening in annual food inflation, which eased to 6.3 percent in",
+          "bbox": [
+            2,
+            7,
+            48,
+            8
+          ],
+          "block_id": "p0001_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "August 2026, compared to 8.0 percent in July 2026. Meanwhile, annual non-food inflation edged up to",
+          "bbox": [
+            2,
+            8,
+            48,
+            9
+          ],
+          "block_id": "p0001_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "19.5 percent in August 2026 from 19.1 percent in July 2026.",
+          "bbox": [
+            2,
+            9,
+            30,
+            10
+          ],
+          "block_id": "p0001_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "e Monthly urban headline inflation recorded 0.1 percent in August 2026, compared to 0.4 percent in August",
+          "bbox": [
+            2,
+            10,
+            51,
+            11
+          ],
+          "block_id": "p0001_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2025 and 0.0 percent in July 2026, as the decline in food prices partially offset higher non-food prices.",
+          "bbox": [
+            2,
+            11,
+            48,
+            12
+          ],
+          "block_id": "p0001_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Monthly food inflation recorded negative 1.1 percent, as both volatile and core food inflation declined for",
+          "bbox": [
+            2,
+            12,
+            50,
+            13
+          ],
+          "block_id": "p0001_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "the third consecutive month; while monthly non-food inflation rose to 0.7 percent.",
+          "bbox": [
+            2,
+            13,
+            39,
+            14
+          ],
+          "block_id": "p0001_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "e Annual core inflation recorded 14.9 percent in August 2026, up from 14.7 percent in July 2026, reflecting",
+          "bbox": [
+            2,
+            15,
+            51,
+            16
+          ],
+          "block_id": "p0001_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "modest price increases in both core-food and non-food items. Monthly core inflation also rose to 0.3",
+          "bbox": [
+            2,
+            16,
+            47,
+            16
+          ],
+          "block_id": "p0001_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "percent in August 2026, compared to 0.1 percent in August 2025 and 0.0 percent in July 2026. The increase",
+          "bbox": [
+            2,
+            17,
+            51,
+            17
+          ],
+          "block_id": "p0001_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "in monthly core inflation was mainly driven by an uptick in non-food inflation, alongside a marginal decline",
+          "bbox": [
+            2,
+            17,
+            51,
+            18
+          ],
+          "block_id": "p0001_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "in core food inflation.",
+          "bbox": [
+            2,
+            18,
+            12,
+            19
+          ],
+          "block_id": "p0001_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "e Annual rural headline inflation declined to 10.9 percent in August 2026 from 11.2 percent in July 2026.",
+          "bbox": [
+            2,
+            20,
+            50,
+            21
+          ],
+          "block_id": "p0001_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Similarly, annual nationwide headline inflation-a weighted average of both urban and rural CP! baskets-",
+          "bbox": [
+            2,
+            21,
+            50,
+            22
+          ],
+          "block_id": "p0001_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "declined to 12.7 in August 2026 from 13.0 percent in July 2026.",
+          "bbox": [
+            2,
+            22,
+            31,
+            23
+          ],
+          "block_id": "p0001_b019"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Figure 1. Headline and Core CPI Inflation",
+          "bbox": [
+            2,
+            24,
+            21,
+            25
+          ],
+          "block_id": "p0001_b020"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "a. Annual, in % b. Monthly, in %",
+          "bbox": [
+            2,
+            26,
+            17,
+            26
+          ],
+          "block_id": "p0001_b021"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "45",
+          "bbox": [
+            2,
+            27,
+            4,
+            27
+          ],
+          "block_id": "p0001_b022"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "4g @ Headline Inflation",
+          "bbox": [
+            2,
+            27,
+            13,
+            28
+          ],
+          "block_id": "p0001_b023"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "44 4 3 4 Core Inflation",
+          "bbox": [
+            2,
+            28,
+            12,
+            29
+          ],
+          "block_id": "p0001_b024"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Headline Inflation",
+          "bbox": [
+            2,
+            30,
+            10,
+            31
+          ],
+          "block_id": "p0001_b025"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "- Core Inflation",
+          "bbox": [
+            2,
+            32,
+            10,
+            32
+          ],
+          "block_id": "p0001_b026"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1",
+          "bbox": [
+            2,
+            33,
+            3,
+            34
+          ],
+          "block_id": "p0001_b027"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "t+ + a) a) a) a) wo wo wo",
+          "bbox": [
+            2,
+            34,
+            14,
+            35
+          ],
+          "block_id": "p0001_b028"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "oo > 2 > oo > 2 > oo",
+          "bbox": [
+            2,
+            35,
+            12,
+            36
+          ],
+          "block_id": "p0001_b029"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "a e) oO © a e) oO © a",
+          "bbox": [
+            2,
+            36,
+            12,
+            37
+          ],
+          "block_id": "p0001_b030"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2 2 ir Ss 2 2 ir Ss 2",
+          "bbox": [
+            2,
+            37,
+            11,
+            38
+          ],
+          "block_id": "p0001_b031"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Source: Calculated by the Central Agency for Public Mobilization and Statistics Source: CAPMAS and CBE calculations.",
+          "bbox": [
+            2,
+            38,
+            55,
+            39
+          ],
+          "block_id": "p0001_b032"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "(CAPMAS) and Central Bank of Egypt (CBE).",
+          "bbox": [
+            2,
+            39,
+            22,
+            40
+          ],
+          "block_id": "p0001_b033"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1Headline inflation is published by the Central Agency for Public Mobilization and Statistics (CAPMAS), while core inflation is computed by the Central",
+          "bbox": [
+            2,
+            41,
+            70,
+            42
+          ],
+          "block_id": "p0001_b034"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Bank of Egypt (CBE). CAPMAS publishes three CPI series: (1) CPl-urban areas, which includes Cairo, Alexandria, urban Lower Egypt, urban Upper Egypt,",
+          "bbox": [
+            2,
+            42,
+            71,
+            43
+          ],
+          "block_id": "p0001_b035"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Canal cities and Frontier governorates, (2) CPl-rural areas, and (3) CPl-all areas. Numbers quoted in this note refer to CPl-urban.",
+          "bbox": [
+            2,
+            43,
+            60,
+            44
+          ],
+          "block_id": "p0001_b036"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0001_fig_001.png"
+          },
+          "bbox": [
+            160,
+            22,
+            231,
+            76
+          ],
+          "block_id": "p0001_b037"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0001_fig_002.png"
+          },
+          "bbox": [
+            162,
+            496,
+            517,
+            734
+          ],
+          "block_id": "p0001_b038"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0001_fig_003.png"
+          },
+          "bbox": [
+            555,
+            490,
+            905,
+            729
+          ],
+          "block_id": "p0001_b039"
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Monthly Inflation Developments",
+          "bbox": [
+            2,
+            1,
+            17,
+            2
+          ],
+          "block_id": "p0002_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "CENTRAL BANK OF EGYPT",
+          "bbox": [
+            2,
+            3,
+            14,
+            4
+          ],
+          "block_id": "p0002_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Key Drivers of Monthly Inflation in August 2026:",
+          "bbox": [
+            2,
+            4,
+            24,
+            5
+          ],
+          "block_id": "p0002_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Monthly food inflation declined for the third consecutive month,",
+          "bbox": [
+            2,
+            6,
+            31,
+            7
+          ],
+          "block_id": "p0002_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "registering negative 1.1 percent, and contributing negative 0.38",
+          "bbox": [
+            2,
+            7,
+            31,
+            8
+          ],
+          "block_id": "p0002_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "percentage points (p.p.) to monthly headline inflation. This was",
+          "bbox": [
+            2,
+            8,
+            31,
+            9
+          ],
+          "block_id": "p0002_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "primarily driven by the following:",
+          "bbox": [
+            2,
+            9,
+            17,
+            10
+          ],
+          "block_id": "p0002_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> Volatile food prices registered negative 5.5 percent,",
+          "bbox": [
+            2,
+            10,
+            27,
+            11
+          ],
+          "block_id": "p0002_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "contributing negative 0.35 p.p. to monthly headline inflation.",
+          "bbox": [
+            2,
+            11,
+            30,
+            12
+          ],
+          "block_id": "p0002_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "This primarily reflects price declines of 8.2 percent in fresh",
+          "bbox": [
+            2,
+            12,
+            29,
+            13
+          ],
+          "block_id": "p0002_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "vegetable prices and 1.3 percent in fresh fruit prices, both of",
+          "bbox": [
+            2,
+            13,
+            30,
+            14
+          ],
+          "block_id": "p0002_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "which came in below their typical seasonal patterns.",
+          "bbox": [
+            2,
+            14,
+            26,
+            15
+          ],
+          "block_id": "p0002_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> Core food prices recorded negative 0.1 percent, contributing",
+          "bbox": [
+            2,
+            16,
+            31,
+            16
+          ],
+          "block_id": "p0002_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "negative 0.03 p.p. to monthly headline inflation. This outcome",
+          "bbox": [
+            2,
+            17,
+            31,
+            17
+          ],
+          "block_id": "p0002_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "deviates from its typical seasonal pattern, reflecting falling",
+          "bbox": [
+            2,
+            17,
+            29,
+            18
+          ],
+          "block_id": "p0002_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "prices of poultry, and fish and seafood, registering negative 3.2",
+          "bbox": [
+            2,
+            18,
+            31,
+            19
+          ],
+          "block_id": "p0002_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "percent and negative 0.3 percent, respectively. Meanwhile,",
+          "bbox": [
+            2,
+            19,
+            29,
+            20
+          ],
+          "block_id": "p0002_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "egg prices increased by 4.1 percent.",
+          "bbox": [
+            2,
+            20,
+            19,
+            21
+          ],
+          "block_id": "p0002_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Monthly non-food inflation registered 0.7 percent in August",
+          "bbox": [
+            2,
+            22,
+            29,
+            23
+          ],
+          "block_id": "p0002_b019"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2026, contributing 0.46 p.p. to monthly headline inflation. This",
+          "bbox": [
+            2,
+            23,
+            31,
+            23
+          ],
+          "block_id": "p0002_b020"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "was mainly driven by the following:",
+          "bbox": [
+            2,
+            24,
+            18,
+            24
+          ],
+          "block_id": "p0002_b021"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> Regulated items inflation registered 1.0 percent, contributing",
+          "bbox": [
+            2,
+            25,
+            31,
+            26
+          ],
+          "block_id": "p0002_b022"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0.22 p.p. to monthly headline inflation, on the back of the",
+          "bbox": [
+            2,
+            26,
+            28,
+            27
+          ],
+          "block_id": "p0002_b023"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "recent adjustment in electricity prices (except for the first",
+          "bbox": [
+            2,
+            27,
+            29,
+            28
+          ],
+          "block_id": "p0002_b024"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "tranche) by 9.2 percent, which contributed 0.19 p.p. In",
+          "bbox": [
+            2,
+            28,
+            27,
+            29
+          ],
+          "block_id": "p0002_b025"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "addition, mild increases in tobacco products contributed 0.02",
+          "bbox": [
+            2,
+            29,
+            30,
+            30
+          ],
+          "block_id": "p0002_b026"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "to monthly headline inflation.",
+          "bbox": [
+            2,
+            30,
+            16,
+            31
+          ],
+          "block_id": "p0002_b027"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> Services inflation increased by 0.5 percent, contributing 0.16",
+          "bbox": [
+            2,
+            31,
+            31,
+            32
+          ],
+          "block_id": "p0002_b028"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "p.p. to monthly headline inflation. This primarily reflects higher",
+          "bbox": [
+            2,
+            32,
+            31,
+            33
+          ],
+          "block_id": "p0002_b029"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "rents and higher spending at restaurants and cafes.",
+          "bbox": [
+            2,
+            33,
+            26,
+            34
+          ],
+          "block_id": "p0002_b030"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> Retail inflation increased by a mild 0.6 percent, contributing",
+          "bbox": [
+            2,
+            35,
+            31,
+            36
+          ],
+          "block_id": "p0002_b031"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0.08 p.p. to monthly headline inflation. This was mainly driven",
+          "bbox": [
+            2,
+            36,
+            31,
+            36
+          ],
+          "block_id": "p0002_b032"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "by higher prices for household cleaning products and personal",
+          "bbox": [
+            2,
+            37,
+            31,
+            37
+          ],
+          "block_id": "p0002_b033"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "care products, despite stable prices across most other items.",
+          "bbox": [
+            2,
+            37,
+            30,
+            38
+          ],
+          "block_id": "p0002_b034"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Monthly core inflation recorded 0.3 percent, reflecting the",
+          "bbox": [
+            2,
+            39,
+            29,
+            40
+          ],
+          "block_id": "p0002_b035"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "impact of the previously mentioned outturns. Specifically,",
+          "bbox": [
+            2,
+            40,
+            29,
+            41
+          ],
+          "block_id": "p0002_b036"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "services and retail items contributed 0.22 p.p. and 0.11 p.p. to",
+          "bbox": [
+            2,
+            41,
+            31,
+            42
+          ],
+          "block_id": "p0002_b037"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "monthly core inflation, respectively, while core food items",
+          "bbox": [
+            2,
+            42,
+            29,
+            43
+          ],
+          "block_id": "p0002_b038"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "contributed negative 0.04 p.p.",
+          "bbox": [
+            2,
+            43,
+            16,
+            44
+          ],
+          "block_id": "p0002_b039"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Figure 2. Contribution to Monthly Headline",
+          "bbox": [
+            2,
+            44,
+            22,
+            45
+          ],
+          "block_id": "p0002_b040"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Inflation",
+          "bbox": [
+            2,
+            45,
+            6,
+            46
+          ],
+          "block_id": "p0002_b041"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "(in p.p.)",
+          "bbox": [
+            2,
+            46,
+            6,
+            47
+          ],
+          "block_id": "p0002_b042"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "30 - = Core Food = Services",
+          "bbox": [
+            2,
+            48,
+            15,
+            49
+          ],
+          "block_id": "p0002_b043"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "= Volatile Food Items Regulated Items",
+          "bbox": [
+            2,
+            49,
+            20,
+            50
+          ],
+          "block_id": "p0002_b044"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2.5 + mRetail Items",
+          "bbox": [
+            2,
+            50,
+            11,
+            51
+          ],
+          "block_id": "p0002_b045"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2.0 5",
+          "bbox": [
+            2,
+            51,
+            5,
+            52
+          ],
+          "block_id": "p0002_b046"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "15 1",
+          "bbox": [
+            2,
+            52,
+            4,
+            53
+          ],
+          "block_id": "p0002_b047"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1.0 - | | l | |",
+          "bbox": [
+            2,
+            53,
+            7,
+            54
+          ],
+          "block_id": "p0002_b048"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0.5 4 » | .",
+          "bbox": [
+            2,
+            54,
+            7,
+            55
+          ],
+          "block_id": "p0002_b049"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0.0 + =",
+          "bbox": [
+            2,
+            55,
+            6,
+            56
+          ],
+          "block_id": "p0002_b050"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Aug-24",
+          "bbox": [
+            2,
+            56,
+            6,
+            57
+          ],
+          "block_id": "p0002_b051"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Nov-24",
+          "bbox": [
+            2,
+            57,
+            6,
+            58
+          ],
+          "block_id": "p0002_b052"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Feb-25",
+          "bbox": [
+            2,
+            58,
+            6,
+            59
+          ],
+          "block_id": "p0002_b053"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "May-25",
+          "bbox": [
+            2,
+            59,
+            6,
+            60
+          ],
+          "block_id": "p0002_b054"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Aug-25",
+          "bbox": [
+            2,
+            60,
+            6,
+            61
+          ],
+          "block_id": "p0002_b055"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Nov-25",
+          "bbox": [
+            2,
+            61,
+            6,
+            62
+          ],
+          "block_id": "p0002_b056"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Feb-26",
+          "bbox": [
+            2,
+            62,
+            6,
+            63
+          ],
+          "block_id": "p0002_b057"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "May-26",
+          "bbox": [
+            2,
+            63,
+            6,
+            64
+          ],
+          "block_id": "p0002_b058"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Aug-26",
+          "bbox": [
+            2,
+            64,
+            6,
+            65
+          ],
+          "block_id": "p0002_b059"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Source: CBE calculations.",
+          "bbox": [
+            2,
+            65,
+            14,
+            66
+          ],
+          "block_id": "p0002_b060"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Figure 3. Contribution to Monthly Core",
+          "bbox": [
+            2,
+            67,
+            20,
+            68
+          ],
+          "block_id": "p0002_b061"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Inflation",
+          "bbox": [
+            2,
+            68,
+            6,
+            69
+          ],
+          "block_id": "p0002_b062"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "(in p.p.)",
+          "bbox": [
+            2,
+            69,
+            6,
+            70
+          ],
+          "block_id": "p0002_b063"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "3. = Services Retail Items = Core Food",
+          "bbox": [
+            2,
+            70,
+            20,
+            71
+          ],
+          "block_id": "p0002_b064"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "24",
+          "bbox": [
+            2,
+            72,
+            4,
+            73
+          ],
+          "block_id": "p0002_b065"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ww ww ww w w w w w w [<o} o o o",
+          "bbox": [
+            2,
+            74,
+            19,
+            74
+          ],
+          "block_id": "p0002_b066"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "NVQ yg gy gd YY YY YY",
+          "bbox": [
+            2,
+            74,
+            13,
+            75
+          ],
+          "block_id": "p0002_b067"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "DoD [2) a 4 Cc DoD [2) a 4 Cc oO",
+          "bbox": [
+            2,
+            75,
+            17,
+            76
+          ],
+          "block_id": "p0002_b068"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "5 6 © © 2 5 5 6 © © 2 5 5",
+          "bbox": [
+            2,
+            76,
+            15,
+            77
+          ],
+          "block_id": "p0002_b069"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "<x qgaurtootog qgaurtootog",
+          "bbox": [
+            2,
+            77,
+            15,
+            78
+          ],
+          "block_id": "p0002_b070"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Source: CBE calculations.",
+          "bbox": [
+            2,
+            79,
+            14,
+            80
+          ],
+          "block_id": "p0002_b071"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0002_fig_004.png"
+          },
+          "bbox": [
+            160,
+            22,
+            231,
+            76
+          ],
+          "block_id": "p0002_b072"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0002_fig_005.png"
+          },
+          "bbox": [
+            606,
+            160,
+            941,
+            349
+          ],
+          "block_id": "p0002_b073"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0002_fig_006.png"
+          },
+          "bbox": [
+            598,
+            562,
+            935,
+            756
+          ],
+          "block_id": "p0002_b074"
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ees al",
+          "bbox": [
+            2,
+            1,
+            5,
+            2
+          ],
+          "block_id": "p0003_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "CENTRAL BANK OF EGYPT",
+          "bbox": [
+            2,
+            3,
+            14,
+            4
+          ],
+          "block_id": "p0003_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Monthly Inflation Developments",
+          "bbox": [
+            2,
+            4,
+            17,
+            5
+          ],
+          "block_id": "p0003_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Key Drivers of Annual Inflation in August 2026:",
+          "bbox": [
+            2,
+            6,
+            24,
+            7
+          ],
+          "block_id": "p0003_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Annual food inflation decelerated to 6.3 percent in August 2026",
+          "bbox": [
+            2,
+            8,
+            31,
+            8
+          ],
+          "block_id": "p0003_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "from 8.0 percent in July 2026, contributing 2.39 p.p. to annual",
+          "bbox": [
+            2,
+            9,
+            30,
+            9
+          ],
+          "block_id": "p0003_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "headline inflation. This deceleration reflects the following:",
+          "bbox": [
+            2,
+            10,
+            29,
+            11
+          ],
+          "block_id": "p0003_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> Volatile food inflation decelerated to 18.6 percent in August",
+          "bbox": [
+            2,
+            12,
+            30,
+            13
+          ],
+          "block_id": "p0003_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2026 from 31.5 percent in July 2026, contributing 1.09 p.p. to",
+          "bbox": [
+            2,
+            13,
+            30,
+            13
+          ],
+          "block_id": "p0003_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "annual headline inflation. This reflects an easing in the annual",
+          "bbox": [
+            2,
+            14,
+            30,
+            14
+          ],
+          "block_id": "p0003_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "inflation of fresh vegetables and fruits, which recorded 29.1",
+          "bbox": [
+            2,
+            15,
+            29,
+            15
+          ],
+          "block_id": "p0003_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "percent and 5.9 percent, respectively.",
+          "bbox": [
+            2,
+            16,
+            20,
+            17
+          ],
+          "block_id": "p0003_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> Core food inflation increased to 4.4 percent in August 2026",
+          "bbox": [
+            2,
+            18,
+            30,
+            19
+          ],
+          "block_id": "p0003_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "from 4.2 percent in July 2026, contributing 1.30 p.p. to annual",
+          "bbox": [
+            2,
+            19,
+            30,
+            19
+          ],
+          "block_id": "p0003_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "headline inflation. This increase was driven by higher prices of",
+          "bbox": [
+            2,
+            20,
+            31,
+            20
+          ],
+          "block_id": "p0003_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "red meat (by 8.7 percent year-on-year), and oils and fats (by",
+          "bbox": [
+            2,
+            20,
+            30,
+            21
+          ],
+          "block_id": "p0003_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "6.5 percent year-on-year), partially offset by a 15.4 percent",
+          "bbox": [
+            2,
+            21,
+            29,
+            22
+          ],
+          "block_id": "p0003_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "decline in egg prices, and a 0.5 percent decline in poultry.",
+          "bbox": [
+            2,
+            23,
+            29,
+            24
+          ],
+          "block_id": "p0003_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Annual non-food inflation increased to 19.5 percent in August",
+          "bbox": [
+            2,
+            25,
+            30,
+            25
+          ],
+          "block_id": "p0003_b019"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2026 from 19.1 percent in July 2026, contributing 12.15 p.p. to",
+          "bbox": [
+            2,
+            25,
+            31,
+            26
+          ],
+          "block_id": "p0003_b020"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "annual headline inflation. This increase was driven by the",
+          "bbox": [
+            2,
+            26,
+            28,
+            27
+          ],
+          "block_id": "p0003_b021"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "following:",
+          "bbox": [
+            2,
+            28,
+            7,
+            29
+          ],
+          "block_id": "p0003_b022"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> Services inflation stabilized at 27.8 percent in August 2026",
+          "bbox": [
+            2,
+            30,
+            30,
+            30
+          ],
+          "block_id": "p0003_b023"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "from 27.3 percent in July 2026, contributing 7.64 p.p. to",
+          "bbox": [
+            2,
+            30,
+            28,
+            31
+          ],
+          "block_id": "p0003_b024"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "annual headline inflation, reflecting steady inflation across",
+          "bbox": [
+            2,
+            31,
+            29,
+            32
+          ],
+          "block_id": "p0003_b025"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "most services.",
+          "bbox": [
+            2,
+            33,
+            9,
+            34
+          ],
+          "block_id": "p0003_b026"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> Regulated items inflation increased to 12.3 percent in August",
+          "bbox": [
+            2,
+            35,
+            31,
+            35
+          ],
+          "block_id": "p0003_b027"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2026 from 11.4 percent in July 2026, contributing 2.72 p.p. to",
+          "bbox": [
+            2,
+            36,
+            30,
+            36
+          ],
+          "block_id": "p0003_b028"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "annual headline inflation. This increase reflects higher prices",
+          "bbox": [
+            2,
+            36,
+            30,
+            37
+          ],
+          "block_id": "p0003_b029"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "of electricity for households.",
+          "bbox": [
+            2,
+            38,
+            15,
+            39
+          ],
+          "block_id": "p0003_b030"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> Retail inflation decreased to 12.1 percent in August 2026 from",
+          "bbox": [
+            2,
+            40,
+            32,
+            40
+          ],
+          "block_id": "p0003_b031"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "12.4 in July 2026, contributing 1.80 p.p. to annual headline",
+          "bbox": [
+            2,
+            41,
+            29,
+            41
+          ],
+          "block_id": "p0003_b032"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "inflation. This was mainly driven by easing inflation in",
+          "bbox": [
+            2,
+            41,
+            27,
+            42
+          ],
+          "block_id": "p0003_b033"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "household cleaning products, alongside overall stability in",
+          "bbox": [
+            2,
+            42,
+            29,
+            43
+          ],
+          "block_id": "p0003_b034"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "retail prices.",
+          "bbox": [
+            2,
+            44,
+            8,
+            45
+          ],
+          "block_id": "p0003_b035"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Annual core inflation increased to 14.9 percent in August 2026",
+          "bbox": [
+            2,
+            46,
+            31,
+            46
+          ],
+          "block_id": "p0003_b036"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "from 14.7 percent in July 2026, reflecting the dynamics of the",
+          "bbox": [
+            2,
+            46,
+            30,
+            47
+          ],
+          "block_id": "p0003_b037"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "aforementioned items. In particular, services and retail items",
+          "bbox": [
+            2,
+            47,
+            30,
+            48
+          ],
+          "block_id": "p0003_b038"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "contributed 10.60 p.p. and 2.49 p.p. to annual core inflation,",
+          "bbox": [
+            2,
+            48,
+            30,
+            49
+          ],
+          "block_id": "p0003_b039"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "respectively, while core food accounted for 1.80 p.p.",
+          "bbox": [
+            2,
+            49,
+            26,
+            50
+          ],
+          "block_id": "p0003_b040"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Figure 4. Contribution to Annual Headline",
+          "bbox": [
+            2,
+            51,
+            21,
+            52
+          ],
+          "block_id": "p0003_b041"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Inflation",
+          "bbox": [
+            2,
+            52,
+            6,
+            53
+          ],
+          "block_id": "p0003_b042"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "(in p.p.)",
+          "bbox": [
+            2,
+            53,
+            6,
+            54
+          ],
+          "block_id": "p0003_b043"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "mm Core Food",
+          "bbox": [
+            2,
+            55,
+            9,
+            56
+          ],
+          "block_id": "p0003_b044"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "43 _ Services",
+          "bbox": [
+            2,
+            57,
+            8,
+            57
+          ],
+          "block_id": "p0003_b045"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "gum Volatile Food Items",
+          "bbox": [
+            2,
+            58,
+            13,
+            59
+          ],
+          "block_id": "p0003_b046"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "38 5 Regulated Items",
+          "bbox": [
+            2,
+            59,
+            12,
+            60
+          ],
+          "block_id": "p0003_b047"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "33 4 gums Retail Items",
+          "bbox": [
+            2,
+            60,
+            13,
+            61
+          ],
+          "block_id": "p0003_b048"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "= Annual Headline Inflation (%)",
+          "bbox": [
+            2,
+            61,
+            17,
+            62
+          ],
+          "block_id": "p0003_b049"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "28 +",
+          "bbox": [
+            2,
+            62,
+            5,
+            63
+          ],
+          "block_id": "p0003_b050"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "23 +",
+          "bbox": [
+            2,
+            63,
+            5,
+            63
+          ],
+          "block_id": "p0003_b051"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "18 +",
+          "bbox": [
+            2,
+            64,
+            5,
+            64
+          ],
+          "block_id": "p0003_b052"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "13",
+          "bbox": [
+            2,
+            64,
+            4,
+            65
+          ],
+          "block_id": "p0003_b053"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ill HT eee Lb",
+          "bbox": [
+            2,
+            65,
+            8,
+            66
+          ],
+          "block_id": "p0003_b054"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "3 4 HA Coulee",
+          "bbox": [
+            2,
+            66,
+            9,
+            67
+          ],
+          "block_id": "p0003_b055"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "OL | betel eteliel Lt L",
+          "bbox": [
+            2,
+            67,
+            12,
+            68
+          ],
+          "block_id": "p0003_b056"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Source: CBE calculations.",
+          "bbox": [
+            2,
+            69,
+            14,
+            70
+          ],
+          "block_id": "p0003_b057"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Figure 5. Contribution to Annual Core Inflation",
+          "bbox": [
+            2,
+            70,
+            23,
+            71
+          ],
+          "block_id": "p0003_b058"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "(in p.p.)",
+          "bbox": [
+            2,
+            71,
+            6,
+            72
+          ],
+          "block_id": "p0003_b059"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "mam Core Food",
+          "bbox": [
+            2,
+            73,
+            10,
+            74
+          ],
+          "block_id": "p0003_b060"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "43",
+          "bbox": [
+            2,
+            74,
+            4,
+            75
+          ],
+          "block_id": "p0003_b061"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "39",
+          "bbox": [
+            2,
+            75,
+            4,
+            76
+          ],
+          "block_id": "p0003_b062"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "35",
+          "bbox": [
+            2,
+            76,
+            4,
+            76
+          ],
+          "block_id": "p0003_b063"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "31",
+          "bbox": [
+            2,
+            77,
+            4,
+            77
+          ],
+          "block_id": "p0003_b064"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "27",
+          "bbox": [
+            2,
+            77,
+            4,
+            78
+          ],
+          "block_id": "p0003_b065"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "23",
+          "bbox": [
+            2,
+            78,
+            4,
+            79
+          ],
+          "block_id": "p0003_b066"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "19",
+          "bbox": [
+            2,
+            79,
+            4,
+            80
+          ],
+          "block_id": "p0003_b067"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "15",
+          "bbox": [
+            2,
+            80,
+            4,
+            81
+          ],
+          "block_id": "p0003_b068"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "11",
+          "bbox": [
+            2,
+            81,
+            4,
+            82
+          ],
+          "block_id": "p0003_b069"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "mums Services",
+          "bbox": [
+            2,
+            83,
+            9,
+            84
+          ],
+          "block_id": "p0003_b070"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "mas Retail items",
+          "bbox": [
+            2,
+            84,
+            10,
+            85
+          ],
+          "block_id": "p0003_b071"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "eee Annual Core",
+          "bbox": [
+            2,
+            86,
+            10,
+            87
+          ],
+          "block_id": "p0003_b072"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Inflation",
+          "bbox": [
+            2,
+            87,
+            6,
+            88
+          ],
+          "block_id": "p0003_b073"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Feb-23",
+          "bbox": [
+            2,
+            88,
+            6,
+            89
+          ],
+          "block_id": "p0003_b074"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "May-23",
+          "bbox": [
+            2,
+            89,
+            6,
+            90
+          ],
+          "block_id": "p0003_b075"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Aug-23",
+          "bbox": [
+            2,
+            90,
+            6,
+            91
+          ],
+          "block_id": "p0003_b076"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Nov-23",
+          "bbox": [
+            2,
+            91,
+            6,
+            92
+          ],
+          "block_id": "p0003_b077"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Feb-24",
+          "bbox": [
+            2,
+            92,
+            6,
+            93
+          ],
+          "block_id": "p0003_b078"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "May-24",
+          "bbox": [
+            2,
+            93,
+            6,
+            94
+          ],
+          "block_id": "p0003_b079"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Aug-24",
+          "bbox": [
+            2,
+            94,
+            6,
+            95
+          ],
+          "block_id": "p0003_b080"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Nov-24",
+          "bbox": [
+            2,
+            95,
+            6,
+            96
+          ],
+          "block_id": "p0003_b081"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Feb-25",
+          "bbox": [
+            2,
+            96,
+            6,
+            97
+          ],
+          "block_id": "p0003_b082"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "NAN",
+          "bbox": [
+            2,
+            97,
+            4,
+            98
+          ],
+          "block_id": "p0003_b083"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ay",
+          "bbox": [
+            2,
+            98,
+            4,
+            99
+          ],
+          "block_id": "p0003_b084"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "D>",
+          "bbox": [
+            2,
+            99,
+            4,
+            100
+          ],
+          "block_id": "p0003_b085"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "5 6",
+          "bbox": [
+            2,
+            100,
+            4,
+            101
+          ],
+          "block_id": "p0003_b086"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "tz",
+          "bbox": [
+            2,
+            101,
+            3,
+            102
+          ],
+          "block_id": "p0003_b087"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Source: CBE calculations.",
+          "bbox": [
+            2,
+            103,
+            14,
+            103
+          ],
+          "block_id": "p0003_b088"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0003_fig_007.png"
+          },
+          "bbox": [
+            160,
+            22,
+            231,
+            76
+          ],
+          "block_id": "p0003_b089"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0003_fig_008.png"
+          },
+          "bbox": [
+            598,
+            137,
+            930,
+            346
+          ],
+          "block_id": "p0003_b090"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0003_fig_009.png"
+          },
+          "bbox": [
+            596,
+            560,
+            926,
+            745
+          ],
+          "block_id": "p0003_b091"
+        }
+      ]
+    },
+    {
+      "page_no": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "pri",
+          "bbox": [
+            2,
+            1,
+            4,
+            2
+          ],
+          "block_id": "p0004_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "all sSAlE)| Monthly Inflation Developments",
+          "bbox": [
+            2,
+            3,
+            22,
+            4
+          ],
+          "block_id": "p0004_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "CENTRAL BANK OF EGYPT",
+          "bbox": [
+            2,
+            4,
+            14,
+            5
+          ],
+          "block_id": "p0004_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Table 1. Classification of Items included in Core CPI",
+          "bbox": [
+            2,
+            6,
+            26,
+            7
+          ],
+          "block_id": "p0004_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Food & Beverages",
+          "bbox": [
+            2,
+            8,
+            11,
+            8
+          ],
+          "block_id": "p0004_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Bread and cereals",
+          "bbox": [
+            2,
+            9,
+            11,
+            10
+          ],
+          "block_id": "p0004_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Meat",
+          "bbox": [
+            2,
+            11,
+            5,
+            12
+          ],
+          "block_id": "p0004_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Fish and other seafood",
+          "bbox": [
+            2,
+            12,
+            13,
+            13
+          ],
+          "block_id": "p0004_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Eggs & dairy products",
+          "bbox": [
+            2,
+            13,
+            12,
+            14
+          ],
+          "block_id": "p0004_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Oils and fats",
+          "bbox": [
+            2,
+            14,
+            8,
+            15
+          ],
+          "block_id": "p0004_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Dried fruits",
+          "bbox": [
+            2,
+            16,
+            7,
+            17
+          ],
+          "block_id": "p0004_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Processed vegetables",
+          "bbox": [
+            2,
+            17,
+            12,
+            18
+          ],
+          "block_id": "p0004_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Pulses",
+          "bbox": [
+            2,
+            18,
+            5,
+            19
+          ],
+          "block_id": "p0004_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Sugar and confectionery",
+          "bbox": [
+            2,
+            20,
+            13,
+            21
+          ],
+          "block_id": "p0004_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Other food products",
+          "bbox": [
+            2,
+            21,
+            11,
+            22
+          ],
+          "block_id": "p0004_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Beverages",
+          "bbox": [
+            2,
+            23,
+            7,
+            23
+          ],
+          "block_id": "p0004_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Retail Items",
+          "bbox": [
+            2,
+            24,
+            8,
+            25
+          ],
+          "block_id": "p0004_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Clothing",
+          "bbox": [
+            2,
+            26,
+            6,
+            27
+          ],
+          "block_id": "p0004_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Fabrics",
+          "bbox": [
+            2,
+            27,
+            6,
+            28
+          ],
+          "block_id": "p0004_b019"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Footwear",
+          "bbox": [
+            2,
+            29,
+            7,
+            30
+          ],
+          "block_id": "p0004_b020"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Products related to dwelling repair",
+          "bbox": [
+            2,
+            31,
+            18,
+            31
+          ],
+          "block_id": "p0004_b021"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Furniture",
+          "bbox": [
+            2,
+            31,
+            7,
+            32
+          ],
+          "block_id": "p0004_b022"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Carpets and other floor coverings",
+          "bbox": [
+            2,
+            33,
+            18,
+            34
+          ],
+          "block_id": "p0004_b023"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Household (HH) textiles",
+          "bbox": [
+            2,
+            34,
+            13,
+            35
+          ],
+          "block_id": "p0004_b024"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "HH appliances",
+          "bbox": [
+            2,
+            36,
+            9,
+            36
+          ],
+          "block_id": "p0004_b025"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Glassware, tableware and HH utensils",
+          "bbox": [
+            2,
+            37,
+            20,
+            38
+          ],
+          "block_id": "p0004_b026"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "HH small tools & supplies",
+          "bbox": [
+            2,
+            39,
+            14,
+            40
+          ],
+          "block_id": "p0004_b027"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "HH cleaning products",
+          "bbox": [
+            2,
+            40,
+            12,
+            41
+          ],
+          "block_id": "p0004_b028"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "HH miscellaneous products",
+          "bbox": [
+            2,
+            42,
+            15,
+            43
+          ],
+          "block_id": "p0004_b029"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Purchase of vehicles",
+          "bbox": [
+            2,
+            43,
+            12,
+            44
+          ],
+          "block_id": "p0004_b030"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Spare parts",
+          "bbox": [
+            2,
+            44,
+            8,
+            45
+          ],
+          "block_id": "p0004_b031"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Motor oil",
+          "bbox": [
+            2,
+            46,
+            6,
+            47
+          ],
+          "block_id": "p0004_b032"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Telephone & telefax equipment",
+          "bbox": [
+            2,
+            48,
+            17,
+            49
+          ],
+          "block_id": "p0004_b033"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Home entertainment equipment",
+          "bbox": [
+            2,
+            49,
+            17,
+            49
+          ],
+          "block_id": "p0004_b034"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Recreational equipment",
+          "bbox": [
+            2,
+            50,
+            13,
+            50
+          ],
+          "block_id": "p0004_b035"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Personal care supplies and products",
+          "bbox": [
+            2,
+            50,
+            19,
+            51
+          ],
+          "block_id": "p0004_b036"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Personal effects",
+          "bbox": [
+            2,
+            51,
+            10,
+            52
+          ],
+          "block_id": "p0004_b037"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Books",
+          "bbox": [
+            2,
+            53,
+            5,
+            54
+          ],
+          "block_id": "p0004_b038"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "School supplies",
+          "bbox": [
+            2,
+            55,
+            9,
+            55
+          ],
+          "block_id": "p0004_b039"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Medical care goods",
+          "bbox": [
+            2,
+            56,
+            11,
+            57
+          ],
+          "block_id": "p0004_b040"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Services",
+          "bbox": [
+            2,
+            58,
+            6,
+            59
+          ],
+          "block_id": "p0004_b041"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Rents (New Rent Law)",
+          "bbox": [
+            2,
+            59,
+            12,
+            60
+          ],
+          "block_id": "p0004_b042"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Imputed residential rents",
+          "bbox": [
+            2,
+            60,
+            14,
+            61
+          ],
+          "block_id": "p0004_b043"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Hospital services",
+          "bbox": [
+            2,
+            61,
+            10,
+            62
+          ],
+          "block_id": "p0004_b044"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Transportation services",
+          "bbox": [
+            2,
+            62,
+            13,
+            63
+          ],
+          "block_id": "p0004_b045"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Mobile & internet services",
+          "bbox": [
+            2,
+            63,
+            14,
+            64
+          ],
+          "block_id": "p0004_b046"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Recreational & sporting services",
+          "bbox": [
+            2,
+            64,
+            17,
+            65
+          ],
+          "block_id": "p0004_b047"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Cultural services",
+          "bbox": [
+            2,
+            65,
+            10,
+            66
+          ],
+          "block_id": "p0004_b048"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Hajj & Umrah trips",
+          "bbox": [
+            2,
+            66,
+            11,
+            67
+          ],
+          "block_id": "p0004_b049"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Restaurants and cafes",
+          "bbox": [
+            2,
+            67,
+            13,
+            67
+          ],
+          "block_id": "p0004_b050"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Accommodation services",
+          "bbox": [
+            2,
+            68,
+            14,
+            68
+          ],
+          "block_id": "p0004_b051"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Private schools",
+          "bbox": [
+            2,
+            68,
+            9,
+            69
+          ],
+          "block_id": "p0004_b052"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Summer & winter vacations",
+          "bbox": [
+            2,
+            69,
+            15,
+            70
+          ],
+          "block_id": "p0004_b053"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Direct wages",
+          "bbox": [
+            2,
+            70,
+            8,
+            71
+          ],
+          "block_id": "p0004_b054"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Tailors, laundry & shoe repair",
+          "bbox": [
+            2,
+            71,
+            16,
+            72
+          ],
+          "block_id": "p0004_b055"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Dwelling maintenance services",
+          "bbox": [
+            2,
+            72,
+            16,
+            73
+          ],
+          "block_id": "p0004_b056"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Portman & gardener services",
+          "bbox": [
+            2,
+            73,
+            16,
+            74
+          ],
+          "block_id": "p0004_b057"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Cook & maid services",
+          "bbox": [
+            2,
+            74,
+            12,
+            75
+          ],
+          "block_id": "p0004_b058"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Technicians to HH appliances",
+          "bbox": [
+            2,
+            75,
+            16,
+            76
+          ],
+          "block_id": "p0004_b059"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Repairs of audio-visual equipment",
+          "bbox": [
+            2,
+            76,
+            18,
+            77
+          ],
+          "block_id": "p0004_b060"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Physicians",
+          "bbox": [
+            2,
+            77,
+            7,
+            77
+          ],
+          "block_id": "p0004_b061"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Mechanics",
+          "bbox": [
+            2,
+            78,
+            7,
+            78
+          ],
+          "block_id": "p0004_b062"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Teachers",
+          "bbox": [
+            2,
+            78,
+            7,
+            79
+          ],
+          "block_id": "p0004_b063"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Hairdressers",
+          "bbox": [
+            2,
+            80,
+            8,
+            81
+          ],
+          "block_id": "p0004_b064"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0004_fig_010.png"
+          },
+          "bbox": [
+            160,
+            22,
+            231,
+            76
+          ],
+          "block_id": "p0004_b065"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "other",
+            "description": "Empty table detected on unextracted page; pending OCR/VLM."
+          },
+          "bbox": [
+            141,
+            150,
+            901,
+            602
+          ],
+          "block_id": "p0004_b066"
+        }
+      ]
+    },
+    {
+      "page_no": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "(Sal Se] Monthly Inflation Developments",
+          "bbox": [
+            2,
+            1,
+            21,
+            2
+          ],
+          "block_id": "p0005_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "CENTRAL BANK OF EGYPT",
+          "bbox": [
+            2,
+            3,
+            14,
+            4
+          ],
+          "block_id": "p0005_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Table 2. Consumer Price Index: Major Components/*",
+          "bbox": [
+            2,
+            4,
+            26,
+            5
+          ],
+          "block_id": "p0005_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "werent in August 2025 August 2026 rupust 2026 \"o August.",
+          "bbox": [
+            2,
+            6,
+            29,
+            7
+          ],
+          "block_id": "p0005_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2026",
+          "bbox": [
+            2,
+            7,
+            5,
+            8
+          ],
+          "block_id": "p0005_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "(In %) (Index) (Index) (In %) (In %)",
+          "bbox": [
+            2,
+            8,
+            18,
+            9
+          ],
+          "block_id": "p0005_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "(Base year: Average 2018/2019",
+          "bbox": [
+            2,
+            9,
+            17,
+            10
+          ],
+          "block_id": "p0005_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "= 100)",
+          "bbox": [
+            2,
+            10,
+            6,
+            11
+          ],
+          "block_id": "p0005_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Headline - all items 100.00 253.82 290.72 0.08 14.54",
+          "bbox": [
+            2,
+            11,
+            27,
+            12
+          ],
+          "block_id": "p0005_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Food and non-alcoholic beverages 32.73 293.01 311.52 -1.07 6.32",
+          "bbox": [
+            2,
+            12,
+            32,
+            13
+          ],
+          "block_id": "p0005_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Tobacco and alcoholic beverages 4.41 353.49 385.69 0.34 9.11",
+          "bbox": [
+            2,
+            13,
+            31,
+            14
+          ],
+          "block_id": "p0005_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Clothing and footwear 4.38 210.60 240.12 0.48 14.02",
+          "bbox": [
+            2,
+            14,
+            27,
+            15
+          ],
+          "block_id": "p0005_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Housing, water Clectricty, Bas, and 19.46 162.52 232.13 1.80 42.83",
+          "bbox": [
+            2,
+            15,
+            33,
+            16
+          ],
+          "block_id": "p0005_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Furnishings, household equipment,",
+          "bbox": [
+            2,
+            17,
+            18,
+            17
+          ],
+          "block_id": "p0005_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "and routine dwelling 3.93 247.88 289.86 0.88 16.94",
+          "bbox": [
+            2,
+            17,
+            26,
+            18
+          ],
+          "block_id": "p0005_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "maintenance",
+          "bbox": [
+            2,
+            19,
+            8,
+            20
+          ],
+          "block_id": "p0005_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Medical care 8.59 257.19 269.07 0.51 4.62",
+          "bbox": [
+            2,
+            20,
+            22,
+            21
+          ],
+          "block_id": "p0005_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Transportation 6.66 275.14 342.24 0.12 24.39",
+          "bbox": [
+            2,
+            21,
+            23,
+            22
+          ],
+          "block_id": "p0005_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Communications 2.75 136.53 152.06 0.00 11.37",
+          "bbox": [
+            2,
+            22,
+            24,
+            23
+          ],
+          "block_id": "p0005_b019"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Recreation and culture 2.24 346.99 401.44 0.22 15.69",
+          "bbox": [
+            2,
+            23,
+            27,
+            23
+          ],
+          "block_id": "p0005_b020"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Education 5.49 249.33 295.99 0.00 18.71",
+          "bbox": [
+            2,
+            24,
+            21,
+            24
+          ],
+          "block_id": "p0005_b021"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Hotels, cafes, and restaurants 4.98 325.62 366.33 0.57 12.50",
+          "bbox": [
+            2,
+            25,
+            30,
+            25
+          ],
+          "block_id": "p0005_b022"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Miscellaneous goods and services 4.37 225.71 253.29 0.56 12.22",
+          "bbox": [
+            2,
+            25,
+            32,
+            26
+          ],
+          "block_id": "p0005_b023"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Select aggregates",
+          "bbox": [
+            2,
+            26,
+            11,
+            27
+          ],
+          "block_id": "p0005_b024"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Volatile Food'? 5.46 271.68 322.11 -5.50 18.56",
+          "bbox": [
+            2,
+            28,
+            24,
+            29
+          ],
+          "block_id": "p0005_b025"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Regulated items 21.44 261.57 293.72 1.02 12.29",
+          "bbox": [
+            2,
+            29,
+            25,
+            30
+          ],
+          "block_id": "p0005_b026"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Food excl. volatile 24.51 307.91 321.37 -0.10 4.37",
+          "bbox": [
+            2,
+            30,
+            25,
+            31
+          ],
+          "block_id": "p0005_b027"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Retail items 14.34 262.50 294.32 0.55 12.12",
+          "bbox": [
+            2,
+            31,
+            23,
+            31
+          ],
+          "block_id": "p0005_b028"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Services 34.25 203.77 260.38 0.52 27.78",
+          "bbox": [
+            2,
+            32,
+            21,
+            32
+          ],
+          "block_id": "p0005_b029"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Core CPI 73.09 245.71 282.32 0.30 14.90",
+          "bbox": [
+            2,
+            32,
+            21,
+            33
+          ],
+          "block_id": "p0005_b030"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "V/ Source: CAPMAS and CBE calculations.",
+          "bbox": [
+            2,
+            34,
+            21,
+            35
+          ],
+          "block_id": "p0005_b031"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2/ Based on the 2017/2018 Household Income, Expenditure and Consumption Survey.",
+          "bbox": [
+            2,
+            35,
+            41,
+            36
+          ],
+          "block_id": "p0005_b032"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "3/ Including fresh fruits and fresh vegetables and excluding pulses, processed vegetables, and dried fruits.",
+          "bbox": [
+            2,
+            36,
+            51,
+            37
+          ],
+          "block_id": "p0005_b033"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0005_fig_011.png"
+          },
+          "bbox": [
+            112,
+            22,
+            183,
+            76
+          ],
+          "block_id": "p0005_b034"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "other",
+            "description": "Empty table detected on unextracted page; pending OCR/VLM."
+          },
+          "bbox": [
+            96,
+            123,
+            922,
+            757
+          ],
+          "block_id": "p0005_b035"
+        }
+      ]
+    },
+    {
+      "page_no": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ال",
+          "bbox": [
+            2,
+            1,
+            3,
+            2
+          ],
+          "block_id": "p0006_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "كنا ا التحليل الشهري للتضخم",
+          "bbox": [
+            2,
+            2,
+            18,
+            3
+          ],
+          "block_id": "p0006_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "لكل ٠ م ك1",
+          "bbox": [
+            2,
+            3,
+            8,
+            4
+          ],
+          "block_id": "p0006_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "معدل التضخم العام والأساسى!: اأغسطس 7١17",
+          "bbox": [
+            2,
+            4,
+            24,
+            5
+          ],
+          "block_id": "p0006_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ًا في أغسطس 7٠١15 ليسجل 2١5,5 مقابل 2١5,5 في يوليو ,5١77 وهو ما",
+          "bbox": [
+            2,
+            5,
+            35,
+            6
+          ],
+          "block_id": "p0006_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "شهد المعدل السنوي للتضخم العام في الحضر تباطؤ",
+          "bbox": [
+            35,
+            5,
+            60,
+            6
+          ],
+          "block_id": "p0006_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ّى بشكل رئيسي إلى تراجع المعدل السنوي لتضخم السلع الغذائية إلى 7,7 \"ا في أغسطس ٠١177 مقابل 2/١ في يوليو 77١7؛ بينما",
+          "bbox": [
+            2,
+            6,
+            64,
+            7
+          ],
+          "block_id": "p0006_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "سجل المعدل السنوي لتضخم السلع غير الغذائية 0,91 /إ في أغسطس ٠١177 مقابل 2١9,١ في يوليو71١.7",
+          "bbox": [
+            2,
+            7,
+            52,
+            8
+          ],
+          "block_id": "p0006_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "سجل المعدل الشهري للتضخم العام في الحضر ١,١ / في أغسطس ٠١77 مقابل ١5, /ز في أغسطس 7٠١07 و.,١2 في يوليو 2٠١17",
+          "bbox": [
+            2,
+            8,
+            60,
+            8
+          ],
+          "block_id": "p0006_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "إذ ساهم انخفاض أسعار السلع الغذائية جزثئيا في تخفيف حدة ارتفاع أسعار السلع غير الغذائية. وسجل المعدل الشهري لتضخم السلع",
+          "bbox": [
+            2,
+            9,
+            66,
+            9
+          ],
+          "block_id": "p0006_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الغذائية سالب ١,١ /زء إذ استمر التراجع في كل من معدل تضخم الخضروات والفواكه الطازجة والسلع الغذائية الأساسية للشهر الثالث",
+          "bbox": [
+            2,
+            9,
+            65,
+            10
+          ],
+          "block_id": "p0006_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "على التوالي. في المقابل» ارتفع معدل التضخم الشهري للسلع غير الغذائية ليسجل /ار ٠١ .",
+          "bbox": [
+            2,
+            10,
+            46,
+            11
+          ],
+          "block_id": "p0006_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "سجل المعدل السنوي للتضخم الأساسي \"2١9,5 في أغسطس ٠١77 مقابل \"١,5 في يوليو ٠١177 وهو ما يعكس ارتفاعا طفيفا في",
+          "bbox": [
+            2,
+            11,
+            62,
+            12
+          ],
+          "block_id": "p0006_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أسعاركل من السلع الغذائية الأساسية والسلع غير الغذائية. كما ارتفع المعدل الشهري للتضخم الأساسي ليسجل ١\", /ز في أغسطس",
+          "bbox": [
+            2,
+            12,
+            65,
+            13
+          ],
+          "block_id": "p0006_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "زيادة طفيفة في تضخم السلع غير الغذائية» قابلها تراجع محدود في تضخم السلع الغذائية الأساسية .",
+          "bbox": [
+            2,
+            13,
+            52,
+            14
+          ],
+          "block_id": "p0006_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "* تراجع المعدل السنوي للتضخم العام في الريف إلى ٠١9, ب في أغسطس ٠١175 مقابل 2١١7, في يوليو .٠ ١177 وبالمثل» تراجع المعدل",
+          "bbox": [
+            2,
+            14,
+            66,
+            15
+          ],
+          "block_id": "p0006_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "السنوي للتضخم العام لإجمالي الجمهورية-_والذي يمثل متوسط التضخم في الحضر والريف معا-ليسجل \"١1,7 في أغسطس",
+          "bbox": [
+            2,
+            15,
+            60,
+            16
+          ],
+          "block_id": "p0006_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "7 مقابل 2١١,٠١ في يوليو .7١17",
+          "bbox": [
+            2,
+            16,
+            17,
+            17
+          ],
+          "block_id": "p0006_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "شكل -١ معدل التضخم العام والأساسى",
+          "bbox": [
+            2,
+            17,
+            20,
+            18
+          ],
+          "block_id": "p0006_b019"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أ معدل التغير السنويء» نسبة مئوية ب- معدل التغير الشهري» نسبة مئوية",
+          "bbox": [
+            2,
+            18,
+            39,
+            18
+          ],
+          "block_id": "p0006_b020"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "5",
+          "bbox": [
+            2,
+            19,
+            3,
+            19
+          ],
+          "block_id": "p0006_b021"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0",
+          "bbox": [
+            2,
+            19,
+            3,
+            20
+          ],
+          "block_id": "p0006_b022"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "4 معدل التضخم العام 81",
+          "bbox": [
+            2,
+            20,
+            14,
+            21
+          ],
+          "block_id": "p0006_b023"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "معدل التضخم العام سس ع معدل التضخم الأساسي 5 8",
+          "bbox": [
+            2,
+            21,
+            28,
+            22
+          ],
+          "block_id": "p0006_b024"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": ". 1",
+          "bbox": [
+            2,
+            22,
+            4,
+            23
+          ],
+          "block_id": "p0006_b025"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "53",
+          "bbox": [
+            2,
+            23,
+            4,
+            24
+          ],
+          "block_id": "p0006_b026"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "51",
+          "bbox": [
+            2,
+            24,
+            4,
+            25
+          ],
+          "block_id": "p0006_b027"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "01",
+          "bbox": [
+            2,
+            25,
+            4,
+            26
+          ],
+          "block_id": "p0006_b028"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "5",
+          "bbox": [
+            2,
+            26,
+            3,
+            27
+          ],
+          "block_id": "p0006_b029"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "و عه دو عه لدو عه لدو عه لدو عه دو عد داو عد عدو عدسه 0 0",
+          "bbox": [
+            2,
+            27,
+            27,
+            28
+          ],
+          "block_id": "p0006_b030"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المصدر: الجهاز المركزي للتعبئة العامة والإحصاءء والبنك المركزي المصري. المصدر: الجهاز المركزي للتعبئة العامة والإحصاءء والبنك المركزي المصري.",
+          "bbox": [
+            2,
+            28,
+            74,
+            28
+          ],
+          "block_id": "p0006_b031"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "١ يتولى الجهاز المركزي للتعبئة العامة والإحصاء إعداد الرقم القياسي العام لأسعار المستهلكين» بينما يعد البنك المركزي المصري الرقم القيامي الأساسي لأسعار المستهلكين. وتجدر الإشارة إلى أن الجهاز",
+          "bbox": [
+            2,
+            29,
+            100,
+            29
+          ],
+          "block_id": "p0006_b032"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المركزي للتعبئة العامة والإحصاء ينشر ثلاث سلاسل لمعدل التضخم وفقا لأسعار المستهلكين: )١ معدل التضخم لأسعار المستهلكين للحضر والذي يتضمن القاهرة والإسكندرية والمناطق الحضرية في",
+          "bbox": [
+            2,
+            29,
+            99,
+            30
+          ],
+          "block_id": "p0006_b033"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ُذكر أن الرقم الوارد في هذا التحليل",
+          "bbox": [
+            2,
+            30,
+            19,
+            31
+          ],
+          "block_id": "p0006_b034"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الوجه البحري والوجه القبلي ومدن القناة والمحافظات الحدودية؛ ؟) معدل التضخم لأسعار المستهلكين للريف؛ ؟) معدل التضخم لأسعار المستهلكين لكل المناطق. وي",
+          "bbox": [
+            19,
+            30,
+            97,
+            31
+          ],
+          "block_id": "p0006_b035"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "هو الخاص بمعدل التضخم لأسعار المستهلكين للحضر.",
+          "bbox": [
+            2,
+            31,
+            28,
+            32
+          ],
+          "block_id": "p0006_b036"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1",
+          "bbox": [
+            2,
+            32,
+            3,
+            33
+          ],
+          "block_id": "p0006_b037"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ُعر",
+          "bbox": [
+            64,
+            6,
+            65,
+            7
+          ],
+          "block_id": "p0006_b038"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ي",
+          "bbox": [
+            65,
+            6,
+            66,
+            7
+          ],
+          "block_id": "p0006_b039"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_fig_012.png"
+          },
+          "bbox": [
+            89,
+            532,
+            474,
+            768
+          ],
+          "block_id": "p0006_b040"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_fig_013.png"
+          },
+          "bbox": [
+            815,
+            21,
+            891,
+            78
+          ],
+          "block_id": "p0006_b041"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_fig_014.png"
+          },
+          "bbox": [
+            507,
+            530,
+            906,
+            746
+          ],
+          "block_id": "p0006_b042"
+        }
+      ],
+      "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+    },
+    {
+      "page_no": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ال",
+          "bbox": [
+            2,
+            1,
+            3,
+            2
+          ],
+          "block_id": "p0007_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أبرز التطورات الشهرية - أغسطس :7١77 خكل 1 المساهمة النسبية في المعدل الشهري التضكم العام",
+          "bbox": [
+            2,
+            3,
+            50,
+            4
+          ],
+          "block_id": "p0007_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "انخفض المعدل الشهري لتضخم السلع الغذائية للشهر الثالث على التوالي مسجلا السلع الغذائية الأساسية ك.",
+          "bbox": [
+            2,
+            4,
+            56,
+            5
+          ],
+          "block_id": "p0007_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "سالب ١,١/زء ليسهم بنحو سالب ١87, نقطة مئوية في المعدل الشهري للتضخم ١ الله السحية لماه ري 0",
+          "bbox": [
+            2,
+            6,
+            51,
+            7
+          ],
+          "block_id": "p0007_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "8 8 مجموعة السلع الأستهلاكية 1 8",
+          "bbox": [
+            2,
+            8,
+            19,
+            8
+          ],
+          "block_id": "p0007_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "العام. وجاء ذلك مدفوعا بشكل أسامي بالتطورات الآتية: 0 1",
+          "bbox": [
+            2,
+            9,
+            30,
+            10
+          ],
+          "block_id": "p0007_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> سجلت أسعار مجموعة الخضروات والفواكه الطازجة سالب 5,02 لتسهم ١ | / ١ 1 إجاا 0",
+          "bbox": [
+            2,
+            11,
+            41,
+            12
+          ],
+          "block_id": "p0007_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بنحو سالب ٠0, نقطة مئوية في المعدل الشهري للتضخم العام. ويعكس ذلك ل يد بارال اليا 7",
+          "bbox": [
+            2,
+            12,
+            46,
+            13
+          ],
+          "block_id": "p0007_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بصورة رئيسية تراجع أسعار الخضروات الطازجة بنسبة 8,7غ» وكذا تراجع أسعار د ذو 4ه 5ه 2 أي بو ده د 3",
+          "bbox": [
+            2,
+            13,
+            50,
+            13
+          ],
+          "block_id": "p0007_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الفواكه الطازجة بنسبة ١7, /زء وذلك خلافا لأنماطهما الموسمية المعتادة. 1 5 370 53 1 م 1 3 3",
+          "bbox": [
+            2,
+            14,
+            46,
+            14
+          ],
+          "block_id": "p0007_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> تراجعت أسعار السلع الغذائية الأساسية إلى سالب ١,١ ن» لتسهم بنحو سالب ل كاه اخ ات",
+          "bbox": [
+            2,
+            15,
+            46,
+            16
+          ],
+          "block_id": "p0007_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "٠, نقطة مئوية في المعدل الشهري للتضخم العام. وجاء هذا الانخفاض مخارى المصدر: البنك المركزي المصري.",
+          "bbox": [
+            2,
+            16,
+            53,
+            17
+          ],
+          "block_id": "p0007_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "للنمط الموسمي المعتاد» وذلك إثر تراجع أسعار الدواجن (إلى سالب )7,53",
+          "bbox": [
+            2,
+            17,
+            36,
+            18
+          ],
+          "block_id": "p0007_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "والأسماك والمأكولات البحرية (إلى سالب »)\"٠9, في حين ارتفعت أسعار بيض",
+          "bbox": [
+            2,
+            18,
+            39,
+            19
+          ],
+          "block_id": "p0007_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المائدة بنسبة 6,١ كز.",
+          "bbox": [
+            2,
+            19,
+            13,
+            20
+          ],
+          "block_id": "p0007_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وسجل المعدل الشهري لتضخم السلع غير الغذائية /ار69. في أغسطس 25١77",
+          "bbox": [
+            2,
+            20,
+            38,
+            21
+          ],
+          "block_id": "p0007_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ليسهم بنحو ١15, نقطة مئوية في المعدل الشهري للتضخم العام» وهو ما يعكس",
+          "bbox": [
+            2,
+            22,
+            40,
+            23
+          ],
+          "block_id": "p0007_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "التطورات التالية:",
+          "bbox": [
+            2,
+            24,
+            11,
+            24
+          ],
+          "block_id": "p0007_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> سجل تضخم مجموعة السلع والخدمات المحددة أسعارها إداريا ١,١ /زء ليسهم شكل - المساهمة النسبية في المعدل الشهري للتضخم الأساسي",
+          "bbox": [
+            2,
+            25,
+            68,
+            26
+          ],
+          "block_id": "p0007_b019"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بمقدار ١77, نقطة مئوية في المعدل الشهري للتضخم العام» وذلك إثر تحريك < (نقطة مئوية)",
+          "bbox": [
+            2,
+            26,
+            47,
+            27
+          ],
+          "block_id": "p0007_b020"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أسعار الكهرباء (باستثناء الشريحة الأولى) بنسبة 7,9 /زء والذي أسهم بمقدار ١, ١9 002",
+          "bbox": [
+            2,
+            27,
+            44,
+            28
+          ],
+          "block_id": "p0007_b021"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "نقطة مئوية في المعدل الشهري للتضخم العام» بينما أسهمت فيه الزيادات مجموعة السلع ا 5",
+          "bbox": [
+            2,
+            28,
+            47,
+            29
+          ],
+          "block_id": "p0007_b022"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الطفيفة في أسعار منتجات التبغ بمقدار ٠,١7 نقطة مئوية. السلع الغذائية الأساسية ها :",
+          "bbox": [
+            2,
+            29,
+            46,
+            30
+          ],
+          "block_id": "p0007_b023"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> ارتفع تضخم مجموعة الخدمات بنسبة ٠05, /زء» ليسهم بمقدار1 ٠,١ نقطة مئوية",
+          "bbox": [
+            2,
+            30,
+            41,
+            31
+          ],
+          "block_id": "p0007_b024"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "في المعدل الشهري للتضخم العام. ويعكس ذلك بشكل رئيسي الزيادة في الإيجارات 0",
+          "bbox": [
+            2,
+            31,
+            43,
+            32
+          ],
+          "block_id": "p0007_b025"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وارتفاع الإنفاق على المطاعم والمقاهي. 0",
+          "bbox": [
+            2,
+            32,
+            22,
+            33
+          ],
+          "block_id": "p0007_b026"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> زاد تضخم مجموعة السلع الاستهلاكية بشكل طفيف بمقدار 1,١/ز» ليسهم |",
+          "bbox": [
+            2,
+            34,
+            39,
+            35
+          ],
+          "block_id": "p0007_b027"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بمقدار ,./ ٠ نقطة مئوية في المعدل الشهري للتضخم العام. وجاء هذا الارتفاع 00 1 5 1 3 3 3 1 5 1 3 3 3 1",
+          "bbox": [
+            2,
+            35,
+            51,
+            36
+          ],
+          "block_id": "p0007_b028"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "مدفوعا بشكل رئيسي بالزيادة في أسعار منتجات التنظيف المنزلية ومنتجات العناية ),' طم 5 2 م ش \"م ا\" ال اشاس تا",
+          "bbox": [
+            2,
+            36,
+            59,
+            37
+          ],
+          "block_id": "p0007_b029"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الشخصية» وذلك رغم استقرار أسعار معظم السلع الاستهلاكية الأخرى. المصدر: البنك المركزي المصري",
+          "bbox": [
+            2,
+            37,
+            51,
+            37
+          ],
+          "block_id": "p0007_b030"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ّل المعدل الشهري للتضخم الأساسي .,\" بزء وذلك انعكاسا لأثر التغيرات",
+          "bbox": [
+            2,
+            38,
+            37,
+            39
+          ],
+          "block_id": "p0007_b031"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وسج",
+          "bbox": [
+            37,
+            38,
+            39,
+            39
+          ],
+          "block_id": "p0007_b032"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المذكورة سابقا. وتحديداء أسهمت الخدمات والسلع الاستهلاكية بنحو 7١ر١ و١١ارء",
+          "bbox": [
+            2,
+            40,
+            40,
+            41
+          ],
+          "block_id": "p0007_b033"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "نقطة مئوية في المعدل الشهري للتضخم الأساسيء على الترتيب» في حين أسهمت فيه",
+          "bbox": [
+            2,
+            41,
+            45,
+            42
+          ],
+          "block_id": "p0007_b034"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "السلع الغذائية الأساسية بنسبة قدرها سالب ١,١4 نقطة مئوية.",
+          "bbox": [
+            2,
+            43,
+            33,
+            44
+          ],
+          "block_id": "p0007_b035"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2",
+          "bbox": [
+            2,
+            45,
+            3,
+            45
+          ],
+          "block_id": "p0007_b036"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_fig_015.png"
+          },
+          "bbox": [
+            101,
+            139,
+            459,
+            319
+          ],
+          "block_id": "p0007_b037"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_fig_016.png"
+          },
+          "bbox": [
+            100,
+            572,
+            455,
+            777
+          ],
+          "block_id": "p0007_b038"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_fig_017.png"
+          },
+          "bbox": [
+            815,
+            21,
+            891,
+            78
+          ],
+          "block_id": "p0007_b039"
+        }
+      ],
+      "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+    },
+    {
+      "page_no": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ال",
+          "bbox": [
+            2,
+            1,
+            3,
+            2
+          ],
+          "block_id": "p0008_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أبرز التطورات السنوية - أغسطس :١ ١77 شكل -4 المساهمة النسبية في المعدل السنوي للتضخم العام",
+          "bbox": [
+            2,
+            3,
+            51,
+            4
+          ],
+          "block_id": "p0008_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "تراجع معدل التضخم السنوي للسلع الغذائية إلى 7,72 في أغسطس ٠١77 مقابل السلع الغائية الاانية طح 6",
+          "bbox": [
+            2,
+            4,
+            53,
+            5
+          ],
+          "block_id": "p0008_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "8 اسل المحدد اسعارها لازي ل ١ ليسهم بنحو 98,1 نقطة مئوية في المعدل السنوي للتضخم 27١177 فى يوليو ٠",
+          "bbox": [
+            2,
+            6,
+            54,
+            7
+          ],
+          "block_id": "p0008_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2 * مجموعة السلع الأستبلاكية لد ا",
+          "bbox": [
+            2,
+            8,
+            20,
+            8
+          ],
+          "block_id": "p0008_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "العام. وبعكس هذا التباطؤ ما يلي: المعدل السنوي للتضخم العام )69( سس 35",
+          "bbox": [
+            2,
+            9,
+            39,
+            10
+          ],
+          "block_id": "p0008_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> تباطؤ تضخم مجموعة الخضروات والفواكه الطازجة إلى \"7,11 في أغسطس 00",
+          "bbox": [
+            2,
+            11,
+            39,
+            12
+          ],
+          "block_id": "p0008_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "7 مقابل 75١0, في يوليو .7١77 ليسهم بنحو ١90, نقطة مئوية في المعدل 0 71 0",
+          "bbox": [
+            2,
+            12,
+            40,
+            13
+          ],
+          "block_id": "p0008_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "السنوي للتضخم العام. ويعكس ذلك تراجع التضخم السنوي لكل من الخضروات 0 |",
+          "bbox": [
+            2,
+            13,
+            41,
+            13
+          ],
+          "block_id": "p0008_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "والفواكه الطازجة» ليسجلا /79,١ و3ره/زء على التوالي. 5452 54ج دي ددج ديه دنفت",
+          "bbox": [
+            2,
+            14,
+            40,
+            14
+          ],
+          "block_id": "p0008_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> ارتفاع تضخم مجموعة السلع الغذائية الأساسية إلى 4,5 / في أغسطس ١١77 1 ا م 1 أن 1 9 5 1 0 5 1 9",
+          "bbox": [
+            2,
+            15,
+            50,
+            16
+          ],
+          "block_id": "p0008_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "مقابل 7,52 في يوليو77١٠. ليسهم بنحو ١,7١ نقطة مئوية في المعدل السنوي ل ل يس اي ا",
+          "bbox": [
+            2,
+            16,
+            45,
+            17
+          ],
+          "block_id": "p0008_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ّى ذلك إلى ارتفاع أسعار اللحوم الحمراء (بنسبة /ار//ا على المصدر: البنك المركزي المصري.",
+          "bbox": [
+            2,
+            17,
+            45,
+            18
+          ],
+          "block_id": "p0008_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أساس سنوي») والزيوت والدهون (بنسبة 5,17 على أساس سنوي») وهو ما حد",
+          "bbox": [
+            2,
+            18,
+            37,
+            19
+          ],
+          "block_id": "p0008_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "منه جزئيا انخفاض أسعار بيض المائدة والدواجن بنسبة ١5,0 /ز وهرء /ز.",
+          "bbox": [
+            2,
+            19,
+            35,
+            20
+          ],
+          "block_id": "p0008_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ارتفع المعدل السنوي لتضخم السلع غير الغذائية إلى /4,91 في أغسطس 7.١77",
+          "bbox": [
+            2,
+            20,
+            40,
+            21
+          ],
+          "block_id": "p0008_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "مقابل 719,١ في يوليو77١٠. ليسهم بمقدار ١51,1 نقطة مئوية في المعدل السنوي",
+          "bbox": [
+            2,
+            22,
+            41,
+            23
+          ],
+          "block_id": "p0008_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ّى هذا الارتفاع إلى ما يلي:",
+          "bbox": [
+            2,
+            24,
+            15,
+            24
+          ],
+          "block_id": "p0008_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ُعر",
+          "bbox": [
+            15,
+            24,
+            16,
+            24
+          ],
+          "block_id": "p0008_b019"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "للتضخم العام. وي",
+          "bbox": [
+            16,
+            24,
+            24,
+            24
+          ],
+          "block_id": "p0008_b020"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> استقرار تضخم مجموعة الخدمات عند /,/ا/7 في أغسطس 27١77 مقابل شكل-0 المساهمة النسبية في المعدل السنوي للتضخم الأساسي",
+          "bbox": [
+            2,
+            25,
+            66,
+            26
+          ],
+          "block_id": "p0008_b021"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "\"ر/17/ في يوليو 27١77 ليسهم بمقدار 51,7 نقطة مئوية في المعدل السنوي (نقطة مئوية)",
+          "bbox": [
+            2,
+            26,
+            45,
+            27
+          ],
+          "block_id": "p0008_b022"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "للتضخم العام» وهو ما يعكس استقرار التضخم عبر معظم الخدمات. ا 0 7-2-2",
+          "bbox": [
+            2,
+            27,
+            38,
+            28
+          ],
+          "block_id": "p0008_b023"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> ارتفاع تضخم مجموعة السلع والخدمات المحددة أسعارها إداريا إلى ١77 / في مجموعة السلع الاستبلاكية م 0",
+          "bbox": [
+            2,
+            29,
+            53,
+            29
+          ],
+          "block_id": "p0008_b024"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أغسطس 2٠١77 مقابل \"١١5, في يوليو77١,7 ليسهم بمقدار1/7,؟ نقطة مئوية التضخم الأساسي تح 6",
+          "bbox": [
+            2,
+            30,
+            50,
+            30
+          ],
+          "block_id": "p0008_b025"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "في المعدل السنوي للتضخم العام. وبعكس هذا الارتفاع زيادة أسعار الكهرياء 4",
+          "bbox": [
+            2,
+            30,
+            39,
+            31
+          ],
+          "block_id": "p0008_b026"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "\"سود 1 111",
+          "bbox": [
+            2,
+            31,
+            8,
+            32
+          ],
+          "block_id": "p0008_b027"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> انخفاض تضخم مجموعة السلع الاستهلاكية إلى ١17,١ في أغسطس 0 5 5452 5452 5525-452 770502",
+          "bbox": [
+            2,
+            33,
+            50,
+            34
+          ],
+          "block_id": "p0008_b028"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "مقابل 2١١5, في يوليو :,7707 ليسهم بمقدار ١,8٠١ نقطة مئوية في المعدل 1 31 و+141311 3531",
+          "bbox": [
+            2,
+            34,
+            47,
+            35
+          ],
+          "block_id": "p0008_b029"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ّى ذلك بشكل رئيسي إلى تراجع تضخم منتجات 5 0 2 5 3 50ت 1ط 2غ",
+          "bbox": [
+            2,
+            35,
+            35,
+            36
+          ],
+          "block_id": "p0008_b030"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ُعر",
+          "bbox": [
+            35,
+            35,
+            36,
+            36
+          ],
+          "block_id": "p0008_b031"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "السنوي للتضخم العام. وي",
+          "bbox": [
+            36,
+            35,
+            48,
+            36
+          ],
+          "block_id": "p0008_b032"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "التنظيف المنزلية» إلى جانب الاستقرار العام في تضخم السلع الاستهلاكية. المصدر: البنك المركزي المصري.",
+          "bbox": [
+            2,
+            36,
+            56,
+            37
+          ],
+          "block_id": "p0008_b033"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "كما ارتفع المعدل السنوي للتضخم الأساسي إلى ١5,5 /ا في أغسطس 7١177 مقابل",
+          "bbox": [
+            2,
+            37,
+            41,
+            38
+          ],
+          "block_id": "p0008_b034"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "51, في يوليو 77072 مدفوعا بالتطورات التي شهدتها البنود المذكورة آنفاء",
+          "bbox": [
+            2,
+            39,
+            38,
+            40
+          ],
+          "block_id": "p0008_b035"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وتفصيلاء أسهم كل من الخدمات والسلع الاستهلاكية في المعدل السنوي للتضخم",
+          "bbox": [
+            2,
+            41,
+            42,
+            41
+          ],
+          "block_id": "p0008_b036"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الأساسي بنحو ٠١,٠١ 995,5 نقطة مئوية على الترتيب» بينما أسهمت فيه السلع",
+          "bbox": [
+            2,
+            42,
+            41,
+            43
+          ],
+          "block_id": "p0008_b037"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الغذائية الأساسية بمقدار ١,7٠١ نقطة مئوية.",
+          "bbox": [
+            2,
+            44,
+            24,
+            45
+          ],
+          "block_id": "p0008_b038"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "3",
+          "bbox": [
+            2,
+            45,
+            3,
+            46
+          ],
+          "block_id": "p0008_b039"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ُعر",
+          "bbox": [
+            45,
+            17,
+            46,
+            18
+          ],
+          "block_id": "p0008_b040"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "للتضخم العام. وي",
+          "bbox": [
+            46,
+            17,
+            54,
+            18
+          ],
+          "block_id": "p0008_b041"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_fig_018.png"
+          },
+          "bbox": [
+            93,
+            110,
+            459,
+            339
+          ],
+          "block_id": "p0008_b042"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_fig_019.png"
+          },
+          "bbox": [
+            104,
+            549,
+            455,
+            729
+          ],
+          "block_id": "p0008_b043"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_fig_020.png"
+          },
+          "bbox": [
+            815,
+            21,
+            891,
+            78
+          ],
+          "block_id": "p0008_b044"
+        }
+      ],
+      "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+    },
+    {
+      "page_no": 9,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "دسم",
+          "bbox": [
+            2,
+            1,
+            5,
+            2
+          ],
+          "block_id": "p0009_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "كن 1 التحليل الشهري للتضخم",
+          "bbox": [
+            2,
+            2,
+            18,
+            3
+          ],
+          "block_id": "p0009_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الطعام والشراب مجموعة السلع الاستهلاكية الخدمات",
+          "bbox": [
+            2,
+            4,
+            27,
+            5
+          ],
+          "block_id": "p0009_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الحبوب والخبز الملابس الإيجار العادي (قانون الإيجارات الجديد)",
+          "bbox": [
+            2,
+            5,
+            32,
+            6
+          ],
+          "block_id": "p0009_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "اللحوم الأقمشة إيجار محتسب للمسكن",
+          "bbox": [
+            2,
+            7,
+            21,
+            8
+          ],
+          "block_id": "p0009_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الأسماك والمأكولات البحرية أغطية القدم خدمات المستشفيات",
+          "bbox": [
+            2,
+            9,
+            32,
+            9
+          ],
+          "block_id": "p0009_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "اللبن والجبن والبيض المواد اللازمة لصيانة المسكن واصلاحه خدمات النقل",
+          "bbox": [
+            2,
+            10,
+            38,
+            11
+          ],
+          "block_id": "p0009_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الزيوت والدهون الأثاث والتجهيزات خدمات الإنترنت والتليفون المحمول",
+          "bbox": [
+            2,
+            12,
+            36,
+            13
+          ],
+          "block_id": "p0009_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الفواكه الجافة السجاد وأغطية الأرضيات الأخرى الخدمات الترفيهية والرياضية",
+          "bbox": [
+            2,
+            13,
+            39,
+            14
+          ],
+          "block_id": "p0009_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الخضروات المحفوظة والمصنعة المفروشات المنزلية الخدمات الثقافية",
+          "bbox": [
+            2,
+            15,
+            36,
+            16
+          ],
+          "block_id": "p0009_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الخضروات الجافة (البقوليات) الأجهزة المنزلية رحلات الحج والعمرة",
+          "bbox": [
+            2,
+            17,
+            34,
+            17
+          ],
+          "block_id": "p0009_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "السكر والأغذية السكرية الأدوات الزجاجية وأدوات المائدة والأدوات المنزلية المطاعم والمقاهي",
+          "bbox": [
+            2,
+            18,
+            45,
+            19
+          ],
+          "block_id": "p0009_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "منتجات غذائية أخرى الأدوات ومعدات المنازل والحدائق خدمات الفنادق",
+          "bbox": [
+            2,
+            20,
+            33,
+            21
+          ],
+          "block_id": "p0009_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المشروبات منتجات النظافة المنزلية التعليم الخاص",
+          "bbox": [
+            2,
+            21,
+            28,
+            22
+          ],
+          "block_id": "p0009_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أصناف منزلية أخرى غير معمرة رحلات المصايف والمشاتي",
+          "bbox": [
+            2,
+            22,
+            29,
+            23
+          ],
+          "block_id": "p0009_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "شراء المركبات الأجور",
+          "bbox": [
+            2,
+            23,
+            12,
+            24
+          ],
+          "block_id": "p0009_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "قطع الغيار ومستلزمات معدات النقل الشخصي خدمات تنظيف واصلاح وتأجير الملابس وأغطية القدم",
+          "bbox": [
+            2,
+            24,
+            49,
+            25
+          ],
+          "block_id": "p0009_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "زيوت وشحوم الخدمات الخاصة بصيانة المسكن واصلاحه",
+          "bbox": [
+            2,
+            25,
+            28,
+            26
+          ],
+          "block_id": "p0009_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "معدات خدمات الهاتف والفاكس الخدمات الأخرى كخدمات الحراسة والبستنة",
+          "bbox": [
+            2,
+            26,
+            36,
+            27
+          ],
+          "block_id": "p0009_b019"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الأصناف والمعدات الترفيهية الأخرى ومتعلقاتها أجر خادمة/طباخ ليوم كامل",
+          "bbox": [
+            2,
+            27,
+            37,
+            28
+          ],
+          "block_id": "p0009_b020"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "معدات الصوت والصورة ومعدات التصوير إصلاح الأجهزة المنزلية",
+          "bbox": [
+            2,
+            28,
+            32,
+            29
+          ],
+          "block_id": "p0009_b021"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الأدوات الشخصية غير المصنفة صيانة واصلاح معدات الصوت والصورة",
+          "bbox": [
+            2,
+            29,
+            35,
+            29
+          ],
+          "block_id": "p0009_b022"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أمتعة شخصية أتعاب الأطباء",
+          "bbox": [
+            2,
+            30,
+            16,
+            30
+          ],
+          "block_id": "p0009_b023"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الكتب صيانة وإصلاح معدات النقل الشخصي",
+          "bbox": [
+            2,
+            30,
+            23,
+            31
+          ],
+          "block_id": "p0009_b024"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الأدوات الكتابية ومواد الرسم دروس خصوصية",
+          "bbox": [
+            2,
+            31,
+            23,
+            32
+          ],
+          "block_id": "p0009_b025"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المنتجات والأجهزة والمعدات الطبية الحلاقة وقص الشعر",
+          "bbox": [
+            2,
+            32,
+            29,
+            33
+          ],
+          "block_id": "p0009_b026"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "4",
+          "bbox": [
+            2,
+            34,
+            3,
+            35
+          ],
+          "block_id": "p0009_b027"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0009_fig_021.png"
+          },
+          "bbox": [
+            815,
+            21,
+            891,
+            78
+          ],
+          "block_id": "p0009_b028"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "other",
+            "description": "Empty table detected on unextracted page; pending OCR/VLM."
+          },
+          "bbox": [
+            50,
+            129,
+            936,
+            630
+          ],
+          "block_id": "p0009_b029"
+        }
+      ]
+    },
+    {
+      "page_no": 10,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "امل",
+          "bbox": [
+            2,
+            1,
+            4,
+            2
+          ],
+          "block_id": "p0010_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "عل التحليل الشهري للتضخم",
+          "bbox": [
+            2,
+            2,
+            17,
+            3
+          ],
+          "block_id": "p0010_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "جدول -3 الرقم القياسي لأسعار المستهلكين ومكوناته الرئيسية/٠",
+          "bbox": [
+            2,
+            3,
+            34,
+            4
+          ],
+          "block_id": "p0010_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "يوار أغسطس ١057.",
+          "bbox": [
+            2,
+            4,
+            11,
+            5
+          ],
+          "block_id": "p0010_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الأوزان أغسطس ١070102 أغسطس ٠١77 9 إلى أغسطس",
+          "bbox": [
+            2,
+            5,
+            27,
+            6
+          ],
+          "block_id": "p0010_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "إلى أغسطس 0 بام",
+          "bbox": [
+            2,
+            6,
+            11,
+            7
+          ],
+          "block_id": "p0010_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1 002",
+          "bbox": [
+            2,
+            7,
+            5,
+            8
+          ],
+          "block_id": "p0010_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "كنسبة مئوية\"/ رقم قياسي رقم قياسي التغير كنسبة مئوية",
+          "bbox": [
+            2,
+            8,
+            32,
+            8
+          ],
+          "block_id": "p0010_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "سنة الأساس: متوسط عام ٠٠١ - )75١١9/570١(8",
+          "bbox": [
+            2,
+            9,
+            24,
+            9
+          ],
+          "block_id": "p0010_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الرقم القياسي العام ١ بن لفاس 1ن ١0",
+          "bbox": [
+            2,
+            9,
+            21,
+            10
+          ],
+          "block_id": "p0010_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "| المشروبات +",
+          "bbox": [
+            2,
+            10,
+            9,
+            11
+          ],
+          "block_id": "p0010_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "لطعام والمشروبات غير لا 10 701 ا تكله",
+          "bbox": [
+            2,
+            11,
+            21,
+            12
+          ],
+          "block_id": "p0010_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الكحولية",
+          "bbox": [
+            2,
+            12,
+            7,
+            13
+          ],
+          "block_id": "p0010_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المشروبات الكحولية والدخان 6 كل 10 ا 91١",
+          "bbox": [
+            2,
+            13,
+            22,
+            14
+          ],
+          "block_id": "p0010_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الملابس والأحذية 1ك 3 1 ان ١",
+          "bbox": [
+            2,
+            14,
+            16,
+            15
+          ],
+          "block_id": "p0010_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المسكن والمياه والكهرباء 0 010 كنض ا نه",
+          "bbox": [
+            2,
+            15,
+            22,
+            16
+          ],
+          "block_id": "p0010_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "والغاز",
+          "bbox": [
+            2,
+            16,
+            5,
+            17
+          ],
+          "block_id": "p0010_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الأثاث والتجهيزات والمعدات",
+          "bbox": [
+            2,
+            17,
+            15,
+            18
+          ],
+          "block_id": "p0010_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المتزلية لين ااا 11 لان م",
+          "bbox": [
+            2,
+            18,
+            14,
+            18
+          ],
+          "block_id": "p0010_b019"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الرعاية الصحية 610 0 دض 0 ند",
+          "bbox": [
+            2,
+            19,
+            17,
+            19
+          ],
+          "block_id": "p0010_b020"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "النقل والمواصلات 13 1 ل ان 23",
+          "bbox": [
+            2,
+            19,
+            17,
+            20
+          ],
+          "block_id": "p0010_b021"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الاتصالات السلكية",
+          "bbox": [
+            2,
+            20,
+            12,
+            21
+          ],
+          "block_id": "p0010_b022"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "5 506 6 1",
+          "bbox": [
+            2,
+            21,
+            7,
+            22
+          ],
+          "block_id": "p0010_b023"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "واللاسلكية ا\" روسن ١1 ١",
+          "bbox": [
+            2,
+            22,
+            14,
+            23
+          ],
+          "block_id": "p0010_b024"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الثقافة والترفيه 3 80 6 ان 0",
+          "bbox": [
+            2,
+            23,
+            17,
+            24
+          ],
+          "block_id": "p0010_b025"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "التعليم 0, يسداكقن 9001 000 لاا",
+          "bbox": [
+            2,
+            24,
+            19,
+            25
+          ],
+          "block_id": "p0010_b026"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المطاعم والفنادق ل خوك رق كن كس /ا0ر. ل",
+          "bbox": [
+            2,
+            25,
+            22,
+            26
+          ],
+          "block_id": "p0010_b027"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "سلع وخدمات متنوعة رع 8 101 16 يقل",
+          "bbox": [
+            2,
+            26,
+            20,
+            27
+          ],
+          "block_id": "p0010_b028"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "إجماليات مختارة",
+          "bbox": [
+            2,
+            27,
+            10,
+            28
+          ],
+          "block_id": "p0010_b029"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الخضروات والفواكه7/ 0, 11 ل رطضا 60١ 01 -",
+          "bbox": [
+            2,
+            28,
+            23,
+            28
+          ],
+          "block_id": "p0010_b030"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "السلع والخدمات المحددة",
+          "bbox": [
+            2,
+            29,
+            13,
+            29
+          ],
+          "block_id": "p0010_b031"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ِ 6 ٠",
+          "bbox": [
+            2,
+            29,
+            4,
+            30
+          ],
+          "block_id": "p0010_b032"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ء",
+          "bbox": [
+            4,
+            29,
+            4,
+            30
+          ],
+          "block_id": "p0010_b033"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أمسعارها إداريا 1 لاض فى ل د",
+          "bbox": [
+            2,
+            30,
+            16,
+            31
+          ],
+          "block_id": "p0010_b034"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الطعام مستبعدا منه",
+          "bbox": [
+            2,
+            31,
+            12,
+            32
+          ],
+          "block_id": "p0010_b035"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الخضروات والقواكه 05 03 لس لوه د رع",
+          "bbox": [
+            2,
+            32,
+            20,
+            33
+          ],
+          "block_id": "p0010_b036"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "السلع الاستهلاكية ١ 073 1 0 حل",
+          "bbox": [
+            2,
+            33,
+            18,
+            34
+          ],
+          "block_id": "p0010_b037"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الخدمات 0 فسن نا و 0 ااا",
+          "bbox": [
+            2,
+            34,
+            14,
+            35
+          ],
+          "block_id": "p0010_b038"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الرقم القياسي الأساسي (ع)©06: احرف ١لارهع 7\" نضضير 6ن ١",
+          "bbox": [
+            2,
+            35,
+            32,
+            36
+          ],
+          "block_id": "p0010_b039"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "\" الجهاز المركزي للتعبثة العامة والإحصاءء والبنك المركزي المصري.",
+          "bbox": [
+            2,
+            36,
+            35,
+            37
+          ],
+          "block_id": "p0010_b040"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "\" الأوزان المستخدمة في إعداد الرقم القياسي العام لأسعار المستهلكين مشتقة من نتائج بحث الدخل والإنفاق والاستهلاك لعام .7١/1107//1",
+          "bbox": [
+            2,
+            37,
+            68,
+            38
+          ],
+          "block_id": "p0010_b041"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "\" مستبعدا منها البقول الجافة والفواكه الجافة والخضروات المحفوظة والمصنعة.",
+          "bbox": [
+            2,
+            38,
+            40,
+            38
+          ],
+          "block_id": "p0010_b042"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "5",
+          "bbox": [
+            2,
+            39,
+            3,
+            39
+          ],
+          "block_id": "p0010_b043"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0010_fig_022.png"
+          },
+          "bbox": [
+            815,
+            21,
+            891,
+            78
+          ],
+          "block_id": "p0010_b044"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "other",
+            "description": "Empty table detected on unextracted page; pending OCR/VLM."
+          },
+          "bbox": [
+            103,
+            173,
+            913,
+            792
+          ],
+          "block_id": "p0010_b045"
+        }
+      ],
+      "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0010_page.png"
+    },
+    {
+      "page_no": 11,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "اليك",
+          "bbox": [
+            2,
+            1,
+            5,
+            2
+          ],
+          "block_id": "p0011_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "6 179نال ح عقوع1ع] ووع ترط الفالمكتااضي",
+          "bbox": [
+            2,
+            2,
+            23,
+            3
+          ],
+          "block_id": "p0011_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "065212111 512 0119م 9ع1] ررععء]آ )0 و5ع01»60 211)",
+          "bbox": [
+            2,
+            3,
+            26,
+            4
+          ],
+          "block_id": "p0011_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "))11( انع ] 10] علسدظ لدتطضمعن) عط 10 )0)211( ععااتسصصدهن) 721102 التتداعدم0153 عط1 - امرع]ا رمدتو",
+          "bbox": [
+            2,
+            4,
+            53,
+            5
+          ],
+          "block_id": "p0011_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "اطع لطال1ء70 21], 150260] الطعتطء70 ع'1 065222111. 56121 0119م 95ع؟! 511 ررععء1! )0 060160 عدا",
+          "bbox": [
+            2,
+            5,
+            49,
+            6
+          ],
+          "block_id": "p0011_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "022 بأخرعء:1عم 00.02 رختعء2ءم 00.91 12 21121161 3101621620 تلتقمد عط 10 عأقتز عطا لخد رعاتت عوستلدع1",
+          "bbox": [
+            2,
+            6,
+            55,
+            7
+          ],
+          "block_id": "p0011_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "كتط'! .أخصعءء«عم 05.91 2) 062121212221 0512 5377 121 أطتامعء510 عغط'1 .:65[17عع52ع رأصءءرعم 05.91",
+          "bbox": [
+            2,
+            7,
+            52,
+            8
+          ],
+          "block_id": "p0011_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "5102 عط 022 دع تسمتقط 7 50121121 أضع \"تنك 10 اتاعمطووع ووه ذثعع]]تلتصصمدهن) عط واععل؟ع\" سماكاععل0",
+          "bbox": [
+            2,
+            8,
+            55,
+            8
+          ],
+          "block_id": "p0011_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "211) 51101762:1 عط) عع2زو 10014110",
+          "bbox": [
+            2,
+            9,
+            20,
+            9
+          ],
+          "block_id": "p0011_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "21ع0116مم0عع5 95 0621315200 ,عع3م لع1015 2 2] 71015 01 5ع لاللاطمء 071اع3 علتلطامممعء ,لإللةطه10",
+          "bbox": [
+            2,
+            9,
+            52,
+            10
+          ],
+          "block_id": "p0011_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0 11717 52011020. ل مقططعل 0م105 023 ,ااأطتمااعع12ا :0117م ع02 ألمع او 1واعم ١,11210",
+          "bbox": [
+            2,
+            10,
+            43,
+            11
+          ],
+          "block_id": "p0011_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "7516121 لاع نامط)-12021ع1 51115510 713101421121( 5612102006, 771221 550162 لعتامتاصمه 7102026 كقط",
+          "bbox": [
+            2,
+            11,
+            55,
+            12
+          ],
+          "block_id": "p0011_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1 عطلا ما ععمهماد 721100 (2179أع2022 51101112 2 طلتهأطتقطط م1 ككلصة6 21121عت ع طتامحطه2م لع 1510]",
+          "bbox": [
+            2,
+            12,
+            55,
+            13
+          ],
+          "block_id": "p0011_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "051 7االاععع1 5م6110 '(18ع0ه ,كاع11222 7100212100 طلط1/11 500610202. عتلامممءع»ء ع تكتلأععموع1]",
+          "bbox": [
+            2,
+            13,
+            51,
+            14
+          ],
+          "block_id": "p0011_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "رعلتطتكطوع!8] .كلدعم 0ع1ء001111-15185ء تاعطا دامع عستاععل 2 ع01101101 ,اإأمتهارععمن لعمعغطع اعط للصمة",
+          "bbox": [
+            2,
+            14,
+            56,
+            15
+          ],
+          "block_id": "p0011_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "+5 511116111 51160167021, اأمععلء7910 لع [طتطعرةء ع تكقط و5ع116م 017ممتصدمء 1011 تالمع",
+          "bbox": [
+            2,
+            15,
+            49,
+            16
+          ],
+          "block_id": "p0011_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0 ع1201ع112ال ومتقطاع 1001110 لدطماع عط ,الدناء710 .5اع11301 550162 520110202 لمعل لعطنه :19ممناك",
+          "bbox": [
+            2,
+            16,
+            53,
+            17
+          ],
+          "block_id": "p0011_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1م2115 022 ,02011085ت 131عمقصطةآ تتعغطعة ,أعتاخدمء 021م1عع1 عع ناودع :1112117اع311م 51511, عمتاة1[دءع5ء",
+          "bbox": [
+            2,
+            17,
+            56,
+            18
+          ],
+          "block_id": "p0011_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "51210.",
+          "bbox": [
+            2,
+            18,
+            6,
+            18
+          ],
+          "block_id": "p0011_b019"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "8 1612610عه610 101101 2 01 0125م 6202 20 21 15ا7امطع 2010 1دع 101 أموع102: عط ,/117هع50ع22001",
+          "bbox": [
+            2,
+            19,
+            49,
+            19
+          ],
+          "block_id": "p0011_b020"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0 01 2062160021 2 5217101101 ,1917اع2 عتمامممعء ذه أعتاكدمء لممملوع1 عطا 10 أعومصص!ا عدمء 002 عطا",
+          "bbox": [
+            2,
+            19,
+            51,
+            20
+          ],
+          "block_id": "p0011_b021"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0 021102 ع1285ه12: 11171 715املع )0[10 لمع1 أقطا كاععء[10م 180 عطا ,بطعنو وخ 6202. )10 طم[ أمععمعم",
+          "bbox": [
+            2,
+            20,
+            51,
+            21
+          ],
+          "block_id": "p0011_b022"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "اع7ع1 هط م61 ععدعع1ء71202 لاع نا0ط) ,ل613طء]0م 771015 52111120161 ]0م010 6117 62/5202, لآ 1م01 اماععاعم",
+          "bbox": [
+            2,
+            21,
+            54,
+            22
+          ],
+          "block_id": "p0011_b023"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "-22320ع0 أقطا ذأوءع5515 017]ع3[6آ1 735 ]1م010 ألعككنكء عغطا ,لاع ملل معءعى 7202. 118 (إ0 لعاععمء 15١",
+          "bbox": [
+            2,
+            22,
+            51,
+            23
+          ],
+          "block_id": "p0011_b024"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "لطاع اتامطد عطا م1 0ع!11221 متقمطع 111/71 دعتتاووع1م 75120002 اخصطا مع كتيل",
+          "bbox": [
+            2,
+            23,
+            42,
+            24
+          ],
+          "block_id": "p0011_b025"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "\"1 ,أمععمعم 3.41 م1 لعموء 6202 126ل 1 501621101 عم11للدعط 1211123 501100, 112605ما عستلضدعع 1]",
+          "bbox": [
+            2,
+            24,
+            51,
+            25
+          ],
+          "block_id": "p0011_b026"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "100: 1311102 ,علتطتتتصوع8] .أمععمعم 4.0 عالتندوع0 مغ 17لع11222 ع متصنتاعءع 50 شاكمآا عستللدعط (إلطتصمحط",
+          "bbox": [
+            2,
+            25,
+            59,
+            26
+          ],
+          "block_id": "p0011_b027"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "لالطاطمطط عنتامدعل ,أععللء عقو ع1ط0121:012نا له ع متاعع1ل2ع1 نراعع131 ,أمعععم 3.41 م1 نا 0ع05ء 1202لا",
+          "bbox": [
+            2,
+            26,
+            53,
+            27
+          ],
+          "block_id": "p0011_b028"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "10: 023 عطتللدعط (الطتاطمطط طامظ .طأغطمط2 15ام10اكع1م عطا امآ المععمعم 3.0 م1 عمتنتوتعاءععع10 د5عتستمم ول",
+          "bbox": [
+            2,
+            27,
+            59,
+            28
+          ],
+          "block_id": "p0011_b029"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1320536 161113 10 50162015510 13110225 عغطا عطتاعع11ع] ,وعم ماع13 لوع11مأكقط تاعطا تتاماع6 عنته دع متلدع1]",
+          "bbox": [
+            2,
+            28,
+            58,
+            28
+          ],
+          "block_id": "p0011_b030"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1025",
+          "bbox": [
+            2,
+            29,
+            5,
+            29
+          ],
+          "block_id": "p0011_b031"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0011_fig_023.png"
+          },
+          "bbox": [
+            116,
+            25,
+            210,
+            95
+          ],
+          "block_id": "p0011_b032"
+        }
+      ],
+      "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0011_page.png"
+    },
+    {
+      "page_no": 12,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "عأ 1عاءع62 1111 112005طآا عمتللدعط [قناقطة أقطا عندء1021 كممتاءعء[10م 818ن) 1001100, عطا 01 عمتلمتن']",
+          "bbox": [
+            2,
+            1,
+            54,
+            2
+          ],
+          "block_id": "p0012_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": ")12ل 6202 331/1: عطا له لعاعء[10م مقطا ععدم عئ19ء00227 ع1022 2 غد ألء612 6202, )30 داع تامغطا",
+          "bbox": [
+            2,
+            2,
+            47,
+            3
+          ],
+          "block_id": "p0012_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0653-0205 2 53 1اع7 53 كاألعطامماء 960 ع126-عع مقطاعءىرء 16210721 75: 01160مم05 51 الاعلطووء552 '1 511",
+          "bbox": [
+            2,
+            3,
+            53,
+            4
+          ],
+          "block_id": "p0012_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ماععلآء عقوط ع1طة112501ا 1152م ماعط 1111 دأمعحدمم1ء 860 عدعط'1 .وعتتاووع1م (126000217كصا صا عستاععل",
+          "bbox": [
+            2,
+            4,
+            54,
+            5
+          ],
+          "block_id": "p0012_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "8 ,5أ1ع10 615215 طاعدع1 لله عمطتاعع1 720112117ع مغ لعاععمه 51 201621101 اعتطن؟ تتعاكد 01 30 6202,",
+          "bbox": [
+            2,
+            5,
+            52,
+            6
+          ],
+          "block_id": "p0012_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "5 111/71 طلهم 2501621101510 لعاعء[10م عط'1 7202. 28 م1 ز.م.م 2 غ) المععععم 7 10 اعماع1 لعاعع ةا عطا طلا",
+          "bbox": [
+            2,
+            6,
+            52,
+            7
+          ],
+          "block_id": "p0012_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "13ء0-1ناللعطط7 عع 11171 طاعتط؟ا ,ععمماد لإكهاع002 غطع0 (إأعتدناوءع02 مه 6(( لعطلهأكناد",
+          "bbox": [
+            2,
+            7,
+            45,
+            8
+          ],
+          "block_id": "p0012_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": ",5كك511[ ل0عمعءأطاعاعط ما أعع015[ كلتقططع1] 10016110 0ه كما عغطا ,دوع اعطتعمعل8 .0ع1ماعطة كمملماععمعء",
+          "bbox": [
+            2,
+            8,
+            54,
+            8
+          ],
+          "block_id": "p0012_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "023 ع0 ع5 ع1511 21 كأاع 771010021 لاععع] عوء 961 011106 اعتط؟ باع الخدم 10 ععمعع تتاوع عطا تإأطهامم",
+          "bbox": [
+            2,
+            9,
+            51,
+            9
+          ],
+          "block_id": "p0012_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "79511526121 1211611.",
+          "bbox": [
+            2,
+            9,
+            13,
+            10
+          ],
+          "block_id": "p0012_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "02513121222 01 065823121 5عغ31 (إ112مم نزععا ممعع1! 0 0عل10عع0 حفط 08 عطا ,عثامطة عطا 10 217 مآ",
+          "bbox": [
+            2,
+            11,
+            51,
+            12
+          ],
+          "block_id": "p0012_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "-آعااء6 5(( 0611022115 1021102, أموعع101 عطا 170 ع128ع13 10 21513201 أدع 16101 لدع1 0515م 7112 ناوع02",
+          "bbox": [
+            2,
+            12,
+            52,
+            13
+          ],
+          "block_id": "p0012_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "عع االلقتدطهن) عط'1] .عمتاأععمط 8) أكة! عطا ما لعنتةم طم داألعططمماع نمع ع31مطمعع70ع221 لعاعع مه مقطا",
+          "bbox": [
+            2,
+            13,
+            53,
+            14
+          ],
+          "block_id": "p0012_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "10 5171110 550110202, ع20121مع6 701571285ء 50 06535 ع623]5 '1215اع2022 511 ع]13اله7ء 01 عتاصتاصمك 1117",
+          "bbox": [
+            2,
+            14,
+            56,
+            15
+          ],
+          "block_id": "p0012_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": ".ككا51 10 عه623126 عطتلتهة127م عط 022 ,ل1ماع6[26 0ه كما 0عأموعع101 عط ,دعتتاووع1م 7132010211201",
+          "bbox": [
+            2,
+            15,
+            52,
+            15
+          ],
+          "block_id": "p0012_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ءاطع 1 0غ ع1]21وعط غ102 111/71 002 711125 عه11م م1 لعا للتصام» 97101111 كممتممطع] 21/7) عطا ,لدعطه عمك[همآ",
+          "bbox": [
+            2,
+            16,
+            57,
+            16
+          ],
+          "block_id": "p0012_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1362 عط 1 أع]813 01 105ناأء1: 10631101 ع1تاكطء م1 عط اتن :0113م",
+          "bbox": [
+            2,
+            16,
+            34,
+            17
+          ],
+          "block_id": "p0012_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "7104665 71102 17داع2011",
+          "bbox": [
+            2,
+            18,
+            14,
+            19
+          ],
+          "block_id": "p0012_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": ".0.6 © [1100. 751211011",
+          "bbox": [
+            2,
+            20,
+            14,
+            21
+          ],
+          "block_id": "p0012_b019"
+        }
+      ],
+      "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0012_page.png"
+    },
+    {
+      "page_no": 13,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "مايا",
+          "bbox": [
+            2,
+            1,
+            4,
+            2
+          ],
+          "block_id": "p0013_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "مز كلض بيان صحفي ؟ يوليو 7١575",
+          "bbox": [
+            2,
+            2,
+            20,
+            3
+          ],
+          "block_id": "p0013_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "لجنة السياسة النقدية تقرر الإبقاء على أسعار العائد الأساسية دون تغيير",
+          "bbox": [
+            2,
+            3,
+            39,
+            4
+          ],
+          "block_id": "p0013_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "القاهرة. مصر -_- قررت لجنة السياسة النقدية للبنك المركزي المصري في اجتماعها يوم الخميس الموافق 4",
+          "bbox": [
+            2,
+            4,
+            53,
+            5
+          ],
+          "block_id": "p0013_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "يوليو ٠١57 الإبقاء على أسعار العائد الأساسية دون تغيير. وعليه, تقرر تثبيت سعري عائد الإيداع والإقراض لليلة",
+          "bbox": [
+            2,
+            5,
+            57,
+            6
+          ],
+          "block_id": "p0013_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "واحدة وسعر العملية الرئيسية للبنك المركزي عند /١9,٠٠ و0٠8.,٠/77 و0٠9,5١72 على الترتيب. كما تم الإبقاء",
+          "bbox": [
+            2,
+            6,
+            54,
+            7
+          ],
+          "block_id": "p0013_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "على سعر الانتمان والخصم عند .2١4,5٠ ويأتي هذا القرار انعكاسا لتقييم اللجنة لآخر تطورات التضخم وتوقعاته",
+          "bbox": [
+            2,
+            7,
+            55,
+            8
+          ],
+          "block_id": "p0013_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "منذ اجتماعها السابق.",
+          "bbox": [
+            2,
+            8,
+            12,
+            8
+          ],
+          "block_id": "p0013_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "على الصعيد العالمي» واصل النشاط الاقتصادي نموه بوتيرة أبطأء مقيدا بالتوترات الجيوسياسية» واستمرار حالة عدم",
+          "bbox": [
+            2,
+            9,
+            59,
+            9
+          ],
+          "block_id": "p0013_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "اليقين بشأن السياسات التجارية» وضعف الطلب العالمي. ورغم تراجع معدلات التضخم في العديد من الاقتصاداتء فلا",
+          "bbox": [
+            2,
+            9,
+            59,
+            10
+          ],
+          "block_id": "p0013_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "تزال الضغوط التضخمية قائمة» وإن تفاوتت حدتهاء مما دفع البنوك المركزية إلى مواصلة اتباع سياسات نقدية حذرة",
+          "bbox": [
+            2,
+            10,
+            58,
+            11
+          ],
+          "block_id": "p0013_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "اتساقا مع الأوضاع الاقتصادية لكل دولة. وفيما يخص أسواق السلع الأساسية» شهدت أسعار الطاقة زيادة في الآونة",
+          "bbox": [
+            2,
+            11,
+            56,
+            12
+          ],
+          "block_id": "p0013_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الأخيرة وسط تصاعد حالة عدم اليقين» بعد أن كانت قد تراجعت جزئيا من ارتفاعاتها الأخيرة عقب اندلاع الصراع.",
+          "bbox": [
+            2,
+            12,
+            54,
+            13
+          ],
+          "block_id": "p0013_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وفي الوقت نفسه؛ شهدت أسعار السلع الزراعية أنماطا متباينة» مما يعكس تفاوت ظروف العرض والطلب عبر مختلف",
+          "bbox": [
+            2,
+            13,
+            58,
+            14
+          ],
+          "block_id": "p0013_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ْرضة لتصاعد حدة المخاطرء لا سيما تفاقم الصراع الإقليمي» وتشديد الأوضاع",
+          "bbox": [
+            2,
+            14,
+            39,
+            15
+          ],
+          "block_id": "p0013_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ُ",
+          "bbox": [
+            39,
+            14,
+            39,
+            15
+          ],
+          "block_id": "p0013_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الأسواق. وعليه» تظل الآفاق العالمية ع",
+          "bbox": [
+            39,
+            14,
+            57,
+            15
+          ],
+          "block_id": "p0013_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الماليةء واضطرابات سلاسل الإمداد.",
+          "bbox": [
+            2,
+            15,
+            19,
+            16
+          ],
+          "block_id": "p0013_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وفيما يتعلق بالأوضاع المحلية» تشير تقديرات البنك المركزي الأولية للربع الثاني من عام ٠١57 إلى تباطؤ طفيف",
+          "bbox": [
+            2,
+            16,
+            59,
+            17
+          ],
+          "block_id": "p0013_b019"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "في معدل نمو الناتج المحلي الإجمالي الحقيقي انعكاسا للتأثير السلبي للصراع الإقليمي على النشاط الاقتصاديء وذلك",
+          "bbox": [
+            2,
+            17,
+            61,
+            18
+          ],
+          "block_id": "p0013_b020"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بعد أن شهد النمو تراجعا محدودا إلى \"55٠ في الربع الأول من عام .5١77 وبناء عليه» من المتوقع أن تبلغ تقديرات",
+          "bbox": [
+            2,
+            18,
+            55,
+            18
+          ],
+          "block_id": "p0013_b021"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "البنك المركزي المصري لنمو الناتج المحلي الإجمالي الحقيقي نحو /5,٠ في المتوسط للسنة المالية ©5١٠؟575/5١32",
+          "bbox": [
+            2,
+            19,
+            58,
+            19
+          ],
+          "block_id": "p0013_b022"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "مع استمرار الناتج دون طاقته القصوىء وإن كان من المتوقع أن يقترب تدريجيا من هذا المستوى بحلول النصف",
+          "bbox": [
+            2,
+            19,
+            54,
+            20
+          ],
+          "block_id": "p0013_b023"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الأول من عام .٠5١777 وبالتالي» يشير المسار الحالي لفجوة الناتج إلى أن الضغوط التضخمية من جانب الطلب سوف",
+          "bbox": [
+            2,
+            20,
+            57,
+            21
+          ],
+          "block_id": "p0013_b024"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "تظل محدودة على المدى القصير.",
+          "bbox": [
+            2,
+            21,
+            17,
+            22
+          ],
+          "block_id": "p0013_b025"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وفيما يتعلق بتطورات التض خم. تراجع المعدل السنوي للتض خم العام في يونيو ٠١757 إلى 7,5 ١2؛ مع انخفاض",
+          "bbox": [
+            2,
+            22,
+            55,
+            23
+          ],
+          "block_id": "p0013_b026"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "معدله الشهري بشكل ملحوظ مسجلا سالب .7٠5,0 وفيما يتعلق بالمعدل السنوي للتضخم الأساسيء فقد شهد زيادة",
+          "bbox": [
+            2,
+            23,
+            57,
+            24
+          ],
+          "block_id": "p0013_b027"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "طفيفة إلى 7,5 7١ انعكاسا للأثر غير المواتي لفترة الأساسء وذلك رغم تباطؤ تطوراته الشهرية إلى 7٠7,0 مقارنة",
+          "bbox": [
+            2,
+            24,
+            57,
+            25
+          ],
+          "block_id": "p0013_b028"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بالشهر السابق. وجاءت التطورات في كل من التضخم العام والأساسي أقل من أنماطهما المعتادة» مما يعكس التلاشي",
+          "bbox": [
+            2,
+            25,
+            57,
+            26
+          ],
+          "block_id": "p0013_b029"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "التدريجي للصدمات الموسمية السابقة.",
+          "bbox": [
+            2,
+            26,
+            22,
+            27
+          ],
+          "block_id": "p0013_b030"
+        },
+        {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0013_fig_024.png"
+          },
+          "bbox": [
+            787,
+            29,
+            881,
+            99
+          ],
+          "block_id": "p0013_b031"
+        }
+      ],
+      "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0013_page.png"
+    },
+    {
+      "page_no": 14,
+      "blocks": [
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وفيما يخص التوقعات المستقبلية» تشير تقديرات البنك المركزي المصري إلى تسارع المعدل السنوي للتضخم العام",
+          "bbox": [
+            2,
+            1,
+            60,
+            2
+          ],
+          "block_id": "p0014_b001"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "حتى الربع الثالث من عام ,٠١77 وإن كان بوتيرة أقل من توقعات لجنة السياسة النقدية في اجتماع مايو .5١57 ويأتي",
+          "bbox": [
+            2,
+            2,
+            57,
+            3
+          ],
+          "block_id": "p0014_b002"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ذلك مدعوما بالتحركات المواتية في سوق الصرف فضلا عن الانحسار واسع النطاق للضغوط التضخمية. ومن شأن",
+          "bbox": [
+            2,
+            3,
+            55,
+            4
+          ],
+          "block_id": "p0014_b003"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ّع",
+          "bbox": [
+            2,
+            4,
+            3,
+            5
+          ],
+          "block_id": "p0014_b004"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ُتوق",
+          "bbox": [
+            3,
+            4,
+            5,
+            5
+          ],
+          "block_id": "p0014_b005"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "هذه المستجدات أن تسهم في احتواء الأثر غير المواتي لفترة الأساس خلال الربع الثالث من عام ,7١57 بعد ذلك ي",
+          "bbox": [
+            5,
+            4,
+            58,
+            5
+          ],
+          "block_id": "p0014_b006"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أن يسلك معدل التضخم مسارا نزوليا تدريجيا وصولا إلى معدلات أحادية الرقم» ليقترب من مستواه المستهدف البالغ",
+          "bbox": [
+            2,
+            5,
+            58,
+            6
+          ],
+          "block_id": "p0014_b007"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0 +( 7\" نقطة مئوية) خلال النصف الثاني من عام .٠5١717 ويأتي هذا المسار المتوقع للتضخم مدعوما باتباع سياسة",
+          "bbox": [
+            2,
+            6,
+            57,
+            7
+          ],
+          "block_id": "p0014_b008"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "نقدية تتسم بدرجة مناسبة من التقييد» بما يضمن ترسيخ توقعات التضخم في المدى المتوسط. ومع ذلك؛ تظل توقعات",
+          "bbox": [
+            2,
+            7,
+            61,
+            8
+          ],
+          "block_id": "p0014_b009"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ُرضة لمخاطر صعودية:؛ لا سيما تفاقم الصراع الإقليمي؛ الأمر الذي قد يؤدي إلى تقويض التحسن الأخير",
+          "bbox": [
+            2,
+            8,
+            51,
+            8
+          ],
+          "block_id": "p0014_b010"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "التضخم ع",
+          "bbox": [
+            51,
+            8,
+            56,
+            8
+          ],
+          "block_id": "p0014_b011"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "في مؤشرات المخاطر وزيادة حالة عدم اليقين.",
+          "bbox": [
+            2,
+            9,
+            23,
+            9
+          ],
+          "block_id": "p0014_b012"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وفي ضوء ما تقدم» قررت لجنة السياسة النقدية الإبقاء على أسعار العائد الأساسية دون تغيير للحفاظ على هامش موجب",
+          "bbox": [
+            2,
+            10,
+            59,
+            11
+          ],
+          "block_id": "p0014_b013"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "مناسب في سعر العائد الحقيقي في المتوسط على مدى الأفق الزمنى للتوقعات» مدعوما بالتطورات الاقتصادية الكلية",
+          "bbox": [
+            2,
+            11,
+            59,
+            12
+          ],
+          "block_id": "p0014_b014"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "والتي جاءت أفضل من توقعات اللجنة في اجتماعها السابق. وسوف تواصل اللجنة تقييم الأوضاع النقدية استنادا إلى",
+          "bbox": [
+            2,
+            12,
+            58,
+            13
+          ],
+          "block_id": "p0014_b015"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "التطورات الاقتصادية المستجدة» والعوامل المغذية للضغوط التضخمية» ومسار التضخم المتوقع في ظل المخاطر",
+          "bbox": [
+            2,
+            13,
+            56,
+            14
+          ],
+          "block_id": "p0014_b016"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المحيطة. وتؤكد اللجنة أنها لن تتوانى عن اتخاذ ما يلزم من إجراءات لتعزيز التقييد النقدي حفاظا على استقرار الأسعار",
+          "bbox": [
+            2,
+            14,
+            59,
+            15
+          ],
+          "block_id": "p0014_b017"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وضمانا لعودة التضخم إلى مستواه المستهدف في المدى القريب.",
+          "bbox": [
+            2,
+            15,
+            33,
+            15
+          ],
+          "block_id": "p0014_b018"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": "قطاع السياسة النقدية",
+          "bbox": [
+            2,
+            16,
+            14,
+            17
+          ],
+          "block_id": "p0014_b019"
+        },
+        {
+          "type": "text",
+          "lang": "unknown",
+          "text": ".تان 7513161011 .7321102 ©",
+          "bbox": [
+            2,
+            18,
+            16,
+            19
+          ],
+          "block_id": "p0014_b020"
+        }
+      ],
+      "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "input_dir": "../..",
+  "include": ["banking laws/*.json", "Circulars/*.json", "Regulations Book/*.json", "Monetary Policy Committee/json/jsons/English/*.json", "Monetary Policy Committee/json/jsons/Arabic/*.json"],
+  "tokenizer_dir": "C:/external/bge-m3-tokenizer",
+  "chunk_tokens": 512,
+  "overlap_tokens": 64,
+  "execution": "Codex in-session inference only",
+  "prompt_file": "contextual_codex_v1.txt",
+  "batch_chunks": 15
+}

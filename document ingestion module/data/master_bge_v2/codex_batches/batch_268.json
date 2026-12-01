@@ -1,0 +1,19 @@
+{
+  "scope": "<document>\n<document_metadata>{\"category\": \"Circulars\", \"doc_id\": \"Acquisition_Finance_and_Good_will\", \"language\": \"unknown\", \"title\": \"Acquisition_Finance_and_Good_will\"}</document_metadata>\n<section_hierarchy>[\"( المادة الخامسة )\"]</section_hierarchy>\n<document_context>( المادة الخامسة )\n\nتلتـــزم البنـــوك بقـــرار مجلـــس إدارة البنـــك المركـــزى المـــصرى رقـــم ٤٠١ بتـــاريخ ٦ ينـــاير ٩٠٠٢ الخاص بضوابط تقييم الشهرة .\n\n</document_context>\n</document>",
+  "scope_id": "63230b634f344de14b4aa1b5c040265b239d9a14eb0a6c731837245c193a3fba",
+  "chunks": [
+    {
+      "chunk_id": "Acquisition_Finance_and_Good_will:00010219-00010377:d8249b2ea99a",
+      "language": "ar",
+      "text": "( المادة الخامسة )\n\nتلتـــزم البنـــوك بقـــرار مجلـــس إدارة البنـــك المركـــزى المـــصرى رقـــم ٤٠١ بتـــاريخ ٦ ينـــاير ٩٠٠٢ الخاص بضوابط تقييم الشهرة .\n\n",
+      "hierarchy": [
+        {
+          "level": 3,
+          "title": "( المادة الخامسة )",
+          "start": 10219,
+          "kind": "المادة"
+        }
+      ]
+    }
+  ]
+}
