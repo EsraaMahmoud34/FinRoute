@@ -5,4 +5,4 @@
 *.md -text
 *.py text eol=lf
 
-"document ingestion module/data/final_contextual_retrieval/manual_review_sample.md" whitespace=-blank-at-eol
+"contextual retrieval/manual_review_sample.md" whitespace=-blank-at-eol

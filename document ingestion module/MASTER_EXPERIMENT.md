@@ -2,11 +2,11 @@
 
 ## Final handover
 
-- Dataset A: `data/final_contextual_retrieval/dataset_a.baseline.jsonl`
-- Dataset B: `data/final_contextual_retrieval/dataset_b.contextualized.jsonl`
-- Machine report: `data/final_contextual_retrieval/report.json`
-- Review sample: `data/final_contextual_retrieval/manual_review_sample.md`
-- Included/excluded manifest: `data/final_contextual_retrieval/active_input_manifest.json`
+- Dataset A: `../contextual retrieval/dataset_a.baseline.jsonl`
+- Dataset B: `../contextual retrieval/dataset_b.contextualized.jsonl`
+- Machine report: `../contextual retrieval/report.json`
+- Review sample: `../contextual retrieval/manual_review_sample.md`
+- Included/excluded manifest: `../contextual retrieval/active_input_manifest.json`
 
 31 active documents: 9 repaired banking laws, 8 circulars, 10 monetary policy
 statements and 4 regulation chapters. Document languages: 26 Arabic and 5 English.

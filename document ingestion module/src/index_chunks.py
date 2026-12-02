@@ -15,7 +15,7 @@ from src.vector_store import QdrantChunkStore
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_CHUNKS = ROOT / "data" / "final_contextual_retrieval" / "dataset_b.contextualized.jsonl"
+DEFAULT_CHUNKS = ROOT.parent / "contextual retrieval" / "dataset_b.contextualized.jsonl"
 
 
 def batches(items: list[dict], size: int):
