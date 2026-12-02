@@ -1,0 +1,137 @@
+{
+  "document_id": "bfe4948113ac8ce84b41",
+  "chunk_id": "bfe4948113ac8ce84b41:00002956-00003126:a292eda39034",
+  "language": "ar",
+  "original_text": "مادة ٧- يتقاضى البنك مقابلا عن الخدمات التي يؤديها طبقا للائحة أسعار الخدمات المصرفية الخاصة به التي يصدر بها قرار من مجلس الإدارة وبالشروط والضوابط التي يقررها المجلس.\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/CBEStatuteArabic.json",
+    "char_start": 2956,
+    "char_end": 3126,
+    "page_numbers": [
+      4
+    ],
+    "section_hierarchy": [
+      {
+        "level": 0,
+        "title": "(الباب الثاني)",
+        "start": 1339,
+        "kind": "الباب"
+      },
+      {
+        "level": 3,
+        "title": "مادة ٧- يتقاضى البنك مقابلا عن الخدمات التي يؤديها طبقا للائحة أسعار الخدمات المصرفية الخاصة به التي يصدر بها قرار من مجلس الإدارة وبالشروط والضوابط التي يقررها المجلس.",
+        "start": 2956,
+        "kind": "مادة"
+      }
+    ],
+    "article_numbers": [
+      "مادة ٧- يتقاضى البنك مقابلا عن الخدمات التي يؤديها طبقا للائحة أسعار الخدمات المصرفية الخاصة به التي يصدر بها قرار من مجلس الإدارة وبالشروط والضوابط التي يقررها المجلس."
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 2956,
+        "end": 3124,
+        "section": "(الباب الثاني)\nأهداف البنك المركزي واختصاصاته",
+        "page_no": 4,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "مادة ٧- يتقاضى البنك مقابلا عن الخدمات التي يؤديها طبقا للائحة أسعار الخدمات المصرفية الخاصة به التي يصدر بها قرار من مجلس الإدارة وبالشروط والضوابط التي يقررها المجلس."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "(الباب الثاني)",
+            "start": 1339,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ٧- يتقاضى البنك مقابلا عن الخدمات التي يؤديها طبقا للائحة أسعار الخدمات المصرفية الخاصة به التي يصدر بها قرار من مجلس الإدارة وبالشروط والضوابط التي يقررها المجلس.",
+            "start": 2956,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 47,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "المادة السابعة من النظام الأساسي للبنك المركزي المصري الصادر بالقرار الجمهوري رقم ٦٤ لسنة ٢٠٠٤ تتعلق بالمقابل الذي يتقاضاه البنك عن خدماته، وفق لائحة أسعار الخدمات المصرفية والشروط والضوابط التي يقررها مجلس الإدارة.",
+  "contextualized_text": "المادة السابعة من النظام الأساسي للبنك المركزي المصري الصادر بالقرار الجمهوري رقم ٦٤ لسنة ٢٠٠٤ تتعلق بالمقابل الذي يتقاضاه البنك عن خدماته، وفق لائحة أسعار الخدمات المصرفية والشروط والضوابط التي يقررها مجلس الإدارة.\n\nمادة ٧- يتقاضى البنك مقابلا عن الخدمات التي يؤديها طبقا للائحة أسعار الخدمات المصرفية الخاصة به التي يصدر بها قرار من مجلس الإدارة وبالشروط والضوابط التي يقررها المجلس.\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "1439dcf2be74a72d9ee168aac5939f7f4f7ae401bf85b329e8b9ad2e06fe056f",
+    "request_hash": "eec3354129db8ca23a551744a9acefefac5f896425878d80a4a0c1de8d02bb7f",
+    "context_chars": 215,
+    "context_tokens_bge": 57,
+    "scope": {
+      "type": "chapter",
+      "char_start": 1339,
+      "char_end": 5441
+    }
+  }
+}

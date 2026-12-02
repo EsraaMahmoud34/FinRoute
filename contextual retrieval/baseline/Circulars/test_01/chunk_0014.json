@@ -1,0 +1,699 @@
+{
+  "document_id": "test_01",
+  "chunk_id": "test_01:00019631-00021154:a3f7bafde98d",
+  "language": "ar",
+  "original_text": "\"image\"}\n\nال\n\nأبرز التطورات السنوية - أغسطس :١ ١77 شكل -4 المساهمة النسبية في المعدل السنوي للتضخم العام\n\nتراجع معدل التضخم السنوي للسلع الغذائية إلى 7,72 في أغسطس ٠١77 مقابل السلع الغائية الاانية طح 6\n\n8 اسل المحدد اسعارها لازي ل ١ ليسهم بنحو 98,1 نقطة مئوية في المعدل السنوي للتضخم 27١177 فى يوليو ٠\n\n2 * مجموعة السلع الأستبلاكية لد ا\n\nالعام. وبعكس هذا التباطؤ ما يلي: المعدل السنوي للتضخم العام )69( سس 35\n\n> تباطؤ تضخم مجموعة الخضروات والفواكه الطازجة إلى \"7,11 في أغسطس 00\n\n7 مقابل 75١0, في يوليو .7١77 ليسهم بنحو ١90, نقطة مئوية في المعدل 0 71 0\n\nالسنوي للتضخم العام. ويعكس ذلك تراجع التضخم السنوي لكل من الخضروات 0 |\n\nوالفواكه الطازجة» ليسجلا /79,١ و3ره/زء على التوالي. 5452 54ج دي ددج ديه دنفت\n\n> ارتفاع تضخم مجموعة السلع الغذائية الأساسية إلى 4,5 / في أغسطس ١١77 1 ا م 1 أن 1 9 5 1 0 5 1 9\n\nمقابل 7,52 في يوليو77١٠. ليسهم بنحو ١,7١ نقطة مئوية في المعدل السنوي ل ل يس اي ا\n\nّى ذلك إلى ارتفاع أسعار اللحوم الحمراء (بنسبة /ار//ا على المصدر: البنك المركزي المصري.\n\nأساس سنوي») والزيوت والدهون (بنسبة 5,17 على أساس سنوي») وهو ما حد\n\nمنه جزئيا انخفاض أسعار بيض المائدة والدواجن بنسبة ١5,0 /ز وهرء /ز.\n\nارتفع المعدل السنوي لتضخم السلع غير الغذائية إلى /4,91 في أغسطس 7.١77\n\nمقابل 719,١ في يوليو77١٠. ليسهم بمقدار ١51,1 نقطة مئوية في المعدل السنوي\n\nّى هذا الارتفاع إلى ما يلي:\n\nُعر\n\nللتضخم العام. وي\n\n> استقرار تضخم مجموعة الخدمات عند /,/ا/7 في أغسطس 27١77 مقابل شكل-0 المساهمة النسبية في المعدل السنوي للتضخم الأساسي\n\n\"ر/17/ في يوليو 27١77 ليسهم بمقدار 51,7 نقطة مئوية في المعدل السنوي (نقطة مئوية)\n\nللتضخم العام» وهو ما ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "test_01",
+      "title": "test_01",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "test_01",
+        "title": "test_01",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+      },
+      {
+        "page_no": 7,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+      },
+      {
+        "page_no": 8,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0010_page.png"
+      },
+      {
+        "page_no": 11,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0011_page.png"
+      },
+      {
+        "page_no": 12,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0012_page.png"
+      },
+      {
+        "page_no": 13,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0013_page.png"
+      },
+      {
+        "page_no": 14,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/test_01.json",
+    "char_start": 19631,
+    "char_end": 21154,
+    "page_numbers": [
+      7,
+      8
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 19438,
+        "end": 19639,
+        "section": "",
+        "page_no": 7,
+        "block_index": 38,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_fig_017.png"
+          },
+          "bbox": [
+            815,
+            21,
+            891,
+            78
+          ],
+          "block_id": "p0007_b039"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 19641,
+        "end": 19643,
+        "section": "",
+        "page_no": 8,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ال",
+          "bbox": [
+            2,
+            1,
+            3,
+            2
+          ],
+          "block_id": "p0008_b001"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 19645,
+        "end": 19735,
+        "section": "",
+        "page_no": 8,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أبرز التطورات السنوية - أغسطس :١ ١77 شكل -4 المساهمة النسبية في المعدل السنوي للتضخم العام",
+          "bbox": [
+            2,
+            3,
+            51,
+            4
+          ],
+          "block_id": "p0008_b002"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 19737,
+        "end": 19832,
+        "section": "",
+        "page_no": 8,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "تراجع معدل التضخم السنوي للسلع الغذائية إلى 7,72 في أغسطس ٠١77 مقابل السلع الغائية الاانية طح 6",
+          "bbox": [
+            2,
+            4,
+            53,
+            5
+          ],
+          "block_id": "p0008_b003"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 19834,
+        "end": 19932,
+        "section": "",
+        "page_no": 8,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "8 اسل المحدد اسعارها لازي ل ١ ليسهم بنحو 98,1 نقطة مئوية في المعدل السنوي للتضخم 27١177 فى يوليو ٠",
+          "bbox": [
+            2,
+            6,
+            54,
+            7
+          ],
+          "block_id": "p0008_b004"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 19934,
+        "end": 19967,
+        "section": "",
+        "page_no": 8,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2 * مجموعة السلع الأستبلاكية لد ا",
+          "bbox": [
+            2,
+            8,
+            20,
+            8
+          ],
+          "block_id": "p0008_b005"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 19969,
+        "end": 20039,
+        "section": "",
+        "page_no": 8,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "العام. وبعكس هذا التباطؤ ما يلي: المعدل السنوي للتضخم العام )69( سس 35",
+          "bbox": [
+            2,
+            9,
+            39,
+            10
+          ],
+          "block_id": "p0008_b006"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20041,
+        "end": 20108,
+        "section": "",
+        "page_no": 8,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> تباطؤ تضخم مجموعة الخضروات والفواكه الطازجة إلى \"7,11 في أغسطس 00",
+          "bbox": [
+            2,
+            11,
+            39,
+            12
+          ],
+          "block_id": "p0008_b007"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20110,
+        "end": 20182,
+        "section": "",
+        "page_no": 8,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "7 مقابل 75١0, في يوليو .7١77 ليسهم بنحو ١90, نقطة مئوية في المعدل 0 71 0",
+          "bbox": [
+            2,
+            12,
+            40,
+            13
+          ],
+          "block_id": "p0008_b008"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20184,
+        "end": 20254,
+        "section": "",
+        "page_no": 8,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "السنوي للتضخم العام. ويعكس ذلك تراجع التضخم السنوي لكل من الخضروات 0 |",
+          "bbox": [
+            2,
+            13,
+            41,
+            13
+          ],
+          "block_id": "p0008_b009"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20256,
+        "end": 20332,
+        "section": "",
+        "page_no": 8,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "والفواكه الطازجة» ليسجلا /79,١ و3ره/زء على التوالي. 5452 54ج دي ددج ديه دنفت",
+          "bbox": [
+            2,
+            14,
+            40,
+            14
+          ],
+          "block_id": "p0008_b010"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20334,
+        "end": 20429,
+        "section": "",
+        "page_no": 8,
+        "block_index": 10,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> ارتفاع تضخم مجموعة السلع الغذائية الأساسية إلى 4,5 / في أغسطس ١١77 1 ا م 1 أن 1 9 5 1 0 5 1 9",
+          "bbox": [
+            2,
+            15,
+            50,
+            16
+          ],
+          "block_id": "p0008_b011"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20431,
+        "end": 20511,
+        "section": "",
+        "page_no": 8,
+        "block_index": 11,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "مقابل 7,52 في يوليو77١٠. ليسهم بنحو ١,7١ نقطة مئوية في المعدل السنوي ل ل يس اي ا",
+          "bbox": [
+            2,
+            16,
+            45,
+            17
+          ],
+          "block_id": "p0008_b012"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20513,
+        "end": 20599,
+        "section": "",
+        "page_no": 8,
+        "block_index": 12,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ّى ذلك إلى ارتفاع أسعار اللحوم الحمراء (بنسبة /ار//ا على المصدر: البنك المركزي المصري.",
+          "bbox": [
+            2,
+            17,
+            45,
+            18
+          ],
+          "block_id": "p0008_b013"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20601,
+        "end": 20666,
+        "section": "",
+        "page_no": 8,
+        "block_index": 13,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أساس سنوي») والزيوت والدهون (بنسبة 5,17 على أساس سنوي») وهو ما حد",
+          "bbox": [
+            2,
+            18,
+            37,
+            19
+          ],
+          "block_id": "p0008_b014"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20668,
+        "end": 20734,
+        "section": "",
+        "page_no": 8,
+        "block_index": 14,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "منه جزئيا انخفاض أسعار بيض المائدة والدواجن بنسبة ١5,0 /ز وهرء /ز.",
+          "bbox": [
+            2,
+            19,
+            35,
+            20
+          ],
+          "block_id": "p0008_b015"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20736,
+        "end": 20805,
+        "section": "",
+        "page_no": 8,
+        "block_index": 15,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ارتفع المعدل السنوي لتضخم السلع غير الغذائية إلى /4,91 في أغسطس 7.١77",
+          "bbox": [
+            2,
+            20,
+            40,
+            21
+          ],
+          "block_id": "p0008_b016"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20807,
+        "end": 20879,
+        "section": "",
+        "page_no": 8,
+        "block_index": 16,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "مقابل 719,١ في يوليو77١٠. ليسهم بمقدار ١51,1 نقطة مئوية في المعدل السنوي",
+          "bbox": [
+            2,
+            22,
+            41,
+            23
+          ],
+          "block_id": "p0008_b017"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20881,
+        "end": 20908,
+        "section": "",
+        "page_no": 8,
+        "block_index": 17,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ّى هذا الارتفاع إلى ما يلي:",
+          "bbox": [
+            2,
+            24,
+            15,
+            24
+          ],
+          "block_id": "p0008_b018"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20910,
+        "end": 20913,
+        "section": "",
+        "page_no": 8,
+        "block_index": 18,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ُعر",
+          "bbox": [
+            15,
+            24,
+            16,
+            24
+          ],
+          "block_id": "p0008_b019"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20915,
+        "end": 20931,
+        "section": "",
+        "page_no": 8,
+        "block_index": 19,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "للتضخم العام. وي",
+          "bbox": [
+            16,
+            24,
+            24,
+            24
+          ],
+          "block_id": "p0008_b020"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 20933,
+        "end": 21049,
+        "section": "",
+        "page_no": 8,
+        "block_index": 20,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> استقرار تضخم مجموعة الخدمات عند /,/ا/7 في أغسطس 27١77 مقابل شكل-0 المساهمة النسبية في المعدل السنوي للتضخم الأساسي",
+          "bbox": [
+            2,
+            25,
+            66,
+            26
+          ],
+          "block_id": "p0008_b021"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 21051,
+        "end": 21131,
+        "section": "",
+        "page_no": 8,
+        "block_index": 21,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "\"ر/17/ في يوليو 27١77 ليسهم بمقدار 51,7 نقطة مئوية في المعدل السنوي (نقطة مئوية)",
+          "bbox": [
+            2,
+            26,
+            45,
+            27
+          ],
+          "block_id": "p0008_b022"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 21133,
+        "end": 21201,
+        "section": "",
+        "page_no": 8,
+        "block_index": 22,
+        "page_metadata": {
+          "page_no": 8,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "للتضخم العام» وهو ما يعكس استقرار التضخم عبر معظم الخدمات. ا 0 7-2-2",
+          "bbox": [
+            2,
+            27,
+            38,
+            28
+          ],
+          "block_id": "p0008_b023"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 512,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

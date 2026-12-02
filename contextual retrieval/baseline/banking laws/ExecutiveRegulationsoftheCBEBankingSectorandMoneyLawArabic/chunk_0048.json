@@ -1,0 +1,265 @@
+{
+  "document_id": "fa49cced9362144e91a3",
+  "chunk_id": "fa49cced9362144e91a3:00032338-00032801:25a64bddaeb7",
+  "language": "ar",
+  "original_text": "مادة (٣٢)\n\nيحتوى نظام تسجيل أرصدة التمويل المقدم من شركات التأجير التمويلى وشركات التمويل العقارى لعملائها ، والمنشأ فى البنك المركزى بموجب المادة (٦٦) من القانون على مايأتى : -\n\nأ - بيانات شهرية عن اجمالى التمويل الذى تقدمه كل شركة الى عملائها وذلك على النموذج المعد لهذا الغرض .\nب - بيانات شهرية عن مركز كل عميل وأطرافه المرتبطة ، يحصل على تمويل من أى شركة تجاوز القيمة التى يصدر بتحديدها قرار من مجلس ادارة البنك المركزى ، وذلك على النموذج المعد لهذا الغرض .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      },
+      {
+        "page_no": 12
+      },
+      {
+        "page_no": 13
+      },
+      {
+        "page_no": 14
+      },
+      {
+        "page_no": 15
+      },
+      {
+        "page_no": 16
+      },
+      {
+        "page_no": 17
+      },
+      {
+        "page_no": 18
+      },
+      {
+        "page_no": 19
+      },
+      {
+        "page_no": 20
+      },
+      {
+        "page_no": 21
+      },
+      {
+        "page_no": 22
+      },
+      {
+        "page_no": 23
+      },
+      {
+        "page_no": 24
+      },
+      {
+        "page_no": 25
+      },
+      {
+        "page_no": 26
+      },
+      {
+        "page_no": 27
+      },
+      {
+        "page_no": 28
+      },
+      {
+        "page_no": 29
+      },
+      {
+        "page_no": 30
+      },
+      {
+        "page_no": 31
+      },
+      {
+        "page_no": 32
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json",
+    "char_start": 32338,
+    "char_end": 32801,
+    "page_numbers": [
+      26
+    ],
+    "section_hierarchy": [
+      {
+        "level": 0,
+        "title": "الباب الثانى : تنظيم الجهاز المصرفى",
+        "start": 4449,
+        "kind": "الباب"
+      },
+      {
+        "level": 1,
+        "title": "الفصل الرابع : نظم تجميع البيانات",
+        "start": 30973,
+        "kind": "الفصل"
+      },
+      {
+        "level": 3,
+        "title": "مادة (٣٢)",
+        "start": 32338,
+        "kind": "مادة"
+      }
+    ],
+    "article_numbers": [
+      "مادة (٣٢)"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 32338,
+        "end": 32347,
+        "section": "مادة (٣٢)",
+        "page_no": 26,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 26
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "مادة (٣٢)"
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الثانى : تنظيم الجهاز المصرفى",
+            "start": 4449,
+            "kind": "الباب"
+          },
+          {
+            "level": 1,
+            "title": "الفصل الرابع : نظم تجميع البيانات",
+            "start": 30973,
+            "kind": "الفصل"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٢)",
+            "start": 32338,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 32349,
+        "end": 32515,
+        "section": "مادة (٣٢)",
+        "page_no": 26,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 26
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يحتوى نظام تسجيل أرصدة التمويل المقدم من شركات التأجير التمويلى وشركات التمويل العقارى لعملائها ، والمنشأ فى البنك المركزى بموجب المادة (٦٦) من القانون على مايأتى : -"
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الثانى : تنظيم الجهاز المصرفى",
+            "start": 4449,
+            "kind": "الباب"
+          },
+          {
+            "level": 1,
+            "title": "الفصل الرابع : نظم تجميع البيانات",
+            "start": 30973,
+            "kind": "الفصل"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٢)",
+            "start": 32338,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 32517,
+        "end": 32799,
+        "section": "مادة (٣٢)",
+        "page_no": 26,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 26
+        },
+        "block": {
+          "type": "list",
+          "lang": "ar",
+          "text": "أ - بيانات شهرية عن اجمالى التمويل الذى تقدمه كل شركة الى عملائها وذلك على النموذج المعد لهذا الغرض .\nب - بيانات شهرية عن مركز كل عميل وأطرافه المرتبطة ، يحصل على تمويل من أى شركة تجاوز القيمة التى يصدر بتحديدها قرار من مجلس ادارة البنك المركزى ، وذلك على النموذج المعد لهذا الغرض ."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الثانى : تنظيم الجهاز المصرفى",
+            "start": 4449,
+            "kind": "الباب"
+          },
+          {
+            "level": 1,
+            "title": "الفصل الرابع : نظم تجميع البيانات",
+            "start": 30973,
+            "kind": "الفصل"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٢)",
+            "start": 32338,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 135,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

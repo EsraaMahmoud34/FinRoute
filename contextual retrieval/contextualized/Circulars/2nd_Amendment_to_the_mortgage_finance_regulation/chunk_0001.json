@@ -1,0 +1,275 @@
+{
+  "document_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+  "chunk_id": "2nd_Amendment_to_the_mortgage_finance_regulation:00000000-00001250:1aa96d3810b5",
+  "language": "ar",
+  "original_text": "السيد / رئيس مجلس الإدارة القاهرة في : ٢١ مايو ٤١٠٢ بنك\n\nتحية طيبة وبعد،،،\n\nإلحاقا إلى خطابي المؤرخ ٦ مارس ٤١٠٢ المرفق به القواعد والإجراءات التفصيلية لقـرار مجلـس إدارة البنــك المركــزي المــصري بتــاريخ ٨١ فبرايــر ٤١٠٢ بــشأن مبــادرة تنــشيط قطــاع التمويــل العقــاري لمحدودي ومتوسطي الدخل، وفي ضوء حرص البنك المركزي المـصري علـى تيـسير تطبيـق المبـادرة، أود الإفادة بالآتي :\n\n١ - ًوفقـا لمـا ورد بالبنـد الرابـع مـن القواعـد والإجـراءات التفـصيلية مرفـق لكـم طيـه قواعـد التعامـل علـى أذون الخزانة في إطار المبادرة المشار إليها .\n\n٢ - يتم تعديل تواريخ جداول السداد الشهرية للمبلغ المطلوب والوارد بالبند ٤ / أ / ١ ليصبح \" . . . يوم العمل الأخير في نهاية كل ربع . . . . \" ًبدلا من \" . . . يوم العمل الأول بعد نهاية كل ربع . . . \" .\n\n٣ - أن المقــصود بمــشروعات الإســكان - الــواردة ضــمن الكتــاب الــدوري الــصادر بتــاريخ ٦٢ مــارس ٤١٠٢-\n\nهو أي وحدة سكنية قابلة للرهن وتتوافق مع شروط المبادرة .\n\nهذا وفي ضوء الشكاوى العديدة التي وردت من العملاء الذين يتم توجيههم من قبل موظفي البنـوك إلى البنك المركزي للاستفسار عن شروط المبادرة، والتي تعكس عدم وعيهم ببنودهـا، أود التنبيـه علـى ضــرورة التأكيــد علــى توعيــة المــوظفين بفــروع البنــوك - خاصــة مــوظفي خدمــة العمــلاء - وحــثهم علــى التوجيه الصحيح للعملاء حتى في حالة عدم مشاركة البنـك ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+      "title": "2nd_Amendment_to_the_mortgage_finance_regulation",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+        "title": "2nd_Amendment_to_the_mortgage_finance_regulation",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+      },
+      {
+        "page_no": 2,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+      },
+      {
+        "page_no": 3,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/2nd_Amendment_to_the_mortgage_finance_regulation.json",
+    "char_start": 0,
+    "char_end": 1250,
+    "page_numbers": [
+      1
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 0,
+        "end": 55,
+        "section": "",
+        "page_no": 1,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "السيد / رئيس مجلس الإدارة القاهرة في : ٢١ مايو ٤١٠٢ بنك",
+          "bbox": [
+            157,
+            128,
+            879,
+            171
+          ],
+          "block_id": "p0001_b001"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 57,
+        "end": 74,
+        "section": "تحية طيبة وبعد،،،",
+        "page_no": 1,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "تحية طيبة وبعد،،،",
+          "bbox": [
+            740,
+            243,
+            879,
+            257
+          ],
+          "block_id": "p0001_b002"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 76,
+        "end": 381,
+        "section": "تحية طيبة وبعد،،،",
+        "page_no": 1,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "إلحاقا إلى خطابي المؤرخ ٦ مارس ٤١٠٢ المرفق به القواعد والإجراءات التفصيلية لقـرار مجلـس إدارة البنــك المركــزي المــصري بتــاريخ ٨١ فبرايــر ٤١٠٢ بــشأن مبــادرة تنــشيط قطــاع التمويــل العقــاري لمحدودي ومتوسطي الدخل، وفي ضوء حرص البنك المركزي المـصري علـى تيـسير تطبيـق المبـادرة، أود الإفادة بالآتي :",
+          "bbox": [
+            121,
+            288,
+            879,
+            385
+          ],
+          "block_id": "p0001_b003"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 383,
+        "end": 536,
+        "section": "تحية طيبة وبعد،،،",
+        "page_no": 1,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "١ - ًوفقـا لمـا ورد بالبنـد الرابـع مـن القواعـد والإجـراءات التفـصيلية مرفـق لكـم طيـه قواعـد التعامـل علـى أذون الخزانة في إطار المبادرة المشار إليها .",
+          "bbox": [
+            121,
+            415,
+            862,
+            457
+          ],
+          "block_id": "p0001_b004"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 538,
+        "end": 736,
+        "section": "تحية طيبة وبعد،،،",
+        "page_no": 1,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "٢ - يتم تعديل تواريخ جداول السداد الشهرية للمبلغ المطلوب والوارد بالبند ٤ / أ / ١ ليصبح \" . . . يوم العمل الأخير في نهاية كل ربع . . . . \" ًبدلا من \" . . . يوم العمل الأول بعد نهاية كل ربع . . . \" .",
+          "bbox": [
+            121,
+            480,
+            862,
+            522
+          ],
+          "block_id": "p0001_b005"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 738,
+        "end": 845,
+        "section": "تحية طيبة وبعد،،،",
+        "page_no": 1,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "٣ - أن المقــصود بمــشروعات الإســكان - الــواردة ضــمن الكتــاب الــدوري الــصادر بتــاريخ ٦٢ مــارس ٤١٠٢-",
+          "bbox": [
+            121,
+            546,
+            862,
+            588
+          ],
+          "block_id": "p0001_b006"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 847,
+        "end": 902,
+        "section": "تحية طيبة وبعد،،،",
+        "page_no": 1,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "هو أي وحدة سكنية قابلة للرهن وتتوافق مع شروط المبادرة .",
+          "bbox": [
+            394,
+            601,
+            829,
+            615
+          ],
+          "block_id": "p0001_b007"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 904,
+        "end": 1335,
+        "section": "تحية طيبة وبعد،،،",
+        "page_no": 1,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "هذا وفي ضوء الشكاوى العديدة التي وردت من العملاء الذين يتم توجيههم من قبل موظفي البنـوك إلى البنك المركزي للاستفسار عن شروط المبادرة، والتي تعكس عدم وعيهم ببنودهـا، أود التنبيـه علـى ضــرورة التأكيــد علــى توعيــة المــوظفين بفــروع البنــوك - خاصــة مــوظفي خدمــة العمــلاء - وحــثهم علــى التوجيه الصحيح للعملاء حتى في حالة عدم مشاركة البنـك بالمبـادرة، وذلـك لـضمان أن تـصل المعلومـة كاملة إلى العملاء واستفادة اكبر قدر ممكن .",
+          "bbox": [
+            121,
+            649,
+            862,
+            774
+          ],
+          "block_id": "p0001_b008"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 509,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "ينتمي المقطع إلى خطاب البنك المركزي المصري بشأن تيسير تطبيق مبادرة التمويل العقاري لمحدودي ومتوسطي الدخل. ويعرض إلحاق قواعد التعامل على أذون الخزانة وتعديل مواعيد السداد وتوضيح الوحدة السكنية المؤهلة، مع تأكيد توعية موظفي البنوك لإرشاد العملاء.",
+  "contextualized_text": "ينتمي المقطع إلى خطاب البنك المركزي المصري بشأن تيسير تطبيق مبادرة التمويل العقاري لمحدودي ومتوسطي الدخل. ويعرض إلحاق قواعد التعامل على أذون الخزانة وتعديل مواعيد السداد وتوضيح الوحدة السكنية المؤهلة، مع تأكيد توعية موظفي البنوك لإرشاد العملاء.\n\nالسيد / رئيس مجلس الإدارة القاهرة في : ٢١ مايو ٤١٠٢ بنك\n\nتحية طيبة وبعد،،،\n\nإلحاقا إلى خطابي المؤرخ ٦ مارس ٤١٠٢ المرفق به القواعد والإجراءات التفصيلية لقـرار مجلـس إدارة البنــك المركــزي المــصري بتــاريخ ٨١ فبرايــر ٤١٠٢ بــشأن مبــادرة تنــشيط قطــاع التمويــل العقــاري لمحدودي ومتوسطي الدخل، وفي ضوء حرص البنك المركزي المـصري علـى تيـسير تطبيـق المبـادرة، أود الإفادة بالآتي :\n\n١ - ًوفقـا لمـا ورد بالبنـد الرابـع مـن القواعـد والإجـراءات التفـصيلية مرفـق لكـم طيـه قواعـد التعامـل علـى أذون الخزانة في إطار المبادرة المشار إليها .\n\n٢ - يتم تعديل تواريخ جداول السداد الشهرية للمبلغ المطلوب والوارد بالبند ٤ / أ / ١ ليصبح \" . . . يوم العمل الأخير في نهاية كل ربع . . . . \" ًبدلا من \" . . . يوم العمل الأول بعد نهاية كل ربع . . . \" .\n\n٣ - أن المقــصود بمــشروعات الإســكان - الــواردة ضــمن الكتــاب الــدوري الــصادر بتــاريخ ٦٢ مــارس ٤١٠٢-\n\nهو أي وحدة سكنية قابلة للرهن وتتوافق مع شروط المبادرة .\n\nهذا وفي ضوء الشكاوى العديدة التي وردت من العملاء الذين يتم توجيههم من قبل موظفي البنـوك إلى البنك المركزي للاستفسار عن شروط المبادرة، والتي تعكس عدم وعيهم ببنودهـا، أود التنبيـه علـى ضــرورة التأكيــد علــى توعيــة المــوظفين بفــروع البنــوك - خاصــة مــوظفي خدمــة العمــلاء - وحــثهم علــى التوجيه الصحيح للعملاء حتى في حالة عدم مشاركة البنـك ",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "4d53f4e53e1c9f7bcb22f35d129092e7824530d707c74b83db193a886d7e0149",
+    "request_hash": "8b4e7d1a6722c7001ba4f534ba6276acab8b1ae250216826774dca3784ddaebd",
+    "context_chars": 244,
+    "context_tokens_bge": 71,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 5757
+    }
+  }
+}

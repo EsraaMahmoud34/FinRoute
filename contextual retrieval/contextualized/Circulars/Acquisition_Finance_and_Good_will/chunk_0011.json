@@ -1,0 +1,160 @@
+{
+  "document_id": "Acquisition_Finance_and_Good_will",
+  "chunk_id": "Acquisition_Finance_and_Good_will:00010219-00010377:d8249b2ea99a",
+  "language": "ar",
+  "original_text": "( المادة الخامسة )\n\nتلتـــزم البنـــوك بقـــرار مجلـــس إدارة البنـــك المركـــزى المـــصرى رقـــم ٤٠١ بتـــاريخ ٦ ينـــاير ٩٠٠٢ الخاص بضوابط تقييم الشهرة .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "Acquisition_Finance_and_Good_will",
+      "title": "Acquisition_Finance_and_Good_will",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "Acquisition_Finance_and_Good_will",
+        "title": "Acquisition_Finance_and_Good_will",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0001_page.png"
+      },
+      {
+        "page_no": 2,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+      },
+      {
+        "page_no": 3,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0003_page.png"
+      },
+      {
+        "page_no": 4,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0004_page.png"
+      },
+      {
+        "page_no": 5,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0005_page.png"
+      },
+      {
+        "page_no": 6,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0006_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/Acquisition_Finance_and_Good_will.json",
+    "char_start": 10219,
+    "char_end": 10377,
+    "page_numbers": [
+      6
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة الخامسة )",
+        "start": 10219,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة الخامسة )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 10219,
+        "end": 10237,
+        "section": "( المادة الخامسة )",
+        "page_no": 6,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "( المادة الخامسة )",
+          "bbox": [
+            437,
+            405,
+            563,
+            420
+          ],
+          "block_id": "p0006_b010"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الخامسة )",
+            "start": 10219,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 10239,
+        "end": 10375,
+        "section": "( المادة الخامسة )",
+        "page_no": 6,
+        "block_index": 10,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "تلتـــزم البنـــوك بقـــرار مجلـــس إدارة البنـــك المركـــزى المـــصرى رقـــم ٤٠١ بتـــاريخ ٦ ينـــاير ٩٠٠٢ الخاص بضوابط تقييم الشهرة .",
+          "bbox": [
+            97,
+            435,
+            903,
+            469
+          ],
+          "block_id": "p0006_b011"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الخامسة )",
+            "start": 10219,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 63,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تؤكد المادة الخامسة من ضوابط التمويل المصرفي للاستحواذ على الشركات التزام البنوك بقرار مجلس إدارة البنك المركزي المصري الخاص بتقييم الشهرة، بما يربط قواعد تمويل الاستحواذ بضوابط تقييم الأصول غير الملموسة.",
+  "contextualized_text": "تؤكد المادة الخامسة من ضوابط التمويل المصرفي للاستحواذ على الشركات التزام البنوك بقرار مجلس إدارة البنك المركزي المصري الخاص بتقييم الشهرة، بما يربط قواعد تمويل الاستحواذ بضوابط تقييم الأصول غير الملموسة.\n\n( المادة الخامسة )\n\nتلتـــزم البنـــوك بقـــرار مجلـــس إدارة البنـــك المركـــزى المـــصرى رقـــم ٤٠١ بتـــاريخ ٦ ينـــاير ٩٠٠٢ الخاص بضوابط تقييم الشهرة .\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "63230b634f344de14b4aa1b5c040265b239d9a14eb0a6c731837245c193a3fba",
+    "request_hash": "29813259b363698f5127901642410d88c5fc2d45bbe38dad1a1006539555c0e0",
+    "context_chars": 204,
+    "context_tokens_bge": 52,
+    "scope": {
+      "type": "article",
+      "char_start": 10219,
+      "char_end": 10377
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "document_id": "fa49cced9362144e91a3",
+  "chunk_id": "fa49cced9362144e91a3:00002820-00003228:096f2d08b2d2",
+  "language": "ar",
+  "original_text": "مادة (٢)\n\nتكون مباشرة البنك المركزى اختصاص حصر ومتابعة المديونية الخارجية على الجهات المنصوص عليها فى البند (ح) من المادة (٦) من القانون وفقا للقواعد والإجراءات والنماذج التى يصدرها مجلس ادارة البنك المركزى ، وعلى الجهات المذكورة موافاة البنك بالنماذج المشار اليها خلال الأسبوع الأول من الشهر التالى للشهر المعد عنه البيان ، ويتم تسجيل أرصدة تلك المديونية فى النظام المعد لهذا الغرض بالبنك المركزى .\n\n- ٥ -\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      },
+      {
+        "page_no": 12
+      },
+      {
+        "page_no": 13
+      },
+      {
+        "page_no": 14
+      },
+      {
+        "page_no": 15
+      },
+      {
+        "page_no": 16
+      },
+      {
+        "page_no": 17
+      },
+      {
+        "page_no": 18
+      },
+      {
+        "page_no": 19
+      },
+      {
+        "page_no": 20
+      },
+      {
+        "page_no": 21
+      },
+      {
+        "page_no": 22
+      },
+      {
+        "page_no": 23
+      },
+      {
+        "page_no": 24
+      },
+      {
+        "page_no": 25
+      },
+      {
+        "page_no": 26
+      },
+      {
+        "page_no": 27
+      },
+      {
+        "page_no": 28
+      },
+      {
+        "page_no": 29
+      },
+      {
+        "page_no": 30
+      },
+      {
+        "page_no": 31
+      },
+      {
+        "page_no": 32
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json",
+    "char_start": 2820,
+    "char_end": 3228,
+    "page_numbers": [
+      4,
+      5
+    ],
+    "section_hierarchy": [
+      {
+        "level": 1,
+        "title": "الفصل الثانى",
+        "start": 2775,
+        "kind": "الفصل"
+      },
+      {
+        "level": 3,
+        "title": "مادة (٢)",
+        "start": 2820,
+        "kind": "مادة"
+      }
+    ],
+    "article_numbers": [
+      "مادة (٢)"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 2820,
+        "end": 2828,
+        "section": "مادة (٢)",
+        "page_no": 4,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "مادة (٢)"
+        },
+        "hierarchy": [
+          {
+            "level": 1,
+            "title": "الفصل الثانى",
+            "start": 2775,
+            "kind": "الفصل"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٢)",
+            "start": 2820,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 2830,
+        "end": 3219,
+        "section": "مادة (٢)",
+        "page_no": 4,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "تكون مباشرة البنك المركزى اختصاص حصر ومتابعة المديونية الخارجية على الجهات المنصوص عليها فى البند (ح) من المادة (٦) من القانون وفقا للقواعد والإجراءات والنماذج التى يصدرها مجلس ادارة البنك المركزى ، وعلى الجهات المذكورة موافاة البنك بالنماذج المشار اليها خلال الأسبوع الأول من الشهر التالى للشهر المعد عنه البيان ، ويتم تسجيل أرصدة تلك المديونية فى النظام المعد لهذا الغرض بالبنك المركزى ."
+        },
+        "hierarchy": [
+          {
+            "level": 1,
+            "title": "الفصل الثانى",
+            "start": 2775,
+            "kind": "الفصل"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٢)",
+            "start": 2820,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 3221,
+        "end": 3226,
+        "section": "مادة (٢)",
+        "page_no": 5,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 5
+        },
+        "block": {
+          "type": "header",
+          "lang": "ar",
+          "text": "- ٥ -"
+        },
+        "hierarchy": [
+          {
+            "level": 1,
+            "title": "الفصل الثانى",
+            "start": 2775,
+            "kind": "الفصل"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٢)",
+            "start": 2820,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 114,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تنظم المادة الثانية من اللائحة التنفيذية الصادرة بقرار رقم ١٠١ لسنة ٢٠٠٤ حصر المديونية الخارجية ومتابعتها، والتزام الجهات المعنية بتقديم النماذج الشهرية للبنك المركزي وتسجيل أرصدة المديونية بنظامه المخصص.",
+  "contextualized_text": "تنظم المادة الثانية من اللائحة التنفيذية الصادرة بقرار رقم ١٠١ لسنة ٢٠٠٤ حصر المديونية الخارجية ومتابعتها، والتزام الجهات المعنية بتقديم النماذج الشهرية للبنك المركزي وتسجيل أرصدة المديونية بنظامه المخصص.\n\nمادة (٢)\n\nتكون مباشرة البنك المركزى اختصاص حصر ومتابعة المديونية الخارجية على الجهات المنصوص عليها فى البند (ح) من المادة (٦) من القانون وفقا للقواعد والإجراءات والنماذج التى يصدرها مجلس ادارة البنك المركزى ، وعلى الجهات المذكورة موافاة البنك بالنماذج المشار اليها خلال الأسبوع الأول من الشهر التالى للشهر المعد عنه البيان ، ويتم تسجيل أرصدة تلك المديونية فى النظام المعد لهذا الغرض بالبنك المركزى .\n\n- ٥ -\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "5130a02cb42af17eacf6f19d7bb14af8b46c675ea8614fc589304f88ada31341",
+    "request_hash": "b4f873fd9a9269b2b5f8dd0dc87cb6a6267d213324536f9004b2ccb830c80e90",
+    "context_chars": 204,
+    "context_tokens_bge": 61,
+    "scope": {
+      "type": "chapter",
+      "char_start": 2775,
+      "char_end": 3228
+    }
+  }
+}

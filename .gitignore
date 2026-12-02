@@ -3,7 +3,7 @@
 .venv/
 venv/
 .env
-data/
+/document ingestion module/data/
 results/
 .DS_Store
 Thumbs.db

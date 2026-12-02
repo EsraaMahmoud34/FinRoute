@@ -68,7 +68,7 @@ def assemble(out):
  atomic_jsonl(out/'contextualized.codex.partial.jsonl',generated)
  if report['complete']:
   atomic_jsonl(out/'contextualized.codex.jsonl',generated)
-  final=ROOT.parent/'contextual retrieval';final.mkdir(exist_ok=True)
+  final=ROOT.parent/'contextual retrieval/exports';final.mkdir(parents=True,exist_ok=True)
   shutil.copy2(out/'baseline.jsonl',final/'dataset_a.baseline.jsonl');shutil.copy2(out/'contextualized.codex.jsonl',final/'dataset_b.contextualized.jsonl')
  report['context_token_measurement']='BGE-M3 local tokenizer; actual Codex session token usage is not exposed'
  for row in generated:
@@ -78,8 +78,9 @@ def assemble(out):
  atomic_jsonl(out/'contextualized.codex.partial.jsonl',generated)
  if report['complete']:
   atomic_jsonl(out/'contextualized.codex.jsonl',generated)
-  shutil.copy2(out/'contextualized.codex.jsonl',ROOT.parent/'contextual retrieval/dataset_b.contextualized.jsonl')
-  final_report=ROOT.parent/'contextual retrieval/report.json'
+  shutil.copy2(out/'contextualized.codex.jsonl',ROOT.parent/'contextual retrieval/exports/dataset_b.contextualized.jsonl')
+  final_report=ROOT.parent/'contextual retrieval/reports/report.json'
+  final_report.parent.mkdir(parents=True,exist_ok=True)
   previous=json.loads(final_report.read_text(encoding='utf-8')) if final_report.exists() else {}
   current_hash=hashlib.sha256((out/'baseline.jsonl').read_bytes()).hexdigest()
   if previous.get('baseline_sha256')==current_hash:
@@ -87,6 +88,8 @@ def assemble(out):
    atomic_json(final_report,previous)
   else:atomic_json(final_report,report)
  atomic_json(out/'codex_report.json',report)
+ from src.export_chunk_files import export_chunks
+ if report['complete']:export_chunks(ROOT.parent/'contextual retrieval')
  return report
 
 def main():

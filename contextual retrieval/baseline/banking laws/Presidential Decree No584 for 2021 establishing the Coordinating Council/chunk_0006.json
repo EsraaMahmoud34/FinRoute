@@ -1,0 +1,107 @@
+{
+  "document_id": "7ab22087ba961ff3500c",
+  "chunk_id": "7ab22087ba961ff3500c:00001607-00001725:361041898250",
+  "language": "ar",
+  "original_text": "( المادة الخامسة )\n\nيلغى قرار رئيس الجمهورية رقم ٤٣١ لسنة ٢٠١٥ المشار إليه ، كما يلغى كل ما يخالف أحكام هذا القرار .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٥٨٤ لسنة ٢٠٢١ بشأن تشكيل ونظام عمل المجلس التنسيقى المنصوص عليه فى قانون البنك المركزى والجهاز المصرفى الصادر بالقانون رقم ١٩٤ لسنة ٢٠٢٠",
+      "language": "ar",
+      "doc_type": "قرار رئيس جمهورية مصر العربية",
+      "issue_date": "2021-12-06"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٥٨٤ لسنة ٢٠٢١ بشأن تشكيل ونظام عمل المجلس التنسيقى المنصوص عليه فى قانون البنك المركزى والجهاز المصرفى الصادر بالقانون رقم ١٩٤ لسنة ٢٠٢٠",
+        "language": "ar",
+        "doc_type": "قرار رئيس جمهورية مصر العربية",
+        "issue_date": "2021-12-06"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/Presidential Decree No584 for 2021 establishing the Coordinating Council.json",
+    "char_start": 1607,
+    "char_end": 1725,
+    "page_numbers": [
+      2
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة الخامسة )",
+        "start": 1607,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة الخامسة )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 1607,
+        "end": 1625,
+        "section": "( المادة الخامسة )",
+        "page_no": 2,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "( المادة الخامسة )"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الخامسة )",
+            "start": 1607,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 1627,
+        "end": 1723,
+        "section": "( المادة الخامسة )",
+        "page_no": 2,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يلغى قرار رئيس الجمهورية رقم ٤٣١ لسنة ٢٠١٥ المشار إليه ، كما يلغى كل ما يخالف أحكام هذا القرار ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الخامسة )",
+            "start": 1607,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 36,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

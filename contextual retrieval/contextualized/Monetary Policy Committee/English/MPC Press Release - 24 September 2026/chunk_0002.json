@@ -1,0 +1,157 @@
+{
+  "document_id": "85011b1228aa872471d2",
+  "chunk_id": "85011b1228aa872471d2:00001904-00004176:199ec0950e7b",
+  "language": "en",
+  "original_text": "Accordingly, the projected output gap suggests that demand-side inflationary pressures will remain limited in the short term, supported by an adequately tight monetary policy stance.\n\nRegarding inflation outturns, annual headline inflation eased marginally to 14.5 percent in August 2026, primarily driven by declining food inflation, which offset increases in electricity tariffs and housing rents. Meanwhile, annual core inflation remained relatively stable at 14.9 percent in August 2026, reflecting broadly stable price developments across core food, retail items and services. Overall, annual price dynamics reflected continued disinflation, supported by broad-based price stability across the CPI basket over the past three months. This is evidenced by monthly\n\nheadline inflation recording negative 0.4 percent, 0.0 percent and 0.1 percent in June, July, and August 2026, respectively.\n\nGiven these inflation developments, which turned out more favorable than expected, the CBE revised its inflation forecast downward relative to the August MPC meeting. Accordingly, annual headline inflation is projected to stabilize on average in Q3 2026, before gradually decelerating then converging toward the target of 7 percent (± 2 p.p.) during H2 2027. The downward revision to the inflation forecast reinforces the current monetary stance that is sufficiently tight, further supporting the forecasted disinflation path. Nonetheless, the balance of risks surrounding the inflation outlook remains tilted to the upside, reflecting the resurgence of regional hostilities. These risks could feed into domestic inflation through a higher-than-anticipated passthrough from fiscal consolidation measures and international food prices, particularly if global energy prices remain elevated for an extended period.\n\nIn light of these dynamics, the MPC decided to keep the key policy rates unchanged, given that the current degree of policy restrictiveness serves as a buffer against the above-mentioned risks, preserving the projected disinflation path. Looking ahead, the Committee will continue to evaluate its monetary stance in light of evolving economic conditions, the forecasted inflation trajectory, and the prevailing balance of risks. The MPC will remain vigilant toward ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "MPC decides to keep key policy rates unchanged",
+      "language": "en",
+      "source_org": "Central Bank of Egypt",
+      "doc_type": "Press Release",
+      "issue_date": "September 24, 2026"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "MPC decides to keep key policy rates unchanged",
+        "language": "en",
+        "source_org": "Central Bank of Egypt",
+        "doc_type": "Press Release",
+        "issue_date": "September 24, 2026"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Monetary Policy Committee/json/jsons/English/MPC Press Release - 24 September 2026.json",
+    "char_start": 1904,
+    "char_end": 4176,
+    "page_numbers": [
+      1,
+      2
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 1444,
+        "end": 2086,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 1,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "Domestically, real economic activity continued to moderate, with growth recording 4.7 percent in Q2 2026, down from 5.0 percent in Q1 2026, mainly attributable to the adverse impact of regional tensions. Accordingly, real GDP growth averaged 5.1 percent in FY 2025/26 and is expected to remain broadly stable near this level in FY 2026/27. Nonetheless, output remains below its potential and is projected to gradually converge toward full capacity by H2 2027. Accordingly, the projected output gap suggests that demand-side inflationary pressures will remain limited in the short term, supported by an adequately tight monetary policy stance."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2088,
+        "end": 2670,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 1,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "Regarding inflation outturns, annual headline inflation eased marginally to 14.5 percent in August 2026, primarily driven by declining food inflation, which offset increases in electricity tariffs and housing rents. Meanwhile, annual core inflation remained relatively stable at 14.9 percent in August 2026, reflecting broadly stable price developments across core food, retail items and services. Overall, annual price dynamics reflected continued disinflation, supported by broad-based price stability across the CPI basket over the past three months. This is evidenced by monthly"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2672,
+        "end": 2796,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 2,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "headline inflation recording negative 0.4 percent, 0.0 percent and 0.1 percent in June, July, and August 2026, respectively."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2798,
+        "end": 3709,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 2,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "Given these inflation developments, which turned out more favorable than expected, the CBE revised its inflation forecast downward relative to the August MPC meeting. Accordingly, annual headline inflation is projected to stabilize on average in Q3 2026, before gradually decelerating then converging toward the target of 7 percent (± 2 p.p.) during H2 2027. The downward revision to the inflation forecast reinforces the current monetary stance that is sufficiently tight, further supporting the forecasted disinflation path. Nonetheless, the balance of risks surrounding the inflation outlook remains tilted to the upside, reflecting the resurgence of regional hostilities. These risks could feed into domestic inflation through a higher-than-anticipated passthrough from fiscal consolidation measures and international food prices, particularly if global energy prices remain elevated for an extended period."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3711,
+        "end": 4311,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 2,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "In light of these dynamics, the MPC decided to keep the key policy rates unchanged, given that the current degree of policy restrictiveness serves as a buffer against the above-mentioned risks, preserving the projected disinflation path. Looking ahead, the Committee will continue to evaluate its monetary stance in light of evolving economic conditions, the forecasted inflation trajectory, and the prevailing balance of risks. The MPC will remain vigilant toward risks and developments affecting the inflation outlook and stands ready to deploy all available policy tools to ensure price stability."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 511,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "This section of the September 24, 2026 MPC statement reviews August headline and core inflation and recent monthly price stability. It explains the downward forecast revision and expected convergence toward the inflation target in H2 2027, while weighing regional and fiscal risks and justifying the decision to maintain restrictive policy rates.",
+  "contextualized_text": "This section of the September 24, 2026 MPC statement reviews August headline and core inflation and recent monthly price stability. It explains the downward forecast revision and expected convergence toward the inflation target in H2 2027, while weighing regional and fiscal risks and justifying the decision to maintain restrictive policy rates.\n\nAccordingly, the projected output gap suggests that demand-side inflationary pressures will remain limited in the short term, supported by an adequately tight monetary policy stance.\n\nRegarding inflation outturns, annual headline inflation eased marginally to 14.5 percent in August 2026, primarily driven by declining food inflation, which offset increases in electricity tariffs and housing rents. Meanwhile, annual core inflation remained relatively stable at 14.9 percent in August 2026, reflecting broadly stable price developments across core food, retail items and services. Overall, annual price dynamics reflected continued disinflation, supported by broad-based price stability across the CPI basket over the past three months. This is evidenced by monthly\n\nheadline inflation recording negative 0.4 percent, 0.0 percent and 0.1 percent in June, July, and August 2026, respectively.\n\nGiven these inflation developments, which turned out more favorable than expected, the CBE revised its inflation forecast downward relative to the August MPC meeting. Accordingly, annual headline inflation is projected to stabilize on average in Q3 2026, before gradually decelerating then converging toward the target of 7 percent (± 2 p.p.) during H2 2027. The downward revision to the inflation forecast reinforces the current monetary stance that is sufficiently tight, further supporting the forecasted disinflation path. Nonetheless, the balance of risks surrounding the inflation outlook remains tilted to the upside, reflecting the resurgence of regional hostilities. These risks could feed into domestic inflation through a higher-than-anticipated passthrough from fiscal consolidation measures and international food prices, particularly if global energy prices remain elevated for an extended period.\n\nIn light of these dynamics, the MPC decided to keep the key policy rates unchanged, given that the current degree of policy restrictiveness serves as a buffer against the above-mentioned risks, preserving the projected disinflation path. Looking ahead, the Committee will continue to evaluate its monetary stance in light of evolving economic conditions, the forecasted inflation trajectory, and the prevailing balance of risks. The MPC will remain vigilant toward ",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "afa3ddc6371e5611b1e5814d8d414db58501df3c39d87be3cbfb19beeaa70838",
+    "request_hash": "683e7ec9010d95594af08b5a7fe110af3baafc00d7f25d2f5454d5adeb395c46",
+    "context_chars": 346,
+    "context_tokens_bge": 72,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 4362
+    }
+  }
+}

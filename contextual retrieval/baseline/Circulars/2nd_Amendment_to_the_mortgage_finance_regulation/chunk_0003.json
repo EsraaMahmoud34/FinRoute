@@ -1,0 +1,256 @@
+{
+  "document_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+  "chunk_id": "2nd_Amendment_to_the_mortgage_finance_regulation:00002299-00003520:d5c7c360864d",
+  "language": "ar",
+  "original_text": "فـــــــــي عمليـــات REPO ًوفقـــا للقواعـــد المنظمـــة لاتفاقيـــات عمليـــات إعـــادة الـــشراء ( Repo ) المؤرخــة فــي ٦١/٣/١١٠٢ حيــث يمثــل مجمــــــوع القيمـــة الحاليــــة لــلأذون المقدمــة كمــا هـــــو موضــح بالبنــد أو ًلا . ويكون مضمون الرسالة ( حقل ٩٧ ) كما هو وارد بالمرفق رقم ( ١ ) .\n\nثالثـــا : ــــ يراعـــى أن يكـــون تـــاريخ اســـتحقاق الأذون المقدمـــة مقابـــل المبلـــغ المطلـــوب تزيـــد عــــــن مـــدة عمليـــة الــــ REPO بأسبوع على الأقل . مثال :\n\nمبلغ مطلوب لمدة ٣ شهور يبـدأ في ١/٤ يكون اجــــل استحقاق الأذون المقدمة ١٩ يوم + أسبوع .\n\nمبلـــغ مطلـــوب يبـــدأ فـــي ١/٥ يكـــون أجـــل اســـتحقاق الأذون المقدمـــة مقابلـــه شـــهرين + أســـبوع طبقـــا لتـــاريخ نهاية العملية لاختلاف عدد أيام الشهور .\n\nمبلــغ مطلــوب يبــدأ فــي ١/٦ يكــون أجــل اســتحقاق الأذون المقدمــة مقابلــه شــهر + أســبوع طبقــا لتــاريخ نهايــة العملية لاختلاف عدد أيام الشهور .\n\nرابعــا : ـــ فــي يــوم العمــل الأول بعــد نهايــة الربــع ا لمقــرر ( ١/٤ , ١/٧ , ١/٠١ , ١/١ ) يقــوم البنــك بتقــديم رســالتين ســويفت لكـل نوع ( محدود ـ متوسط )\n\nأ - الرسالة الأولى لكل نوع كما هو وارد بالبند ًأولا .\n\nب - الرســالة الثانيــة لكــل نــوع عبــارة عــن رســالة Rollover ( تمديــد المبــالغ المطلوبــة التــــي ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+      "title": "2nd_Amendment_to_the_mortgage_finance_regulation",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+        "title": "2nd_Amendment_to_the_mortgage_finance_regulation",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+      },
+      {
+        "page_no": 2,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+      },
+      {
+        "page_no": 3,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/2nd_Amendment_to_the_mortgage_finance_regulation.json",
+    "char_start": 2299,
+    "char_end": 3520,
+    "page_numbers": [
+      2
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 2135,
+        "end": 2600,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ثانيــا : ـــ يحـــــــدد البنــك أذون خزانـــة فـــــي كــــل رسالــــة ( محــدود ـ متوســط ) بالقيمــة الاســمية وتــاريخ الاســتحقاق بــنفس الأســـلوب المتبـــع فـــــــــي عمليـــات REPO ًوفقـــا للقواعـــد المنظمـــة لاتفاقيـــات عمليـــات إعـــادة الـــشراء ( Repo ) المؤرخــة فــي ٦١/٣/١١٠٢ حيــث يمثــل مجمــــــوع القيمـــة الحاليــــة لــلأذون المقدمــة كمــا هـــــو موضــح بالبنــد أو ًلا . ويكون مضمون الرسالة ( حقل ٩٧ ) كما هو وارد بالمرفق رقم ( ١ ) .",
+          "bbox": [
+            121,
+            353,
+            909,
+            414
+          ],
+          "block_id": "p0002_b007"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2602,
+        "end": 2776,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ثالثـــا : ــــ يراعـــى أن يكـــون تـــاريخ اســـتحقاق الأذون المقدمـــة مقابـــل المبلـــغ المطلـــوب تزيـــد عــــــن مـــدة عمليـــة الــــ REPO بأسبوع على الأقل . مثال :",
+          "bbox": [
+            121,
+            435,
+            909,
+            480
+          ],
+          "block_id": "p0002_b008"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2778,
+        "end": 2866,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "مبلغ مطلوب لمدة ٣ شهور يبـدأ في ١/٤ يكون اجــــل استحقاق الأذون المقدمة ١٩ يوم + أسبوع .",
+          "bbox": [
+            205,
+            481,
+            849,
+            498
+          ],
+          "block_id": "p0002_b009"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2868,
+        "end": 3034,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "مبلـــغ مطلـــوب يبـــدأ فـــي ١/٥ يكـــون أجـــل اســـتحقاق الأذون المقدمـــة مقابلـــه شـــهرين + أســـبوع طبقـــا لتـــاريخ نهاية العملية لاختلاف عدد أيام الشهور .",
+          "bbox": [
+            121,
+            498,
+            849,
+            531
+          ],
+          "block_id": "p0002_b010"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3036,
+        "end": 3189,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 10,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "مبلــغ مطلــوب يبــدأ فــي ١/٦ يكــون أجــل اســتحقاق الأذون المقدمــة مقابلــه شــهر + أســبوع طبقــا لتــاريخ نهايــة العملية لاختلاف عدد أيام الشهور .",
+          "bbox": [
+            121,
+            532,
+            849,
+            565
+          ],
+          "block_id": "p0002_b011"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3191,
+        "end": 3357,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 11,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "رابعــا : ـــ فــي يــوم العمــل الأول بعــد نهايــة الربــع ا لمقــرر ( ١/٤ , ١/٧ , ١/٠١ , ١/١ ) يقــوم البنــك بتقــديم رســالتين ســويفت لكـل نوع ( محدود ـ متوسط )",
+          "bbox": [
+            121,
+            585,
+            909,
+            614
+          ],
+          "block_id": "p0002_b012"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3359,
+        "end": 3412,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 12,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "أ - الرسالة الأولى لكل نوع كما هو وارد بالبند ًأولا .",
+          "bbox": [
+            480,
+            634,
+            822,
+            647
+          ],
+          "block_id": "p0002_b013"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3414,
+        "end": 3816,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 13,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "ب - الرســالة الثانيــة لكــل نــوع عبــارة عــن رســالة Rollover ( تمديــد المبــالغ المطلوبــة التــــي حــصل عليهــا البنـــك فـــي الـــشهور الـــثلا ث الـــسابقة ١/٤ , ١/٥ , ١/٦ علـــى ســـبيل المثــــال ) وذلـــك بغـــرض تجــــــــديد أذون الخزانـــــــة مـــــــن حيـــث آجــــــال اســـتحقاقها وصـــلاحيتها ًوفقـــا للبنـــد ًثالثـــا أو اســـتبدال أيـــة أذون خزانة للتغطية طبقـا لرغبة البنك .",
+          "bbox": [
+            121,
+            650,
+            827,
+            712
+          ],
+          "block_id": "p0002_b014"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 510,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

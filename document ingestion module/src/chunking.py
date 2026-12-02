@@ -43,8 +43,17 @@ class Document:
         return list(zip(starts, starts[1:] + [len(self.content)]))
 
 
+def resolve_source_path(root: Path, source: str) -> Path:
+    path = root / Path(source.replace('\\', '/'))
+    mapping = root / 'data/source_paths.json'
+    if not path.exists() and mapping.is_file():
+        sources = json.loads(mapping.read_text(encoding='utf-8'))
+        path = root / sources.get(source.replace('\\', '/'), source)
+    return path
+
+
 def load_document(path: Path, root: Path) -> Document | None:
-    data = json.loads(path.read_text(encoding='utf-8-sig'))
+    data = json.loads(resolve_source_path(root, path.relative_to(root).as_posix()).read_text(encoding='utf-8-sig'))
     if '$schema' in data or '$defs' in data:
         return None
     if not isinstance(data.get('pages'), list) or not isinstance(data.get('document'), dict):

@@ -5,7 +5,7 @@ from pathlib import Path
 import sentencepiece as spm
 import asyncio
 import threading
-from src.chunking import load_document,digest,language
+from src.chunking import load_document,digest,language,resolve_source_path
 from src.contextualize import load_config,atomic_json,atomic_jsonl,Enricher,source_prefix
 from src.context_checkpoint import Checkpoint,process_lock
 
@@ -140,7 +140,7 @@ def main():
     raise ValueError('Chunk parameters changed; use a new --output experiment directory')
    current={str(p.resolve()).casefold() for pattern in cfg['include'] for p in Path(cfg['input_dir']).glob(pattern) if p.is_file() and load_document(p,Path(cfg['input_dir'])) is not None}
    manifest=json.loads((out/'active_input_manifest.json').read_text(encoding='utf-8'))
-   expected={str((Path(cfg['input_dir'])/entry['source']).resolve()).casefold() for entry in manifest['included']}
+   expected={str(resolve_source_path(Path(cfg['input_dir']),entry['source']).resolve()).casefold() for entry in manifest['included']}
    if current!=expected:raise ValueError('Active input set changed; use a new experiment directory')
    print(json.dumps({'frozen_baseline_reused':True,'documents':len(expected),'chunks':len(frozen)}));return
   _,_,report=prepare(cfg,out,args.size,args.overlap,args.scope_budget);print(json.dumps(report,indent=2));return

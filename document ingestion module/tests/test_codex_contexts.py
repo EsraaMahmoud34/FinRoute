@@ -39,15 +39,15 @@ class CodexBatchTests(unittest.TestCase):
         self.rows = [
             {'document_id': 'doc-en', 'chunk_id': 'chunk-en-1', 'language': 'en',
              'original_text': 'Banks must retain complete records.\n',
-             'metadata': {'page_numbers': [1], 'char_start': 0, 'char_end': 35,
+             'metadata': {'source': 'banking laws/example-en.json', 'page_numbers': [1], 'char_start': 0, 'char_end': 35,
                           'custom': {'nested': [1, 'keep']}, 'section_hierarchy': ['Records']},
              'custom_top_level': 'also retained'},
             {'document_id': 'doc-en', 'chunk_id': 'chunk-en-2', 'language': 'en',
              'original_text': 'The bank shall protect customer data.',
-             'metadata': {'page_numbers': [2], 'section_hierarchy': ['Privacy']}},
+             'metadata': {'source': 'banking laws/example-en.json', 'page_numbers': [2], 'section_hierarchy': ['Privacy']}},
             {'document_id': 'doc-ar', 'chunk_id': 'chunk-ar-1', 'language': 'ar',
              'original_text': 'يلتزم البنك بحفظ السجلات الأصلية دون تعديل.',
-             'metadata': {'page_numbers': [1], 'عنوان': 'السجلات', 'section_hierarchy': ['المادة الأولى']}}
+             'metadata': {'source': 'Circulars/example-ar.json', 'page_numbers': [1], 'عنوان': 'السجلات', 'section_hierarchy': ['المادة الأولى']}}
         ]
         self.contexts = {
             'chunk-en-1': 'This provision establishes the bank record retention requirement.',
@@ -93,7 +93,7 @@ class CodexBatchTests(unittest.TestCase):
         self.assertTrue(report['complete'])
         self.assertEqual(report['external_api_calls_for_codex_stage'], 0)
         self.assertEqual(report['contextualized_chunks'], len(self.rows))
-        final = self.root.parent / 'contextual retrieval'
+        final = self.root.parent / 'contextual retrieval/exports'
         result = [json.loads(line) for line in (final / 'dataset_b.contextualized.jsonl').read_text(encoding='utf-8').splitlines()]
         for baseline, enriched in zip(original, result):
             for field, value in baseline.items():
@@ -101,6 +101,11 @@ class CodexBatchTests(unittest.TestCase):
             self.assertEqual(enriched['generated_context'], self.contexts[baseline['chunk_id']])
             self.assertEqual(enriched['contextualized_text'], enriched['generated_context'] + '\n\n' + baseline['original_text'])
         self.assertEqual((final / 'dataset_a.baseline.jsonl').read_bytes(), (self.output / 'baseline.jsonl').read_bytes())
+        for version, expected in [('baseline', original), ('contextualized', result)]:
+            files = list((self.root.parent / 'contextual retrieval' / version).rglob('chunk_*.json'))
+            actual = {row['chunk_id']: row for row in
+                      (json.loads(path.read_text(encoding='utf-8')) for path in files)}
+            self.assertEqual(actual, {row['chunk_id']: row for row in expected})
         self.assertEqual(self.rows, original)
 
     def test_missing_batch_is_incomplete_not_published_as_final(self):
@@ -111,7 +116,7 @@ class CodexBatchTests(unittest.TestCase):
         self.assertFalse(report['complete'])
         self.assertEqual(report['pending_chunks'], 1)
         self.assertEqual(report['contextualized_chunks'], len(self.rows) - 1)
-        self.assertFalse((self.root.parent / 'contextual retrieval/dataset_b.contextualized.jsonl').exists())
+        self.assertFalse((self.root.parent / 'contextual retrieval/exports/dataset_b.contextualized.jsonl').exists())
 
     def test_mismatched_result_ids_are_reported(self):
         manifest = self.prepare()

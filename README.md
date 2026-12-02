@@ -28,18 +28,30 @@ document ingestion module/
 └── requirements.txt
 ```
 
-## Data Download
+## Dataset folders
 
-Large PDFs, ground truth, and extracted JSONs are hosted externally:
-- **Dataset (Google Drive):** [Download Data](https://drive.google.com/file/d/11MuaKUrny0m4QwMA589AkBNz1uB13xQf/view?usp=sharing)
-
-Download and place the `data/` folder inside `document ingestion module/`:
 ```text
-document ingestion module/data/
-├── documents/
-├── ground_truth/
-└── extracted_json/
+data/
+  docs/
+    banking laws/
+    Circulars/
+    Monetary Policy Committee/
+    Regulations Book/
+  jsons/
+    banking laws/
+    Circulars/
+    Monetary Policy Committee/
+    Regulations Book/
+contextual retrieval/
+  baseline/          # 553 individual chunk JSON files, grouped by source
+  contextualized/    # 553 matching files with generated context
+  exports/           # Combined JSONL versions for bulk processing
+  reports/           # Validation and review artifacts
 ```
+
+Raw PDFs and complete source JSON documents are separate from all chunk outputs.
+See [raw-data notes](data/README.md) and [chunk handoff](contextual%20retrieval/README.md).
+Only 19 PDFs are available locally; Circulars and Regulations Book PDF folders are placeholders.
 
 ## Setup & Usage
 
@@ -68,7 +80,7 @@ docker compose -f docker-compose.vector-db.yml up -d
 python -m src.index_chunks --recreate
 ```
 
-The default command embeds `contextual retrieval/dataset_b.contextualized.jsonl`,
+The default command embeds `contextual retrieval/exports/dataset_b.contextualized.jsonl`,
 upserts its frozen chunk IDs into Qdrant's `finroute_chunks` collection, and
 verifies that the saved point count matches the input. Use `--original-text` to
 index the baseline text without generated context, or `--chunks` to index a

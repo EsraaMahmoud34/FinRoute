@@ -1,0 +1,105 @@
+{
+  "document_id": "c3967d7d8f9a1653cb11",
+  "chunk_id": "c3967d7d8f9a1653cb11:00003862-00004192:95699b6fb610",
+  "language": "en",
+  "original_text": "drivers of inflationary pressures, the forecasted inflation trajectory, and the prevailing balance of risks. Looking ahead, the MPC remains firmly committed to price stability and will not hesitate to tighten policy further to ensure inflation returns to target in the near term.\n\nMonetary Policy Sector\nmonetary.policy@cbe.org.eg",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "MPC decides to keep key policy rates unchanged",
+      "language": "en",
+      "source_org": "Central Bank of Egypt",
+      "doc_type": "Press Release",
+      "issue_date": "July 9, 2026"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "MPC decides to keep key policy rates unchanged",
+        "language": "en",
+        "source_org": "Central Bank of Egypt",
+        "doc_type": "Press Release",
+        "issue_date": "July 9, 2026"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Monetary Policy Committee/json/jsons/English/MPC Press Release - 9 July 2026.json",
+    "char_start": 3862,
+    "char_end": 4192,
+    "page_numbers": [
+      2
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 3497,
+        "end": 4141,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 2,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "In view of the above, the MPC has decided to keep key policy rates unchanged to maintain an adequately positive real interest margin on average over the forecast horizon, supported by better-than-expected macroeconomic developments compared to the last MPC meeting. The Committee will continue to evaluate its monetary stance based on evolving economic conditions, drivers of inflationary pressures, the forecasted inflation trajectory, and the prevailing balance of risks. Looking ahead, the MPC remains firmly committed to price stability and will not hesitate to tighten policy further to ensure inflation returns to target in the near term."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 4143,
+        "end": 4192,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 2,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "Monetary Policy Sector\nmonetary.policy@cbe.org.eg"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 81,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "The conclusion of the CBE Monetary Policy Committee’s July 9, 2026 press release states its commitment to price stability and willingness to tighten policy if necessary. It emphasizes ongoing assessment of economic conditions, the inflation outlook and risks, and ends with the issuing sector’s contact details.",
+  "contextualized_text": "The conclusion of the CBE Monetary Policy Committee’s July 9, 2026 press release states its commitment to price stability and willingness to tighten policy if necessary. It emphasizes ongoing assessment of economic conditions, the inflation outlook and risks, and ends with the issuing sector’s contact details.\n\ndrivers of inflationary pressures, the forecasted inflation trajectory, and the prevailing balance of risks. Looking ahead, the MPC remains firmly committed to price stability and will not hesitate to tighten policy further to ensure inflation returns to target in the near term.\n\nMonetary Policy Sector\nmonetary.policy@cbe.org.eg",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "790347b5ca8784f5e732b2f0a1e27b52009a873347ae226ee5a8dd9c824c76b4",
+    "request_hash": "76aec1de5576d5a05a8663e37de28c095d6d179906ba3d4e2a4eb1d19e0a0ca0",
+    "context_chars": 311,
+    "context_tokens_bge": 70,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 4192
+    }
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "document_id": "fa49cced9362144e91a3",
+  "chunk_id": "fa49cced9362144e91a3:00035651-00036214:84e0487a867f",
+  "language": "ar",
+  "original_text": "مادة ( ٤٠ )\n\nيتعين الحصول على موافقة البنك المركزى قبل البدء فى انشاء شركة الصرافة أو أحد فروعها ، ويقدم طلب الحصول على الموافقة المبدئية لإنشاء الشركة أو الفرع محددا الموقع واسم وبيانات المدير المسئول .\n\nويعرض الطلب على محافظ البنك المركزى لإصدار قرار فى شأنه .\n\nويتعين على الشركة التى حصلت على الموافقة المبدئية التقدم بطلب القيد فى سجل شركات الصرافة المعد بالبنك المركزى وذلك قبل مزاولة النشاط بثلاثين يوما على الأقل .\n\nوفى جميع الأحوال لا يجوز مزاولة النشاط إلا بعد إخطار الشركة بالقيد فى السجل المشار إليه ، وذلك بكتاب موصى عليه مصحوب بعلم الوصول .\n\n- ٣١ -\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      },
+      {
+        "page_no": 12
+      },
+      {
+        "page_no": 13
+      },
+      {
+        "page_no": 14
+      },
+      {
+        "page_no": 15
+      },
+      {
+        "page_no": 16
+      },
+      {
+        "page_no": 17
+      },
+      {
+        "page_no": 18
+      },
+      {
+        "page_no": 19
+      },
+      {
+        "page_no": 20
+      },
+      {
+        "page_no": 21
+      },
+      {
+        "page_no": 22
+      },
+      {
+        "page_no": 23
+      },
+      {
+        "page_no": 24
+      },
+      {
+        "page_no": 25
+      },
+      {
+        "page_no": 26
+      },
+      {
+        "page_no": 27
+      },
+      {
+        "page_no": 28
+      },
+      {
+        "page_no": 29
+      },
+      {
+        "page_no": 30
+      },
+      {
+        "page_no": 31
+      },
+      {
+        "page_no": 32
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json",
+    "char_start": 35651,
+    "char_end": 36214,
+    "page_numbers": [
+      30,
+      31
+    ],
+    "section_hierarchy": [
+      {
+        "level": 0,
+        "title": "الباب الخامس",
+        "start": 34060,
+        "kind": "الباب"
+      },
+      {
+        "level": 3,
+        "title": "مادة ( ٤٠ )",
+        "start": 35651,
+        "kind": "مادة"
+      }
+    ],
+    "article_numbers": [
+      "مادة ( ٤٠ )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 35651,
+        "end": 35662,
+        "section": "مادة ( ٤٠ )",
+        "page_no": 30,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 30
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "مادة ( ٤٠ )"
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ( ٤٠ )",
+            "start": 35651,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 35664,
+        "end": 35854,
+        "section": "مادة ( ٤٠ )",
+        "page_no": 30,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 30
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يتعين الحصول على موافقة البنك المركزى قبل البدء فى انشاء شركة الصرافة أو أحد فروعها ، ويقدم طلب الحصول على الموافقة المبدئية لإنشاء الشركة أو الفرع محددا الموقع واسم وبيانات المدير المسئول ."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ( ٤٠ )",
+            "start": 35651,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 35856,
+        "end": 35913,
+        "section": "مادة ( ٤٠ )",
+        "page_no": 30,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 30
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "ويعرض الطلب على محافظ البنك المركزى لإصدار قرار فى شأنه ."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ( ٤٠ )",
+            "start": 35651,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 35915,
+        "end": 36072,
+        "section": "مادة ( ٤٠ )",
+        "page_no": 30,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 30
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "ويتعين على الشركة التى حصلت على الموافقة المبدئية التقدم بطلب القيد فى سجل شركات الصرافة المعد بالبنك المركزى وذلك قبل مزاولة النشاط بثلاثين يوما على الأقل ."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ( ٤٠ )",
+            "start": 35651,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 36074,
+        "end": 36204,
+        "section": "مادة ( ٤٠ )",
+        "page_no": 30,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 30
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "وفى جميع الأحوال لا يجوز مزاولة النشاط إلا بعد إخطار الشركة بالقيد فى السجل المشار إليه ، وذلك بكتاب موصى عليه مصحوب بعلم الوصول ."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ( ٤٠ )",
+            "start": 35651,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 36206,
+        "end": 36212,
+        "section": "مادة ( ٤٠ )",
+        "page_no": 31,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 31
+        },
+        "block": {
+          "type": "header",
+          "lang": "ar",
+          "text": "- ٣١ -"
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ( ٤٠ )",
+            "start": 35651,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 163,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تنظم المادة الأربعون من اللائحة التنفيذية الموافقة المبدئية لإنشاء شركة صرافة أو فرعها وطلب القيد في سجل البنك المركزي. وتربط بدء النشاط بإخطار الشركة بالقيد بعد استيفاء الإجراءات والمواعيد المحددة.",
+  "contextualized_text": "تنظم المادة الأربعون من اللائحة التنفيذية الموافقة المبدئية لإنشاء شركة صرافة أو فرعها وطلب القيد في سجل البنك المركزي. وتربط بدء النشاط بإخطار الشركة بالقيد بعد استيفاء الإجراءات والمواعيد المحددة.\n\nمادة ( ٤٠ )\n\nيتعين الحصول على موافقة البنك المركزى قبل البدء فى انشاء شركة الصرافة أو أحد فروعها ، ويقدم طلب الحصول على الموافقة المبدئية لإنشاء الشركة أو الفرع محددا الموقع واسم وبيانات المدير المسئول .\n\nويعرض الطلب على محافظ البنك المركزى لإصدار قرار فى شأنه .\n\nويتعين على الشركة التى حصلت على الموافقة المبدئية التقدم بطلب القيد فى سجل شركات الصرافة المعد بالبنك المركزى وذلك قبل مزاولة النشاط بثلاثين يوما على الأقل .\n\nوفى جميع الأحوال لا يجوز مزاولة النشاط إلا بعد إخطار الشركة بالقيد فى السجل المشار إليه ، وذلك بكتاب موصى عليه مصحوب بعلم الوصول .\n\n- ٣١ -\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "32fbb095be3680e76a048de9a15b496514cf86bab859dc33e68562cbdd5288d4",
+    "request_hash": "0b706b0c4614939543cf7dabc5c61f1e55ebcb7489fdae4bee275b79b220a4f6",
+    "context_chars": 198,
+    "context_tokens_bge": 56,
+    "scope": {
+      "type": "chapter",
+      "char_start": 34060,
+      "char_end": 38321
+    }
+  }
+}

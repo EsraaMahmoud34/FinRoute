@@ -1,0 +1,121 @@
+{
+  "document_id": "7a3def7a07ca7fa85045",
+  "chunk_id": "7a3def7a07ca7fa85045:00000481-00000588:a94b67c6cd92",
+  "language": "ar",
+  "original_text": "( المادة الأولى )\n\nيُضم السيد نائب محافظ البنك المركزى للاستقرار المصرفى لعضوية المجلس القومى للمدفوعات .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٤٥٨ لسنة ٢٠١٨",
+      "language": "ar",
+      "issue_date": "2018-10-04"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٤٥٨ لسنة ٢٠١٨",
+        "language": "ar",
+        "issue_date": "2018-10-04"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/New Presidential Decree No458 for  2018 adding the Deputy.json",
+    "char_start": 481,
+    "char_end": 588,
+    "page_numbers": [
+      1
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة الأولى )",
+        "start": 481,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة الأولى )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 481,
+        "end": 498,
+        "section": "( المادة الأولى )",
+        "page_no": 1,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "( المادة الأولى )"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الأولى )",
+            "start": 481,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 500,
+        "end": 586,
+        "section": "( المادة الأولى )",
+        "page_no": 1,
+        "block_index": 10,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يُضم السيد نائب محافظ البنك المركزى للاستقرار المصرفى لعضوية المجلس القومى للمدفوعات ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الأولى )",
+            "start": 481,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 29,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تقرر المادة الأولى من القرار الجمهوري رقم ٤٥٨ لسنة ٢٠١٨ إضافة نائب محافظ البنك المركزي للاستقرار المصرفي إلى عضوية المجلس القومي للمدفوعات. ويأتي النص في قرار يستند إلى الإطار القانوني للبنك المركزي وقرار إنشاء المجلس، لتحديد هذه الإضافة في التشكيل.",
+  "contextualized_text": "تقرر المادة الأولى من القرار الجمهوري رقم ٤٥٨ لسنة ٢٠١٨ إضافة نائب محافظ البنك المركزي للاستقرار المصرفي إلى عضوية المجلس القومي للمدفوعات. ويأتي النص في قرار يستند إلى الإطار القانوني للبنك المركزي وقرار إنشاء المجلس، لتحديد هذه الإضافة في التشكيل.\n\n( المادة الأولى )\n\nيُضم السيد نائب محافظ البنك المركزى للاستقرار المصرفى لعضوية المجلس القومى للمدفوعات .\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "4ce749d5bf43c732a74b50731a6a01ae7389cae09b4497e6c2b0a1925932de5c",
+    "request_hash": "8b51d54aa2c7f4ed827f437acf5ca1d9b17bae614f2ddd30141b0740f45aeb3b",
+    "context_chars": 249,
+    "context_tokens_bge": 63,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 841
+    }
+  }
+}

@@ -5,4 +5,4 @@
 *.md -text
 *.py text eol=lf
 
-"contextual retrieval/manual_review_sample.md" whitespace=-blank-at-eol
+"contextual retrieval/reports/manual_review_sample.md" whitespace=-blank-at-eol

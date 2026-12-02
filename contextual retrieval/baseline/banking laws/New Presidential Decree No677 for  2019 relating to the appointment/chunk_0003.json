@@ -1,0 +1,102 @@
+{
+  "document_id": "693c9b09a70f650d8ffc",
+  "chunk_id": "693c9b09a70f650d8ffc:00000556-00000651:1a864029293b",
+  "language": "ar",
+  "original_text": "( المادة الثانية )\n\nيُحدد مجلس إدارة البنك المركزى المكافأة المالية المقررة لكل من النائبين .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٦٧٧ لسنة ٢٠١٩",
+      "language": "ar",
+      "issue_date": "2019-12-31"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٦٧٧ لسنة ٢٠١٩",
+        "language": "ar",
+        "issue_date": "2019-12-31"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/New Presidential Decree No677 for  2019 relating to the appointment.json",
+    "char_start": 556,
+    "char_end": 651,
+    "page_numbers": [
+      1
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة الثانية )",
+        "start": 556,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة الثانية )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 556,
+        "end": 574,
+        "section": "( المادة الثانية )",
+        "page_no": 1,
+        "block_index": 11,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "( المادة الثانية )"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثانية )",
+            "start": 556,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 576,
+        "end": 649,
+        "section": "( المادة الثانية )",
+        "page_no": 1,
+        "block_index": 12,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يُحدد مجلس إدارة البنك المركزى المكافأة المالية المقررة لكل من النائبين ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثانية )",
+            "start": 556,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 25,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

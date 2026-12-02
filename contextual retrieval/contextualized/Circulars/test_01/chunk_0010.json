@@ -1,0 +1,842 @@
+{
+  "document_id": "test_01",
+  "chunk_id": "test_01:00014269-00015971:9e236af06d54",
+  "language": "ar",
+  "original_text": ".\n\nسجل المعدل السنوي للتضخم الأساسي \"2١9,5 في أغسطس ٠١77 مقابل \"١,5 في يوليو ٠١177 وهو ما يعكس ارتفاعا طفيفا في\n\nأسعاركل من السلع الغذائية الأساسية والسلع غير الغذائية. كما ارتفع المعدل الشهري للتضخم الأساسي ليسجل ١\", /ز في أغسطس\n\nزيادة طفيفة في تضخم السلع غير الغذائية» قابلها تراجع محدود في تضخم السلع الغذائية الأساسية .\n\n* تراجع المعدل السنوي للتضخم العام في الريف إلى ٠١9, ب في أغسطس ٠١175 مقابل 2١١7, في يوليو .٠ ١177 وبالمثل» تراجع المعدل\n\nالسنوي للتضخم العام لإجمالي الجمهورية-_والذي يمثل متوسط التضخم في الحضر والريف معا-ليسجل \"١1,7 في أغسطس\n\n7 مقابل 2١١,٠١ في يوليو .7١17\n\nشكل -١ معدل التضخم العام والأساسى\n\nأ معدل التغير السنويء» نسبة مئوية ب- معدل التغير الشهري» نسبة مئوية\n\n5\n\n0\n\n4 معدل التضخم العام 81\n\nمعدل التضخم العام سس ع معدل التضخم الأساسي 5 8\n\n. 1\n\n53\n\n51\n\n01\n\n5\n\nو عه دو عه لدو عه لدو عه لدو عه دو عد داو عد عدو عدسه 0 0\n\nالمصدر: الجهاز المركزي للتعبئة العامة والإحصاءء والبنك المركزي المصري. المصدر: الجهاز المركزي للتعبئة العامة والإحصاءء والبنك المركزي المصري.\n\n١ يتولى الجهاز المركزي للتعبئة العامة والإحصاء إعداد الرقم القياسي العام لأسعار المستهلكين» بينما يعد البنك المركزي المصري الرقم القيامي الأساسي لأسعار المستهلكين. وتجدر الإشارة إلى أن الجهاز\n\nالمركزي للتعبئة العامة والإحصاء ينشر ثلاث سلاسل لمعدل التضخم وفقا لأسعار المستهلكين: )١ معدل التضخم لأسعار المستهلكين للحضر والذي يتضمن القاهرة والإسكندرية والمناطق الحضرية في\n\nُذكر أن الرقم الوارد في هذا التحليل\n\nالوجه البحري والوجه القبلي ومدن القناة والمحافظات الحدودية؛ ؟) معدل التضخم لأسعار المستهلكين للريف؛ ؟) معدل التضخم لأسعار المستهلكين لكل المناطق. وي\n\nهو الخاص بمعدل التضخم لأسعار المستهلكين للحضر.\n\n1\n\nُعر\n\nي\n\n{\"description\": \"Description unavailable\", \"image_path\": \"E:\\\\GP documents\\\\the document ingestion ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "test_01",
+      "title": "test_01",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "test_01",
+        "title": "test_01",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+      },
+      {
+        "page_no": 7,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+      },
+      {
+        "page_no": 8,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0010_page.png"
+      },
+      {
+        "page_no": 11,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0011_page.png"
+      },
+      {
+        "page_no": 12,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0012_page.png"
+      },
+      {
+        "page_no": 13,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0013_page.png"
+      },
+      {
+        "page_no": 14,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/test_01.json",
+    "char_start": 14269,
+    "char_end": 15971,
+    "page_numbers": [
+      6
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 14187,
+        "end": 14270,
+        "section": "",
+        "page_no": 6,
+        "block_index": 11,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "على التوالي. في المقابل» ارتفع معدل التضخم الشهري للسلع غير الغذائية ليسجل /ار ٠١ .",
+          "bbox": [
+            2,
+            10,
+            46,
+            11
+          ],
+          "block_id": "p0006_b012"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 14272,
+        "end": 14380,
+        "section": "",
+        "page_no": 6,
+        "block_index": 12,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "سجل المعدل السنوي للتضخم الأساسي \"2١9,5 في أغسطس ٠١77 مقابل \"١,5 في يوليو ٠١177 وهو ما يعكس ارتفاعا طفيفا في",
+          "bbox": [
+            2,
+            11,
+            62,
+            12
+          ],
+          "block_id": "p0006_b013"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 14382,
+        "end": 14498,
+        "section": "",
+        "page_no": 6,
+        "block_index": 13,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أسعاركل من السلع الغذائية الأساسية والسلع غير الغذائية. كما ارتفع المعدل الشهري للتضخم الأساسي ليسجل ١\", /ز في أغسطس",
+          "bbox": [
+            2,
+            12,
+            65,
+            13
+          ],
+          "block_id": "p0006_b014"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 14500,
+        "end": 14592,
+        "section": "",
+        "page_no": 6,
+        "block_index": 14,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "زيادة طفيفة في تضخم السلع غير الغذائية» قابلها تراجع محدود في تضخم السلع الغذائية الأساسية .",
+          "bbox": [
+            2,
+            13,
+            52,
+            14
+          ],
+          "block_id": "p0006_b015"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 14594,
+        "end": 14714,
+        "section": "",
+        "page_no": 6,
+        "block_index": 15,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "* تراجع المعدل السنوي للتضخم العام في الريف إلى ٠١9, ب في أغسطس ٠١175 مقابل 2١١7, في يوليو .٠ ١177 وبالمثل» تراجع المعدل",
+          "bbox": [
+            2,
+            14,
+            66,
+            15
+          ],
+          "block_id": "p0006_b016"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 14716,
+        "end": 14819,
+        "section": "",
+        "page_no": 6,
+        "block_index": 16,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "السنوي للتضخم العام لإجمالي الجمهورية-_والذي يمثل متوسط التضخم في الحضر والريف معا-ليسجل \"١1,7 في أغسطس",
+          "bbox": [
+            2,
+            15,
+            60,
+            16
+          ],
+          "block_id": "p0006_b017"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 14821,
+        "end": 14850,
+        "section": "",
+        "page_no": 6,
+        "block_index": 17,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "7 مقابل 2١١,٠١ في يوليو .7١17",
+          "bbox": [
+            2,
+            16,
+            17,
+            17
+          ],
+          "block_id": "p0006_b018"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 14852,
+        "end": 14885,
+        "section": "",
+        "page_no": 6,
+        "block_index": 18,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "شكل -١ معدل التضخم العام والأساسى",
+          "bbox": [
+            2,
+            17,
+            20,
+            18
+          ],
+          "block_id": "p0006_b019"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 14887,
+        "end": 14954,
+        "section": "",
+        "page_no": 6,
+        "block_index": 19,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أ معدل التغير السنويء» نسبة مئوية ب- معدل التغير الشهري» نسبة مئوية",
+          "bbox": [
+            2,
+            18,
+            39,
+            18
+          ],
+          "block_id": "p0006_b020"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 14956,
+        "end": 14957,
+        "section": "",
+        "page_no": 6,
+        "block_index": 20,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "5",
+          "bbox": [
+            2,
+            19,
+            3,
+            19
+          ],
+          "block_id": "p0006_b021"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 14959,
+        "end": 14960,
+        "section": "",
+        "page_no": 6,
+        "block_index": 21,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0",
+          "bbox": [
+            2,
+            19,
+            3,
+            20
+          ],
+          "block_id": "p0006_b022"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 14962,
+        "end": 14984,
+        "section": "",
+        "page_no": 6,
+        "block_index": 22,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "4 معدل التضخم العام 81",
+          "bbox": [
+            2,
+            20,
+            14,
+            21
+          ],
+          "block_id": "p0006_b023"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 14986,
+        "end": 15032,
+        "section": "",
+        "page_no": 6,
+        "block_index": 23,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "معدل التضخم العام سس ع معدل التضخم الأساسي 5 8",
+          "bbox": [
+            2,
+            21,
+            28,
+            22
+          ],
+          "block_id": "p0006_b024"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15034,
+        "end": 15037,
+        "section": "",
+        "page_no": 6,
+        "block_index": 24,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": ". 1",
+          "bbox": [
+            2,
+            22,
+            4,
+            23
+          ],
+          "block_id": "p0006_b025"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15039,
+        "end": 15041,
+        "section": "",
+        "page_no": 6,
+        "block_index": 25,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "53",
+          "bbox": [
+            2,
+            23,
+            4,
+            24
+          ],
+          "block_id": "p0006_b026"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15043,
+        "end": 15045,
+        "section": "",
+        "page_no": 6,
+        "block_index": 26,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "51",
+          "bbox": [
+            2,
+            24,
+            4,
+            25
+          ],
+          "block_id": "p0006_b027"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15047,
+        "end": 15049,
+        "section": "",
+        "page_no": 6,
+        "block_index": 27,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "01",
+          "bbox": [
+            2,
+            25,
+            4,
+            26
+          ],
+          "block_id": "p0006_b028"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15051,
+        "end": 15052,
+        "section": "",
+        "page_no": 6,
+        "block_index": 28,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "5",
+          "bbox": [
+            2,
+            26,
+            3,
+            27
+          ],
+          "block_id": "p0006_b029"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15054,
+        "end": 15111,
+        "section": "",
+        "page_no": 6,
+        "block_index": 29,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "و عه دو عه لدو عه لدو عه لدو عه دو عد داو عد عدو عدسه 0 0",
+          "bbox": [
+            2,
+            27,
+            27,
+            28
+          ],
+          "block_id": "p0006_b030"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15113,
+        "end": 15254,
+        "section": "",
+        "page_no": 6,
+        "block_index": 30,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المصدر: الجهاز المركزي للتعبئة العامة والإحصاءء والبنك المركزي المصري. المصدر: الجهاز المركزي للتعبئة العامة والإحصاءء والبنك المركزي المصري.",
+          "bbox": [
+            2,
+            28,
+            74,
+            28
+          ],
+          "block_id": "p0006_b031"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15256,
+        "end": 15447,
+        "section": "",
+        "page_no": 6,
+        "block_index": 31,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "١ يتولى الجهاز المركزي للتعبئة العامة والإحصاء إعداد الرقم القياسي العام لأسعار المستهلكين» بينما يعد البنك المركزي المصري الرقم القيامي الأساسي لأسعار المستهلكين. وتجدر الإشارة إلى أن الجهاز",
+          "bbox": [
+            2,
+            29,
+            100,
+            29
+          ],
+          "block_id": "p0006_b032"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15449,
+        "end": 15624,
+        "section": "",
+        "page_no": 6,
+        "block_index": 32,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المركزي للتعبئة العامة والإحصاء ينشر ثلاث سلاسل لمعدل التضخم وفقا لأسعار المستهلكين: )١ معدل التضخم لأسعار المستهلكين للحضر والذي يتضمن القاهرة والإسكندرية والمناطق الحضرية في",
+          "bbox": [
+            2,
+            29,
+            99,
+            30
+          ],
+          "block_id": "p0006_b033"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15626,
+        "end": 15661,
+        "section": "",
+        "page_no": 6,
+        "block_index": 33,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ُذكر أن الرقم الوارد في هذا التحليل",
+          "bbox": [
+            2,
+            30,
+            19,
+            31
+          ],
+          "block_id": "p0006_b034"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15663,
+        "end": 15811,
+        "section": "",
+        "page_no": 6,
+        "block_index": 34,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الوجه البحري والوجه القبلي ومدن القناة والمحافظات الحدودية؛ ؟) معدل التضخم لأسعار المستهلكين للريف؛ ؟) معدل التضخم لأسعار المستهلكين لكل المناطق. وي",
+          "bbox": [
+            19,
+            30,
+            97,
+            31
+          ],
+          "block_id": "p0006_b035"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15813,
+        "end": 15859,
+        "section": "",
+        "page_no": 6,
+        "block_index": 35,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "هو الخاص بمعدل التضخم لأسعار المستهلكين للحضر.",
+          "bbox": [
+            2,
+            31,
+            28,
+            32
+          ],
+          "block_id": "p0006_b036"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15861,
+        "end": 15862,
+        "section": "",
+        "page_no": 6,
+        "block_index": 36,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1",
+          "bbox": [
+            2,
+            32,
+            3,
+            33
+          ],
+          "block_id": "p0006_b037"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15864,
+        "end": 15867,
+        "section": "",
+        "page_no": 6,
+        "block_index": 37,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ُعر",
+          "bbox": [
+            64,
+            6,
+            65,
+            7
+          ],
+          "block_id": "p0006_b038"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15869,
+        "end": 15870,
+        "section": "",
+        "page_no": 6,
+        "block_index": 38,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ي",
+          "bbox": [
+            65,
+            6,
+            66,
+            7
+          ],
+          "block_id": "p0006_b039"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15872,
+        "end": 16073,
+        "section": "",
+        "page_no": 6,
+        "block_index": 39,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_fig_012.png"
+          },
+          "bbox": [
+            89,
+            532,
+            474,
+            768
+          ],
+          "block_id": "p0006_b040"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 507,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "يربط هذا الجزء من وثيقة تطورات التضخم بيانات التضخم الأساسي والعام في الحضر والريف وإجمالي الجمهورية بمصادرها الإحصائية، ويوضح أدوار الجهاز المركزي للتعبئة العامة والإحصاء والبنك المركزي. وتظهر في الاستخراج أرقام ومحارف مضطربة، فلا يستند السياق إلى قيمها المشوشة.",
+  "contextualized_text": "يربط هذا الجزء من وثيقة تطورات التضخم بيانات التضخم الأساسي والعام في الحضر والريف وإجمالي الجمهورية بمصادرها الإحصائية، ويوضح أدوار الجهاز المركزي للتعبئة العامة والإحصاء والبنك المركزي. وتظهر في الاستخراج أرقام ومحارف مضطربة، فلا يستند السياق إلى قيمها المشوشة.\n\n.\n\nسجل المعدل السنوي للتضخم الأساسي \"2١9,5 في أغسطس ٠١77 مقابل \"١,5 في يوليو ٠١177 وهو ما يعكس ارتفاعا طفيفا في\n\nأسعاركل من السلع الغذائية الأساسية والسلع غير الغذائية. كما ارتفع المعدل الشهري للتضخم الأساسي ليسجل ١\", /ز في أغسطس\n\nزيادة طفيفة في تضخم السلع غير الغذائية» قابلها تراجع محدود في تضخم السلع الغذائية الأساسية .\n\n* تراجع المعدل السنوي للتضخم العام في الريف إلى ٠١9, ب في أغسطس ٠١175 مقابل 2١١7, في يوليو .٠ ١177 وبالمثل» تراجع المعدل\n\nالسنوي للتضخم العام لإجمالي الجمهورية-_والذي يمثل متوسط التضخم في الحضر والريف معا-ليسجل \"١1,7 في أغسطس\n\n7 مقابل 2١١,٠١ في يوليو .7١17\n\nشكل -١ معدل التضخم العام والأساسى\n\nأ معدل التغير السنويء» نسبة مئوية ب- معدل التغير الشهري» نسبة مئوية\n\n5\n\n0\n\n4 معدل التضخم العام 81\n\nمعدل التضخم العام سس ع معدل التضخم الأساسي 5 8\n\n. 1\n\n53\n\n51\n\n01\n\n5\n\nو عه دو عه لدو عه لدو عه لدو عه دو عد داو عد عدو عدسه 0 0\n\nالمصدر: الجهاز المركزي للتعبئة العامة والإحصاءء والبنك المركزي المصري. المصدر: الجهاز المركزي للتعبئة العامة والإحصاءء والبنك المركزي المصري.\n\n١ يتولى الجهاز المركزي للتعبئة العامة والإحصاء إعداد الرقم القياسي العام لأسعار المستهلكين» بينما يعد البنك المركزي المصري الرقم القيامي الأساسي لأسعار المستهلكين. وتجدر الإشارة إلى أن الجهاز\n\nالمركزي للتعبئة العامة والإحصاء ينشر ثلاث سلاسل لمعدل التضخم وفقا لأسعار المستهلكين: )١ معدل التضخم لأسعار المستهلكين للحضر والذي يتضمن القاهرة والإسكندرية والمناطق الحضرية في\n\nُذكر أن الرقم الوارد في هذا التحليل\n\nالوجه البحري والوجه القبلي ومدن القناة والمحافظات الحدودية؛ ؟) معدل التضخم لأسعار المستهلكين للريف؛ ؟) معدل التضخم لأسعار المستهلكين لكل المناطق. وي\n\nهو الخاص بمعدل التضخم لأسعار المستهلكين للحضر.\n\n1\n\nُعر\n\nي\n\n{\"description\": \"Description unavailable\", \"image_path\": \"E:\\\\GP documents\\\\the document ingestion ",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "425eb865dd19effe988cd816b3b792673d205f5d667684d9fefcc9c7ed0176ef",
+    "request_hash": "ee904f1980e15fd832f3a8866f367cb4b9b680f56e9988b9da0f37798f48d5bd",
+    "context_chars": 263,
+    "context_tokens_bge": 77,
+    "scope": {
+      "type": "window_fallback",
+      "char_start": 11758,
+      "char_end": 18439
+    }
+  }
+}

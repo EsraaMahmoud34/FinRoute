@@ -1,0 +1,205 @@
+{
+  "document_id": "Acquisition_Finance_and_Good_will",
+  "chunk_id": "Acquisition_Finance_and_Good_will:00004900-00005412:2a7374663788",
+  "language": "ar",
+  "original_text": "قــــانون البنــــك المركــــزي والجهــــاز المــــصرفي والنقــــد الــــصادر بالقــــانون رقــــم ٨٨ لسنة ٣٠٠٢ ،\n\nوعلــى اللائحــة التنفيذيــة لقــانون البنــك المركــزي والجهــاز المــصرفي والنقــد الــصادرة بقــرار رئــيس الجمهوريـــــة رقـــــم ١٠١ لـــــسنة ٤٠٠٢ ، ودون الإخـــــلال بـــــضوابط مـــــنح الائتمـــــان الـــــصادرة عـــــن البنـــــك المركزى المصرى،\n\nوبنــــاء علــــى موافقــــة مجلــــس إدارة البنــــك المركــــزي المــــصري بجلــــسته المنعقــــدة بتــــاريخ ٦ ينــــاير ٩٠٠٢ ،\n\nقـــرر\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "Acquisition_Finance_and_Good_will",
+      "title": "Acquisition_Finance_and_Good_will",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "Acquisition_Finance_and_Good_will",
+        "title": "Acquisition_Finance_and_Good_will",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0001_page.png"
+      },
+      {
+        "page_no": 2,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+      },
+      {
+        "page_no": 3,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0003_page.png"
+      },
+      {
+        "page_no": 4,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0004_page.png"
+      },
+      {
+        "page_no": 5,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0005_page.png"
+      },
+      {
+        "page_no": 6,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0006_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/Acquisition_Finance_and_Good_will.json",
+    "char_start": 4900,
+    "char_end": 5412,
+    "page_numbers": [
+      4
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة الثانية )",
+        "start": 3377,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة الثانية )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 4872,
+        "end": 5013,
+        "section": "ـــــــــــــــــــــــــــــــــ",
+        "page_no": 4,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 4,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0004_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بعــــد الاطــــلاع علــــى قــــانون البنــــك المركــــزي والجهــــاز المــــصرفي والنقــــد الــــصادر بالقــــانون رقــــم ٨٨ لسنة ٣٠٠٢ ،",
+          "bbox": [
+            97,
+            346,
+            903,
+            380
+          ],
+          "block_id": "p0004_b006"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثانية )",
+            "start": 3377,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 5015,
+        "end": 5270,
+        "section": "ـــــــــــــــــــــــــــــــــ",
+        "page_no": 4,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 4,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0004_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وعلــى اللائحــة التنفيذيــة لقــانون البنــك المركــزي والجهــاز المــصرفي والنقــد الــصادرة بقــرار رئــيس الجمهوريـــــة رقـــــم ١٠١ لـــــسنة ٤٠٠٢ ، ودون الإخـــــلال بـــــضوابط مـــــنح الائتمـــــان الـــــصادرة عـــــن البنـــــك المركزى المصرى،",
+          "bbox": [
+            97,
+            404,
+            903,
+            457
+          ],
+          "block_id": "p0004_b007"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثانية )",
+            "start": 3377,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 5272,
+        "end": 5402,
+        "section": "ـــــــــــــــــــــــــــــــــ",
+        "page_no": 4,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 4,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0004_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وبنــــاء علــــى موافقــــة مجلــــس إدارة البنــــك المركــــزي المــــصري بجلــــسته المنعقــــدة بتــــاريخ ٦ ينــــاير ٩٠٠٢ ،",
+          "bbox": [
+            97,
+            480,
+            903,
+            514
+          ],
+          "block_id": "p0004_b008"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثانية )",
+            "start": 3377,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 5404,
+        "end": 5410,
+        "section": "ـــــــــــــــــــــــــــــــــ",
+        "page_no": 4,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 4,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0004_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "قـــرر",
+          "bbox": [
+            475,
+            538,
+            519,
+            552
+          ],
+          "block_id": "p0004_b009"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثانية )",
+            "start": 3377,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 196,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

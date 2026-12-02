@@ -1,0 +1,126 @@
+{
+  "document_id": "7ab22087ba961ff3500c",
+  "chunk_id": "7ab22087ba961ff3500c:00001133-00001391:0cb287c03b54",
+  "language": "ar",
+  "original_text": "( المادة الثالثة )\n\nينعقد المجلس التنسيقى بدعوة من رئيسه مرة على الأقل كل ثلاثة أشهر وكلما دعت الحاجة إلى ذلك .\nولا يكون اجتماع المجلس صحيحًا إلا بحضور ثلثى أعضائه على أن يكون من بينهم ممثل للبنك المركزى وآخر للحكومة ، وتصدر القرارات بأغلبية أعضاء المجلس .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٥٨٤ لسنة ٢٠٢١ بشأن تشكيل ونظام عمل المجلس التنسيقى المنصوص عليه فى قانون البنك المركزى والجهاز المصرفى الصادر بالقانون رقم ١٩٤ لسنة ٢٠٢٠",
+      "language": "ar",
+      "doc_type": "قرار رئيس جمهورية مصر العربية",
+      "issue_date": "2021-12-06"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٥٨٤ لسنة ٢٠٢١ بشأن تشكيل ونظام عمل المجلس التنسيقى المنصوص عليه فى قانون البنك المركزى والجهاز المصرفى الصادر بالقانون رقم ١٩٤ لسنة ٢٠٢٠",
+        "language": "ar",
+        "doc_type": "قرار رئيس جمهورية مصر العربية",
+        "issue_date": "2021-12-06"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/Presidential Decree No584 for 2021 establishing the Coordinating Council.json",
+    "char_start": 1133,
+    "char_end": 1391,
+    "page_numbers": [
+      2
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة الثالثة )",
+        "start": 1133,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة الثالثة )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 1133,
+        "end": 1151,
+        "section": "( المادة الثالثة )",
+        "page_no": 2,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "( المادة الثالثة )"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 1133,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 1153,
+        "end": 1389,
+        "section": "( المادة الثالثة )",
+        "page_no": 2,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "ينعقد المجلس التنسيقى بدعوة من رئيسه مرة على الأقل كل ثلاثة أشهر وكلما دعت الحاجة إلى ذلك .\nولا يكون اجتماع المجلس صحيحًا إلا بحضور ثلثى أعضائه على أن يكون من بينهم ممثل للبنك المركزى وآخر للحكومة ، وتصدر القرارات بأغلبية أعضاء المجلس ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 1133,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 73,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تنظم المادة الثالثة من القرار الجمهوري رقم ٥٨٤ لسنة ٢٠٢١ اجتماعات المجلس التنسيقي بين البنك المركزي والحكومة. وتبين دورية الدعوة والنصاب اللازم لصحة الاجتماع وضرورة تمثيل الجانبين، وقاعدة الأغلبية المطلوبة لصدور القرارات.",
+  "contextualized_text": "تنظم المادة الثالثة من القرار الجمهوري رقم ٥٨٤ لسنة ٢٠٢١ اجتماعات المجلس التنسيقي بين البنك المركزي والحكومة. وتبين دورية الدعوة والنصاب اللازم لصحة الاجتماع وضرورة تمثيل الجانبين، وقاعدة الأغلبية المطلوبة لصدور القرارات.\n\n( المادة الثالثة )\n\nينعقد المجلس التنسيقى بدعوة من رئيسه مرة على الأقل كل ثلاثة أشهر وكلما دعت الحاجة إلى ذلك .\nولا يكون اجتماع المجلس صحيحًا إلا بحضور ثلثى أعضائه على أن يكون من بينهم ممثل للبنك المركزى وآخر للحكومة ، وتصدر القرارات بأغلبية أعضاء المجلس .\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "9c6138406eed7268b64c5618e3e441140654b566c2443a1095674bdd3424f161",
+    "request_hash": "6efdf32021823fa5cc7cf8875e906c90c26d356a64798d7bb8c4ae1b4f764c0d",
+    "context_chars": 221,
+    "context_tokens_bge": 62,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 1913
+    }
+  }
+}

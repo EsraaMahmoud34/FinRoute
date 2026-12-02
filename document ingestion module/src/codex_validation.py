@@ -2,14 +2,14 @@
 import hashlib,json,collections
 from pathlib import Path
 import sentencepiece as spm
-from src.chunking import load_document,language
+from src.chunking import load_document,language,resolve_source_path
 from src.contextualize import atomic_json
 ROOT=Path(__file__).resolve().parents[1]
 def validate(out=ROOT/'data/master_bge_v2'):
  corpus=ROOT.parent;tokenizer=spm.SentencePieceProcessor(model_file=r'C:\external\bge-m3-tokenizer\sentencepiece.bpe.model');rows=[json.loads(s)for s in(out/'baseline.jsonl').read_text(encoding='utf-8').splitlines()];documents={};covered={};last={};overlaps=[]
  manifest=json.loads((out/'active_input_manifest.json').read_text(encoding='utf-8'))
  for entry in manifest['included']:
-  path=corpus/entry['source'];assert hashlib.sha256(path.read_bytes()).hexdigest()==entry['sha256'],'Source modified: '+entry['source']
+  path=resolve_source_path(corpus,entry['source']);assert hashlib.sha256(path.read_bytes()).hexdigest()==entry['sha256'],'Source modified: '+entry['source']
  for row in rows:
   key=row['document_id'];path=corpus/row['metadata']['source']
   if key not in documents:documents[key]=load_document(path,corpus);covered[key]=bytearray(len(documents[key].content))
