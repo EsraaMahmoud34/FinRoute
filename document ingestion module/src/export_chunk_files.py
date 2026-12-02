@@ -11,7 +11,7 @@ def export_chunks(folder=ROOT / 'contextual retrieval'):
     counts = {}
     for version, filename in [('baseline', 'dataset_a.baseline.jsonl'),
                               ('contextualized', 'dataset_b.contextualized.jsonl')]:
-        records = [json.loads(line) for line in (folder / 'exports' / filename)
+        records = [json.loads(line) for line in (folder / 'chunked' / filename)
                    .read_text(encoding='utf-8').splitlines() if line.strip()]
         seen = set()
         per_source = defaultdict(int)

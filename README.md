@@ -45,7 +45,7 @@ data/
 contextual retrieval/
   baseline/          # 553 individual chunk JSON files, grouped by source
   contextualized/    # 553 matching files with generated context
-  exports/           # Combined JSONL versions for bulk processing
+  chunked/           # Combined JSONL versions for bulk processing
   reports/           # Validation and review artifacts
 ```
 
@@ -80,7 +80,7 @@ docker compose -f docker-compose.vector-db.yml up -d
 python -m src.index_chunks --recreate
 ```
 
-The default command embeds `contextual retrieval/exports/dataset_b.contextualized.jsonl`,
+The default command embeds `contextual retrieval/chunked/dataset_b.contextualized.jsonl`,
 upserts its frozen chunk IDs into Qdrant's `finroute_chunks` collection, and
 verifies that the saved point count matches the input. Use `--original-text` to
 index the baseline text without generated context, or `--chunks` to index a

@@ -2,8 +2,8 @@
 
 ## Final handover
 
-- Dataset A: `../contextual retrieval/exports/dataset_a.baseline.jsonl`
-- Dataset B: `../contextual retrieval/exports/dataset_b.contextualized.jsonl`
+- Dataset A: `../contextual retrieval/chunked/dataset_a.baseline.jsonl`
+- Dataset B: `../contextual retrieval/chunked/dataset_b.contextualized.jsonl`
 - Machine report: `../contextual retrieval/reports/report.json`
 - Review sample: `../contextual retrieval/reports/manual_review_sample.md`
 - Included/excluded manifest: `../contextual retrieval/reports/active_input_manifest.json`

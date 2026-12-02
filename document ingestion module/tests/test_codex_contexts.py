@@ -93,7 +93,7 @@ class CodexBatchTests(unittest.TestCase):
         self.assertTrue(report['complete'])
         self.assertEqual(report['external_api_calls_for_codex_stage'], 0)
         self.assertEqual(report['contextualized_chunks'], len(self.rows))
-        final = self.root.parent / 'contextual retrieval/exports'
+        final = self.root.parent / 'contextual retrieval/chunked'
         result = [json.loads(line) for line in (final / 'dataset_b.contextualized.jsonl').read_text(encoding='utf-8').splitlines()]
         for baseline, enriched in zip(original, result):
             for field, value in baseline.items():
@@ -116,7 +116,7 @@ class CodexBatchTests(unittest.TestCase):
         self.assertFalse(report['complete'])
         self.assertEqual(report['pending_chunks'], 1)
         self.assertEqual(report['contextualized_chunks'], len(self.rows) - 1)
-        self.assertFalse((self.root.parent / 'contextual retrieval/exports/dataset_b.contextualized.jsonl').exists())
+        self.assertFalse((self.root.parent / 'contextual retrieval/chunked/dataset_b.contextualized.jsonl').exists())
 
     def test_mismatched_result_ids_are_reported(self):
         manifest = self.prepare()
