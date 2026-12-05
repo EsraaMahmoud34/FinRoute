@@ -17,10 +17,10 @@ The existing indexing command uses `chunked/dataset_b.contextualized.jsonl`, whi
 `metadata.source` retains the original filename for provenance. Find its current location using `../data/source_paths.json`.
 `metadata.page_numbers` identifies the chunk's pages; `metadata.ingestion_pages` describes the full source document.
 
-To recreate individual files from the combined exports, run from `document ingestion module`:
+To recreate individual files from the combined exports, run from the repository root:
 
 ```powershell
-python -m src.export_chunk_files
+python -m chunking.export_chunk_files
 ```
 
 Raw, unchunked data is in the separate top-level `data/` folder.

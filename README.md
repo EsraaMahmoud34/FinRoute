@@ -4,7 +4,7 @@ Extracts structured FinRoute v4.2 JSON from Arabic and English financial PDFs (D
 
 The chunking stage exports BGE-M3 measured baseline chunks and bilingual contexts
 authored by Codex itself, without an external LLM API. See
-[Current contextual-retrieval experiment and outputs](document%20ingestion%20module/MASTER_EXPERIMENT.md).
+[Current contextual-retrieval experiment and outputs](chunking/MASTER_EXPERIMENT.md).
 The embedding/indexing handoff is now implemented separately with BGE-M3 and a
 persistent Qdrant collection.
 
@@ -26,6 +26,34 @@ document ingestion module/
 │   └── export_excel.py          # Multi-sheet Excel report generator
 ├── results.zip                  # Latest evaluation reports
 └── requirements.txt
+
+chunking/
+├── config/                      # Codex & legacy contextual configs/prompts
+├── schemas/                     # Chunk input & contextual chunk schemas
+├── tests/                       # Chunking & contextualization unit tests
+├── chunking.py                  # Shared document loader & baseline chunker
+├── master.py                    # Structure-aware BGE-M3 chunker & scope builder
+├── chunking_strategies.py       # Strategy comparison (recursive, sentence, fixed)
+├── codex_contexts.py            # Codex batch preparation & assembly
+├── codex_validation.py          # Baseline span & token validation
+├── export_chunk_files.py        # Export JSONL chunks to per-document JSONs
+├── contextualize.py             # Legacy external-API contextualizer (retired)
+├── context_checkpoint.py        # SQLite checkpoint & process lock
+└── context_providers.py         # Legacy Anthropic/Gemini HTTP adapters
+
+embedding/
+├── tests/                       # Chunk-to-embedding & Qdrant contract tests
+├── embeddings.py                # BAAI/bge-m3 dense/sparse/ColBERT embedder
+├── embed_demo.py                # Standalone BGE-M3 embedding demo
+├── vector_store.py              # Qdrant collection adapter & payload builder
+├── index_chunks.py              # CLI to embed JSONL chunks into Qdrant
+├── docker-compose.vector-db.yml # Local Qdrant service definition
+└── qdrant_storage/              # Persistent Qdrant data volume
+
+retrieval_methods/
+├── tests/                       # Retrieval unit tests
+├── dense_retrieval.py           # Dense cosine retrieval over Qdrant
+└── search_chunks.py             # CLI search over indexed chunks
 ```
 
 ## Dataset folders
@@ -72,12 +100,11 @@ python -m evaluation.compare_folders --xlsx
 
 ## Embed and index the chunks
 
-Start the local vector database (Docker Desktop must be running):
+Start the local vector database (Docker Desktop must be running) from the repository root:
 
 ```bash
-cd "document ingestion module"
-docker compose -f docker-compose.vector-db.yml up -d
-python -m src.index_chunks --recreate
+docker compose -f embedding/docker-compose.vector-db.yml up -d
+python -m embedding.index_chunks --recreate
 ```
 
 The default command embeds `contextual retrieval/chunked/dataset_b.contextualized.jsonl`,
@@ -91,7 +118,7 @@ different JSONL chunk export.
 With Qdrant running, query the same BGE-M3 model against the stored vectors:
 
 ```bash
-python -m src.search_chunks "ما هي شروط ترخيص البنوك في مصر؟" --device cuda
+python -m retrieval_methods.search_chunks "ما هي شروط ترخيص البنوك في مصر؟" --device cuda
 ```
 
 The command prints the highest-scoring original chunks together with their

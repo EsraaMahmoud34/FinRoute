@@ -4,9 +4,10 @@
 venv/
 .env
 /document ingestion module/data/
+/chunking/data/
 results/
 .DS_Store
 Thumbs.db
 .vscode/
-document ingestion module/qdrant_storage/
+embedding/qdrant_storage/
 model_cache/
