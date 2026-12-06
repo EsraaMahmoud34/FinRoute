@@ -1,0 +1,42 @@
+{
+  "schema_version": "4.2",
+  "document": {
+    "language": "en",
+    "source_org": "CENTRAL BANK OF EGYPT",
+    "doc_type": "Monthly Position",
+    "period": "As at 28 February 2025",
+    "doc_id": "the_monthly_financal_position_at_28_febr"
+  },
+  "pages": [
+    {
+      "page_no": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "lang": "en",
+          "text": "CENTRAL BANK OF EGYPT",
+          "block_id": "p0001_b001"
+        },
+        {
+          "type": "heading",
+          "lang": "en",
+          "text": "Monthly Position as at 28 February 2025",
+          "block_id": "p0001_b002"
+        },
+        {
+          "type": "text",
+          "lang": "en",
+          "text": "Amounts in EGP million",
+          "block_id": "p0001_b003"
+        },
+        {
+          "type": "table",
+          "table": {
+            "html": "<table><tr><th>Assets</th><th>28/2/2025</th><th>31/1/2025</th></tr><tr><td>Gold</td><td>599 581</td><td>572 739</td></tr><tr><td>Cash on hand</td><td>18 350</td><td>18 257</td></tr><tr><td>Due from Banks</td><td>1 013 486</td><td>1 024 996</td></tr><tr><td>Due from International Monetary Fund (IMF)</td><td>18 337</td><td>18 818</td></tr><tr><td>Reverse repo Securities purchases</td><td>1 185 179</td><td>1 146 725</td></tr><tr><td>Financial Derivatives</td><td>997</td><td>988</td></tr><tr><td>Financial investments at fair value through profit and loss</td><td>24 837</td><td>24 554</td></tr><tr><td>Financial investments at fair value through OCI</td><td>16 244</td><td>15 457</td></tr><tr><td>Financial investments at amortized cost (using the contractual interest rate)</td><td>1 547 345</td><td>1 542 043</td></tr><tr><td>Investments in the capital of International Finance Institutions</td><td>27 734</td><td>27 734</td></tr><tr><td>Investments in the capital of subsidiaries and associates</td><td>83 655</td><td>83 087</td></tr><tr><td>Non-current assets held for sale</td><td>2 450</td><td>2 450</td></tr><tr><td>Loans and deposits to banks</td><td>313 484</td><td>313 484</td></tr><tr><td>Property, plant and equipment after depreciation</td><td>6 807</td><td>6 840</td></tr><tr><td>Intigable assets after amortization</td><td>261</td><td>245</td></tr><tr><td>Other debit balances</td><td>1 452 023</td><td>1 479 239</td></tr><tr><td>Total assets</td><td>6 310 770</td><td>6 277 656</td></tr><tr><td>Liabilities</td><td></td><td></td></tr><tr><td>Banknotes on issue</td><td>1 296 834</td><td>1 246 275</td></tr><tr><td>Governmental deposits</td><td>9</td><td>4</td></tr><tr><td>Due to banks in local currency</td><td>1 759 909</td><td>1 800 037</td></tr><tr><td>Due to banks in foreign currencies</td><td>2 015 377</td><td>2 029 634</td></tr><tr><td>Due to International Monetary Fund (IMF)</td><td>75 632</td><td>75 632</td></tr><tr><td>Repo Securities sale</td><td>227 669</td><td>225 770</td></tr><tr><td>Financial Derivatives</td><td>35</td><td>35</td></tr><tr><td>Other credit balances and provisions</td><td>744 684</td><td>719 149</td></tr><tr><td>Retirement benefits obligations</td><td>653</td><td>712</td></tr><tr><td>Deferred tax liabilities</td><td>312</td><td>312</td></tr><tr><td>Total Liabilities</td><td>6 121 114</td><td>6 097 560</td></tr><tr><td>Equity</td><td></td><td></td></tr><tr><td>Capital</td><td>21 600</td><td>21 600</td></tr><tr><td>Reserves</td><td>404 659</td><td>404 639</td></tr><tr><td>Retained earnings / losses</td><td>( 370 027)</td><td>( 370 027)</td></tr><tr><td>Net profit / losses</td><td>133 424</td><td>123 884</td></tr><tr><td>Total equity and net profits / losses</td><td>189 656</td><td>180 096</td></tr><tr><td>Total liabilities and equity</td><td>6 310 770</td><td>6 277 656</td></tr></table>"
+          },
+          "block_id": "p0001_b004"
+        }
+      ]
+    }
+  ]
+}

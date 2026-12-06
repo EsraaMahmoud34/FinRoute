@@ -1,0 +1,631 @@
+{
+  "schema_version": "4.2",
+  "document": {
+    "language": "en",
+    "source_org": "Central Bank of Egypt",
+    "doc_type": "Report",
+    "category": "Monthly Inflation Developments",
+    "period": "July 2025",
+    "issue_date": "July 2025",
+    "doc_id": "in_jul_2025_en"
+  },
+  "pages": [
+    {
+      "page_no": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "lang": "en",
+          "text": "Monthly Inflation Developments",
+          "block_id": "p0001_b001"
+        },
+        {
+          "type": "heading",
+          "lang": "en",
+          "text": "Headline and Core Inflation:1 July 2025",
+          "block_id": "p0001_b002"
+        },
+        {
+          "type": "list",
+          "lang": "en",
+          "text": "Annual urban headline inflation continued to ease for the second consecutive month, declining to 13.9 percent in July 2025 compared to 14.9 percent in June. The slowdown is primarily attributed to lower fresh fruit and vegetable inflation, reflecting improved supply conditions, despite an increase in tobacco prices resulting from recent tax amendments. Overall, inflationary pressures have eased across most goods and services in the CPI basket.",
+          "block_id": "p0001_b003"
+        },
+        {
+          "type": "list",
+          "lang": "en",
+          "text": "Annual core inflation remained broadly stable at 11.6 percent in July 2025, compared to 11.4 percent in June 2025, reflecting a monthly inflation of negative 0.3 percent in July 2025 compared to negative 0.2 percent in June 2025. The continued deflation in July was mainly driven by a notable drop in food inflation to negative 3.0 percent, as core food prices declined to their lowest level since December 2018. On the other hand, mild inflationary pressures originated from an increase in non-food inflation by 1.0 percent, due to relatively higher prices of some services, mainly rent, spending at restaurants and caf©s, as well as certain retail items, like clothing, household cleaning products, and personal care products.",
+          "block_id": "p0001_b004"
+        },
+        {
+          "type": "list",
+          "lang": "en",
+          "text": "Monthly urban headline inflation registered negative 0.5 percent in July 2025, down from negative 0.1 percent in June 2025 and from 0.4 percent in July 2024. This decline was driven by the aforementioned price declines in core food items, and fresh fruits and vegetables.",
+          "block_id": "p0001_b005"
+        },
+        {
+          "type": "list",
+          "lang": "en",
+          "text": "Annual rural headline inflation declined further to 12.4 percent in July 2025, compared to 13.9 percent in June 2025. Annual nationwide headline inflation also dropped to 13.1 percent in July 2025, from 14.4 percent in June 2025.",
+          "block_id": "p0001_b006"
+        },
+        {
+          "type": "caption",
+          "lang": "en",
+          "text": "Figure 1. Headline and Core CPI Inflation",
+          "block_id": "p0001_b007"
+        },
+        {
+          "type": "figure",
+          "figure": {
+            "kind": "chart",
+            "description": "Line chart showing annual headline and core inflation from Jul-10 to Jul-25.",
+            "visible_text": [
+              "a. Annual, in percent",
+              "Headline Inflation",
+              "Core Inflation",
+              "Jul-10",
+              "Apr-11",
+              "Jan-12",
+              "Oct-12",
+              "Jul-13",
+              "Apr-14",
+              "Jan-15",
+              "Oct-15",
+              "Jul-16",
+              "Apr-17",
+              "Jan-18",
+              "Oct-18",
+              "Jul-19",
+              "Apr-20",
+              "Jan-21",
+              "Oct-21",
+              "Jul-22",
+              "Apr-23",
+              "Jan-24",
+              "Oct-24",
+              "Jul-25",
+              "48",
+              "44",
+              "40",
+              "36",
+              "32",
+              "28",
+              "24",
+              "20",
+              "16",
+              "12",
+              "8",
+              "4",
+              "0"
+            ],
+            "chart": {
+              "chart_type": "line",
+              "title": "a. Annual, in percent",
+              "unit": "percent",
+              "series": [
+                {
+                  "name": "Headline Inflation",
+                  "points": [
+                    {
+                      "x": "Jul-10",
+                      "y": 10,
+                      "value_source": "estimated"
+                    },
+                    {
+                      "x": "Jul-25",
+                      "y": 14,
+                      "value_source": "estimated"
+                    }
+                  ]
+                },
+                {
+                  "name": "Core Inflation",
+                  "points": [
+                    {
+                      "x": "Jul-10",
+                      "y": 8,
+                      "value_source": "estimated"
+                    },
+                    {
+                      "x": "Jul-25",
+                      "y": 12,
+                      "value_source": "estimated"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "block_id": "p0001_b008"
+        },
+        {
+          "type": "figure",
+          "figure": {
+            "kind": "chart",
+            "description": "Bar chart showing monthly headline and core inflation from Jan-22 to Jul-25.",
+            "visible_text": [
+              "b. Monthly, in percent",
+              "Headline Inflation",
+              "Core Inflation",
+              "Jan-22",
+              "Apr-22",
+              "Jul-22",
+              "Oct-22",
+              "Jan-23",
+              "Apr-23",
+              "Jul-23",
+              "Oct-23",
+              "Jan-24",
+              "Apr-24",
+              "Jul-24",
+              "Oct-24",
+              "Jan-25",
+              "Apr-25",
+              "Jul-25",
+              "14",
+              "13",
+              "12",
+              "11",
+              "10",
+              "9",
+              "8",
+              "7",
+              "6",
+              "5",
+              "4",
+              "3",
+              "2",
+              "1",
+              "0",
+              "-1"
+            ],
+            "chart": {
+              "chart_type": "bar",
+              "title": "b. Monthly, in percent",
+              "unit": "percent",
+              "series": [
+                {
+                  "name": "Headline Inflation",
+                  "points": [
+                    {
+                      "x": "Jan-22",
+                      "y": 1,
+                      "value_source": "estimated"
+                    }
+                  ]
+                },
+                {
+                  "name": "Core Inflation",
+                  "points": [
+                    {
+                      "x": "Jan-22",
+                      "y": 2,
+                      "value_source": "estimated"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "block_id": "p0001_b009"
+        },
+        {
+          "type": "footnote",
+          "lang": "en",
+          "text": "Source: Calculated by the Central Agency for Public Mobilization and Statistics (CAPMAS) and Central Bank of Egypt (CBE).",
+          "block_id": "p0001_b010"
+        },
+        {
+          "type": "footnote",
+          "lang": "en",
+          "text": "Source: CAPMAS and CBE calculations.",
+          "block_id": "p0001_b011"
+        },
+        {
+          "type": "footer",
+          "lang": "en",
+          "text": "1",
+          "block_id": "p0001_b012"
+        }
+      ]
+    },
+    {
+      "page_no": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "lang": "en",
+          "text": "CENTRAL BANK OF EGYPT\nMonthly Inflation Developments",
+          "block_id": "p0002_b001"
+        },
+        {
+          "type": "heading",
+          "lang": "en",
+          "text": "Key Highlights:",
+          "block_id": "p0002_b002"
+        },
+        {
+          "type": "heading",
+          "lang": "en",
+          "text": "Figure 2. Contribution to Annual Headline CPI\nInflation\n(in percentage points)",
+          "block_id": "p0002_b003"
+        },
+        {
+          "type": "list",
+          "lang": "en",
+          "text": "Monthly food inflation declined significantly by negative 3.0 percent in July, contributing negative 1.15 percentage point to July monthly headline inflation. The decline was mainly driven by the following:",
+          "block_id": "p0002_b004"
+        },
+        {
+          "type": "figure",
+          "lang": "en",
+          "figure": {
+            "kind": "chart",
+            "description": "Stacked area chart showing contribution to annual headline CPI inflation by component from Apr-21 to Jul-25.",
+            "visible_text": [
+              "Figure 2. Contribution to Annual Headline CPI",
+              "Inflation",
+              "(in percentage points)",
+              "43",
+              "38",
+              "33",
+              "28",
+              "23",
+              "18",
+              "13",
+              "8",
+              "3",
+              "-2",
+              "Apr-21",
+              "Jul-21",
+              "Oct-21",
+              "Jan-22",
+              "Apr-22",
+              "Jul-22",
+              "Oct-22",
+              "Jan-23",
+              "Apr-23",
+              "Jul-23",
+              "Oct-23",
+              "Jan-24",
+              "Apr-24",
+              "Jul-24",
+              "Oct-24",
+              "Jan-25",
+              "Apr-25",
+              "Jul-25",
+              "Core Food",
+              "Services",
+              "Fruits & Vegetables",
+              "Regulated Items",
+              "Retail Items",
+              "Annual Headline",
+              "Inflation (%)",
+              "Source: CBE calculations."
+            ]
+          },
+          "block_id": "p0002_b005"
+        },
+        {
+          "type": "list",
+          "lang": "en",
+          "text": "Both fresh fruit and vegetable prices exhibited a significant decline to 11.5, contrary to their usual seasonal pattern, marking their lowest inflation rate since June 2022. Combined, they contributed negative 0.73 percentage point to monthly headline inflation.",
+          "block_id": "p0002_b006"
+        },
+        {
+          "type": "caption",
+          "lang": "en",
+          "text": "Source: CBE calculations.",
+          "block_id": "p0002_b007"
+        },
+        {
+          "type": "list",
+          "lang": "en",
+          "text": "Poultry prices decreased for the second consecutive month, by 9.1 percent, broadly consistent with their seasonal patterns, and contributing negative 0.46 percentage point to monthly headline inflation.",
+          "block_id": "p0002_b008"
+        },
+        {
+          "type": "heading",
+          "lang": "en",
+          "text": "Figure 3. Contribution to Monthly Headline CPI\nInflation\n(in percentage points)",
+          "block_id": "p0002_b009"
+        },
+        {
+          "type": "list",
+          "lang": "en",
+          "text": "Prices of dairy products increased by 0.4 percent, contributing 0.02 percentage point to monthly headline inflation.",
+          "block_id": "p0002_b010"
+        },
+        {
+          "type": "figure",
+          "lang": "en",
+          "figure": {
+            "kind": "chart",
+            "description": "Stacked bar chart showing contribution to monthly headline CPI inflation by component from Apr-21 to Jul-25.",
+            "visible_text": [
+              "Figure 3. Contribution to Monthly Headline CPI",
+              "Inflation",
+              "(in percentage points)",
+              "13.0",
+              "11.0",
+              "9.0",
+              "7.0",
+              "5.0",
+              "3.0",
+              "1.0",
+              "-1.0",
+              "Apr-21",
+              "Jul-21",
+              "Oct-21",
+              "Jan-22",
+              "Apr-22",
+              "Jul-22",
+              "Oct-22",
+              "Jan-23",
+              "Apr-23",
+              "Jul-23",
+              "Oct-23",
+              "Jan-24",
+              "Apr-24",
+              "Jul-24",
+              "Oct-24",
+              "Jan-25",
+              "Apr-25",
+              "Jul-25",
+              "Core Food",
+              "Services",
+              "Fruits & Vegetables",
+              "Regulated Items",
+              "Retail Items",
+              "Source: CBE calculations."
+            ]
+          },
+          "block_id": "p0002_b011"
+        },
+        {
+          "type": "list",
+          "lang": "en",
+          "text": "Regulated prices increased by 2.1 percent, contributing 0.46 percentage point to monthly headline inflation. This increase is mainly attributed to higher tobacco prices by 7.9 percent following the price adjustments implemented at the beginning of the month, reflecting recent amendments to the tax law.",
+          "block_id": "p0002_b012"
+        },
+        {
+          "type": "caption",
+          "lang": "en",
+          "text": "Source: CBE calculations.",
+          "block_id": "p0002_b013"
+        },
+        {
+          "type": "list",
+          "lang": "en",
+          "text": "Prices of services increased by 0.5 percent, contributing 0.14 percentage point to monthly headline inflation. This increase was mainly driven by rents, and restaurants and cafés.",
+          "block_id": "p0002_b014"
+        },
+        {
+          "type": "heading",
+          "lang": "en",
+          "text": "Figure 4. Contribution to Annual Core CPI Inflation\n(in percentage points)",
+          "block_id": "p0002_b015"
+        },
+        {
+          "type": "list",
+          "lang": "en",
+          "text": "Prices of retail items increased by 0.35 percent, contributing 0.05 percentage point to monthly headline inflation. This increase was mainly driven by slightly higher prices of clothing, household cleaning products, and personal care products.",
+          "block_id": "p0002_b016"
+        },
+        {
+          "type": "figure",
+          "lang": "en",
+          "figure": {
+            "kind": "chart",
+            "description": "Stacked bar chart showing contribution to annual core CPI inflation by component from Jul-22 to Jul-25.",
+            "visible_text": [
+              "Figure 4. Contribution to Annual Core CPI Inflation",
+              "(in percentage points)",
+              "43",
+              "39",
+              "35",
+              "31",
+              "27",
+              "23",
+              "19",
+              "15",
+              "11",
+              "7",
+              "3",
+              "-1",
+              "Jul-22",
+              "Oct-22",
+              "Jan-23",
+              "Apr-23",
+              "Jul-23",
+              "Oct-23",
+              "Jan-24",
+              "Apr-24",
+              "Jul-24",
+              "Oct-24",
+              "Jan-25",
+              "Apr-25",
+              "Jul-25",
+              "Services",
+              "Retail items",
+              "Core Food",
+              "Source: CBE calculations."
+            ]
+          },
+          "block_id": "p0002_b017"
+        },
+        {
+          "type": "caption",
+          "lang": "en",
+          "text": "Source: CBE calculations.",
+          "block_id": "p0002_b018"
+        },
+        {
+          "type": "footer",
+          "lang": "en",
+          "text": "2",
+          "block_id": "p0002_b019"
+        }
+      ]
+    },
+    {
+      "page_no": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "lang": "en",
+          "text": "CENTRAL BANK OF EGYPT\nMonthly Inflation Developments",
+          "block_id": "p0003_b001"
+        },
+        {
+          "type": "heading",
+          "lang": "en",
+          "text": "Figure 5. Contribution to Monthly Core CPI Inflation\n(in percentage points)",
+          "block_id": "p0003_b002"
+        },
+        {
+          "type": "text",
+          "lang": "en",
+          "text": "Monthly core inflation recorded negative 0.3 percent in July 2025, reflecting the impact of the aforementioned changes in core CPI items. Specifically, core food contributed negative 0.59 percentage point to monthly core inflation, while services and retail items contributed 0.19 and 0.07 percentage point, respectively.",
+          "block_id": "p0003_b003"
+        },
+        {
+          "type": "figure",
+          "lang": "en",
+          "figure": {
+            "kind": "chart",
+            "description": "Stacked bar chart showing contribution to Monthly Core CPI Inflation from July 2022 to July 2025 across Core Food, Retail Items, and Services.",
+            "visible_text": [
+              "Services",
+              "Retail Items",
+              "Core Food",
+              "14",
+              "13",
+              "12",
+              "11",
+              "10",
+              "9",
+              "8",
+              "7",
+              "6",
+              "5",
+              "4",
+              "3",
+              "2",
+              "1",
+              "0",
+              "-1",
+              "Jul-22",
+              "Sep-22",
+              "Nov-22",
+              "Jan-23",
+              "Mar-23",
+              "May-23",
+              "Jul-23",
+              "Sep-23",
+              "Nov-23",
+              "Jan-24",
+              "Mar-24",
+              "May-24",
+              "Jul-24",
+              "Sep-24",
+              "Nov-24",
+              "Jan-25",
+              "Mar-25",
+              "May-25",
+              "Jul-25"
+            ]
+          },
+          "block_id": "p0003_b004"
+        },
+        {
+          "type": "caption",
+          "lang": "en",
+          "text": "Source: CBE calculations.",
+          "block_id": "p0003_b005"
+        },
+        {
+          "type": "footer",
+          "lang": "en",
+          "text": "3",
+          "block_id": "p0003_b006"
+        }
+      ]
+    },
+    {
+      "page_no": 4,
+      "blocks": [
+        {
+          "type": "figure",
+          "lang": "en",
+          "figure": {
+            "kind": "image",
+            "description": "Central Bank of Egypt logo",
+            "visible_text": [
+              "CENTRAL BANK OF EGYPT"
+            ]
+          },
+          "block_id": "p0004_b001"
+        },
+        {
+          "type": "header",
+          "lang": "en",
+          "text": "Monthly Inflation Developments",
+          "block_id": "p0004_b002"
+        },
+        {
+          "type": "table",
+          "lang": "en",
+          "table": {
+            "html": "<table><caption>Table 1. Classification of All Items included in Core CPI</caption><tr><th>Food and Beverages</th><th>Retail Items</th><th>Services</th></tr><tr><td>Bread and cereals</td><td>Clothing</td><td>Rents (New Rental Law)</td></tr><tr><td>Meat</td><td>Fabrics</td><td>Rental value of owner-occupied housing</td></tr><tr><td>Fish and other seafood</td><td>Footwear</td><td>Hospital services</td></tr><tr><td>Eggs and dairy products</td><td>Products related to dwelling repair</td><td>Transportation services</td></tr><tr><td>Oils and fats</td><td>Furniture</td><td>Mobile and internet services</td></tr><tr><td>Dried fruits</td><td>Carpets and other floor coverings</td><td>Recreational and sporting services</td></tr><tr><td>Processed vegetables</td><td>Household (HH) textiles</td><td>Cultural services</td></tr><tr><td>Pulses</td><td>HH appliances</td><td>Hajj and Umrah</td></tr><tr><td>Sugar and confectionery</td><td>Glassware, tableware and HH utensils</td><td>Restaurants and cafes</td></tr><tr><td>Other food products</td><td>HH small tools &amp; supplies</td><td>Accommodation services</td></tr><tr><td>Beverages</td><td>HH cleaning products</td><td>Private schools</td></tr><tr><td></td><td>HH miscellaneous products</td><td>Summer and winter vacations</td></tr><tr><td></td><td>Purchase of vehicles</td><td>Direct wages</td></tr><tr><td></td><td>Spare parts</td><td>Tailoring, laundry, and shoe repair</td></tr><tr><td></td><td>Motor oil</td><td>Dwelling maintenance services</td></tr><tr><td></td><td>Telephone &amp; telefax equipment</td><td>Portman and gardener services</td></tr><tr><td></td><td>Home entertainment equipment</td><td>Cook and maid services</td></tr><tr><td></td><td>Recreational equipment</td><td>Technicians to HH appliances</td></tr><tr><td></td><td>Personal care supplies and products</td><td>Repairs of audio-visual equipment</td></tr><tr><td></td><td>Personal effects</td><td>Physicians</td></tr><tr><td></td><td>Books</td><td>Mechanics</td></tr><tr><td></td><td>School supplies</td><td>Teachers</td></tr><tr><td></td><td>Medical care goods</td><td>Hairdressers</td></tr></table>"
+          },
+          "block_id": "p0004_b003"
+        },
+        {
+          "type": "footer",
+          "lang": "en",
+          "text": "4",
+          "block_id": "p0004_b004"
+        }
+      ]
+    },
+    {
+      "page_no": 5,
+      "blocks": [
+        {
+          "type": "header",
+          "lang": "en",
+          "text": "Monthly Inflation Developments",
+          "block_id": "p0005_b001"
+        },
+        {
+          "type": "heading",
+          "lang": "en",
+          "text": "Table 2. Consumer Price Index: Major Components/1",
+          "block_id": "p0005_b002"
+        },
+        {
+          "type": "table",
+          "lang": "en",
+          "table": {
+            "html": "<table><tr><th rowspan='3'></th><th>Weight in basket /2</th><th>July 2024</th><th>July 2025</th><th>June 2025 to July 2025</th><th>July 2024 to July 2025</th></tr><tr><th>(In percent)</th><th colspan='2'>(Index)</th><th colspan='2'>(In percent)</th></tr><tr><th colspan='5'>(Base year: Average 2018/2019 = 100)</th></tr><tr><td>Headline – all items</td><td>100.00</td><td>222.09</td><td>252.86</td><td>-0.51</td><td>13.85</td></tr><tr><td>Food and beverages</td><td>32.73</td><td>281.97</td><td>291.60</td><td>-2.98</td><td>3.41</td></tr><tr><td>Tobacco and related products</td><td>4.41</td><td>283.79</td><td>351.77</td><td>7.90</td><td>23.95</td></tr><tr><td>Clothing and footwear</td><td>4.38</td><td>182.97</td><td>210.20</td><td>0.30</td><td>14.88</td></tr><tr><td>Housing, water, electricity, gas, and other fuels</td><td>19.46</td><td>139.26</td><td>161.46</td><td>0.63</td><td>15.94</td></tr><tr><td>Furnishings, household equipment, and routine dwelling maintenance</td><td>3.93</td><td>215.85</td><td>243.78</td><td>0.55</td><td>12.94</td></tr><tr><td>Medical care</td><td>8.59</td><td>185.00</td><td>256.07</td><td>0.21</td><td>38.42</td></tr><tr><td>Transportation</td><td>6.66</td><td>194.17</td><td>274.67</td><td>0.10</td><td>41.46</td></tr><tr><td>Communications</td><td>2.75</td><td>121.76</td><td>136.51</td><td>0.04</td><td>12.11</td></tr><tr><td>Recreation and culture</td><td>2.24</td><td>292.28</td><td>357.06</td><td>0.51</td><td>22.16</td></tr><tr><td>Education</td><td>5.49</td><td>224.31</td><td>249.33</td><td>0.00</td><td>11.15</td></tr><tr><td>Hotels, cafes, and restaurants</td><td>4.98</td><td>281.08</td><td>323.94</td><td>0.25</td><td>15.25</td></tr><tr><td>Miscellaneous goods and services</td><td>4.37</td><td>197.68</td><td>224.54</td><td>0.88</td><td>13.59</td></tr><tr><td colspan='6'>Select aggregates</td></tr><tr><td>Fruits and vegetables /3</td><td>5.46</td><td>253.13</td><td>259.26</td><td>-11.55</td><td>2.42</td></tr><tr><td>Regulated items</td><td>21.44</td><td>207.59</td><td>261.07</td><td>2.12</td><td>25.76</td></tr><tr><td>Food (excl. fruits) and vegetables</td><td>24.51</td><td>297.34</td><td>308.79</td><td>-1.41</td><td>3.85</td></tr><tr><td>Retail items</td><td>14.34</td><td>211.24</td><td>260.48</td><td>0.35</td><td>23.31</td></tr><tr><td>Services</td><td>34.25</td><td>176.91</td><td>203.48</td><td>0.50</td><td>15.02</td></tr><tr><td>Core CPI</td><td>73.09</td><td>219.99</td><td>245.48</td><td>-0.33</td><td>11.58</td></tr></table>"
+          },
+          "block_id": "p0005_b003"
+        },
+        {
+          "type": "footnote",
+          "lang": "en",
+          "text": "1/ Source: CAPMAS and CBE calculations.\n2/ Based on the 2017/2018 Household Income, Expenditure and Consumption Survey.\n3/ Excluding pulses, processed vegetables, and dried fruits.",
+          "block_id": "p0005_b004"
+        },
+        {
+          "type": "footer",
+          "lang": "en",
+          "text": "5",
+          "block_id": "p0005_b005"
+        }
+      ]
+    }
+  ]
+}
