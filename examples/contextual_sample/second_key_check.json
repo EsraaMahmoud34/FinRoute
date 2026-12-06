@@ -1,0 +1,10 @@
+{
+  "credentials_persisted": false,
+  "generation_calls": 0,
+  "authentication": "passed",
+  "model": "models/gemini-3.5-flash-lite",
+  "error_type": "UncertainRequest",
+  "explicit_cache": "creation_outcome_uncertain_not_retried",
+  "note": "Authentication passed. Cache creation did not return a complete response. No generation was repeated.",
+  "possible_cache_storage_upper_bound_usd": 0.0006291666666666667
+}

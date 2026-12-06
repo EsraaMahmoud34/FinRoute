@@ -1,0 +1,3 @@
+usage: finroute [-h]
+                {ingest,chunk,index,eval,search,contextualize,compare-chunkers,serve}
+finroute: error: The API service is not implemented in this repository yet.

@@ -1,0 +1,21 @@
+{
+  "documents": 4,
+  "chunks": 8,
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "sample_limited": true,
+  "input_files": [
+    "Circulars/Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services.json",
+    "Monetary Policy Committee/json/jsons/Arabic/بيان صحفي لجنة السياسة النقدية 9 يوليو 2026.json",
+    "Monetary Policy Committee/json/jsons/English/MPC Press Release - 9 July 2026.json",
+    "Regulations Book/cbe_bank_licensing_ch1_1.json"
+  ],
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "dry_run": true,
+  "api_calls": 0,
+  "elapsed_seconds": 0.390999999999849,
+  "conservative_input_token_upper_bound": 110898
+}

@@ -1,106 +1,75 @@
-# FinRoute — Document Ingestion Module
+# FinRoute
 
-Extracts structured FinRoute v4.2 JSON from Arabic and English financial PDFs (Docling + Arabic table RTL fixer + optional VLM figure enrichment + schema validation) and evaluates extraction accuracy against ground truth.
+Arabic and English financial-document ingestion, deterministic chunking, contextual enrichment, BGE-M3 embeddings and Qdrant search.
 
-The chunking stage exports BGE-M3 measured baseline chunks and bilingual contexts
-authored by Codex itself, without an external LLM API. See
-[Current contextual-retrieval experiment and outputs](document%20ingestion%20module/MASTER_EXPERIMENT.md).
-The embedding/indexing handoff is now implemented separately with BGE-M3 and a
-persistent Qdrant collection.
-
-## Project Structure
+## Structure
 
 ```text
-document ingestion module/
-├── config/settings.py           # Paths and pipeline configuration
-├── schemas/                     # FinRoute v4.2 JSON schema
-├── src/
-│   ├── pipeline.py              # End-to-end ingestion runner
-│   ├── organizer.py             # File/category routing
-│   ├── docling_extractor.py     # PDF parsing & block extraction
-│   ├── arabic_table_fixer.py    # Arabic RTL table HTML post-processor
-│   ├── vlm_enricher.py          # VLM descriptions for charts/figures
-│   └── validator.py             # JSON schema validation
-├── evaluation/
-│   ├── compare_folders.py       # Ground-truth vs prediction metrics
-│   └── export_excel.py          # Multi-sheet Excel report generator
-├── results.zip                  # Latest evaluation reports
-└── requirements.txt
+configs/                 Shared paths, component presets, experiment configs and prompts
+src/finroute/
+  core/                  Shared contracts, config loading and component registry
+  ingestion/             Docling extraction, RTL table repair, VLM and validation
+  chunking/              Existing splitters, contextualization and late chunking
+  embeddings/            BGE-M3 and the embedding demo
+  stores/                Qdrant adapter
+  retrieval/             Query embedding and dense search
+  evaluation/            Ingestion metrics, chunker comparisons and Excel export
+  routing/               Reserved; no implementation yet
+  generation/            Reserved; no answer-generation implementation yet
+  api/                   Reserved; no service implementation yet
+  cli.py                 Command dispatch and indexing orchestration
+tests/                   Existing tests and shared architecture/contract checks
+data/                    Raw PDFs, canonical JSONs and source-path mapping
+contextual retrieval/    Frozen chunk exports and evaluation artifacts
+runs/legacy/             Preserved experiment checkpoints, batches and manifests
+results/                 Preserved ingestion evaluation reports
+notebooks/               Standalone Jina late-chunking notebook and licenses
+examples/                Preserved contextualization samples
+docs/                    Experiment documentation and migration report
 ```
 
-## Dataset folders
+The architecture source and complete relocation map are in [the restructuring report](docs/architecture/RESTRUCTURING_REPORT.md).
 
-```text
-data/
-  docs/
-    banking laws/
-    Circulars/
-    Monetary Policy Committee/
-    Regulations Book/
-  jsons/
-    banking laws/
-    Circulars/
-    Monetary Policy Committee/
-    Regulations Book/
-contextual retrieval/
-  baseline/          # 553 individual chunk JSON files, grouped by source
-  contextualized/    # 553 matching files with generated context
-  chunked/           # Combined JSONL versions for bulk processing
-  reports/           # Validation and review artifacts
-```
+## Setup
 
-Raw PDFs and complete source JSON documents are separate from all chunk outputs.
-See [raw-data notes](data/README.md) and [chunk handoff](contextual%20retrieval/README.md).
-Only 19 PDFs are available locally; Circulars and Regulations Book PDF folders are placeholders.
-
-## Setup & Usage
-
-```bash
-cd "document ingestion module"
-pip install -r requirements.txt
-```
-
-**1. Run ingestion pipeline:**
-```bash
-python -m src.pipeline
-```
-
-**2. Run evaluation & export Excel reports:**
-```bash
-python -m evaluation.compare_folders --xlsx
-```
-
-## Embed and index the chunks
-
-Start the local vector database (Docker Desktop must be running):
-
-```bash
-cd "document ingestion module"
-docker compose -f docker-compose.vector-db.yml up -d
-python -m src.index_chunks --recreate
-```
-
-The default command embeds `contextual retrieval/chunked/dataset_b.contextualized.jsonl`,
-upserts its frozen chunk IDs into Qdrant's `finroute_chunks` collection, and
-verifies that the saved point count matches the input. Use `--original-text` to
-index the baseline text without generated context, or `--chunks` to index a
-different JSONL chunk export.
-
-## Search the indexed chunks
-
-With Qdrant running, query the same BGE-M3 model against the stored vectors:
-
-```bash
-python -m src.search_chunks "ما هي شروط ترخيص البنوك في مصر؟" --device cuda
-```
-
-The command prints the highest-scoring original chunks together with their
-source document and page metadata. Add `--json` for complete machine-readable
-payloads.
-
-If BGE-M3 was downloaded into the project cache, set the same cache location in
-each new PowerShell session before indexing or searching:
+Run from the repository root in your Python environment:
 
 ```powershell
-$env:HF_HOME = "D:\FinRoute\model_cache"
+python -m pip install -e '.[ingestion,chunking,embeddings,stores,evaluation]'
 ```
+
+For only offline chunking and evaluation:
+
+```powershell
+python -m pip install -e '.[chunking,evaluation]'
+```
+
+The existing requirements files remain available. Install the editable package as well (`python -m pip install -e . --no-deps`) when using those lists. Real embedding and VLM runs require their model dependencies and weights.
+
+## Commands
+
+```powershell
+finroute --help
+finroute ingest
+finroute chunk preprocess
+finroute contextualize --help
+finroute eval --xlsx
+docker compose up -d
+finroute index --recreate
+finroute search "ما هي شروط ترخيص البنوك في مصر؟" --device cuda
+python -m unittest discover -s tests -v
+```
+
+`python -m finroute` is equivalent to the installed command. `finroute chunk` keeps the existing master runner's stage argument (`preprocess`, `chunk`, etc.). `finroute contextualize` exposes the active Codex batch stages (`prepare`, `assemble`, etc.); the historical external-API CLI remains retired. `finroute compare-chunkers` runs the existing offline comparison. `finroute serve` reports that the API service has not been implemented.
+
+Shared workspace paths and Qdrant defaults come from `configs/base.yaml`; command flags override Qdrant defaults. Existing experiment JSON configs retain their inheritance, validation and command overrides. YAML component presets describe the existing methods; a unified experiment executor is not implemented yet. For an installed wheel outside this checkout, set `FINROUTE_ROOT` to the workspace containing `configs/`, `data/`, and the frozen artifacts. Schema files are bundled in the package.
+
+The default index uses `contextual retrieval/chunked/dataset_b.contextualized.jsonl`. Use `--original-text` for baseline text or `--chunks` for another JSONL file. Stable chunk IDs, source text and metadata are retained.
+
+The structure-aware runner uses the existing local BGE tokenizer at `C:/external/bge-m3-tokenizer`; override it with `--tokenizer`. Set `HF_HOME` before indexing or searching if using a custom model cache.
+
+## Data and experiments
+
+See [raw-data notes](data/README.md), [chunk handoff](contextual%20retrieval/README.md), [the completed Codex experiment](docs/MASTER_EXPERIMENT.md), and [the Jina notebook](notebooks/README.md).
+
+Raw data and frozen retrieval outputs remain separate. Only 19 PDFs are available locally; Circulars and Regulations Book PDF folders are placeholders. Legacy artifacts were preserved during migration; absolute batch paths are rebased in memory without rewriting historical manifests. Use a new output directory for a new experiment.

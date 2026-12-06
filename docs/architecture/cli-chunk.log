@@ -1,0 +1,19 @@
+usage: finroute chunk [-h] [--config CONFIG] [--output OUTPUT]
+                      [--tokenizer TOKENIZER] [--size SIZE]
+                      [--overlap OVERLAP] [--scope-budget SCOPE_BUDGET]
+                      [--limit LIMIT] [--resume]
+                      {discover,preprocess,chunk,validate-baseline,contextualize,validate,report}
+
+positional arguments:
+  {discover,preprocess,chunk,validate-baseline,contextualize,validate,report}
+
+options:
+  -h, --help            show this help message and exit
+  --config CONFIG
+  --output OUTPUT
+  --tokenizer TOKENIZER
+  --size SIZE
+  --overlap OVERLAP
+  --scope-budget SCOPE_BUDGET
+  --limit LIMIT
+  --resume

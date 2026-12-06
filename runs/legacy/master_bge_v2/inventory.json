@@ -1,0 +1,429 @@
+{
+  "documents": [
+    {
+      "source": "banking laws/CBE Law No. 194 of 2020.json",
+      "document_id": "3f4e38daa931e1918e2f",
+      "language": "ar",
+      "category": "banking laws",
+      "tokens": 48343,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "source_org"
+      ]
+    },
+    {
+      "source": "banking laws/CBEStatuteArabic.json",
+      "document_id": "bfe4948113ac8ce84b41",
+      "language": "ar",
+      "category": "banking laws",
+      "tokens": 4062,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "issue_date",
+        "source_org"
+      ]
+    },
+    {
+      "source": "banking laws/ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json",
+      "document_id": "fa49cced9362144e91a3",
+      "language": "ar",
+      "category": "banking laws",
+      "tokens": 11122,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "issue_date",
+        "source_org"
+      ]
+    },
+    {
+      "source": "banking laws/New Presidential Decree No 609 for  2019 relating to the renewal of.json",
+      "document_id": "f94a010020a57549e521",
+      "language": "ar",
+      "category": "banking laws",
+      "tokens": 262,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "source_org"
+      ]
+    },
+    {
+      "source": "banking laws/New Presidential Decree No 678 for 2019 relating to the formation of  the Board of Director.json",
+      "document_id": "8b0e81d73301fe609451",
+      "language": "ar",
+      "category": "banking laws",
+      "tokens": 463,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "source_org"
+      ]
+    },
+    {
+      "source": "banking laws/New Presidential Decree No458 for  2018 adding the Deputy.json",
+      "document_id": "7a3def7a07ca7fa85045",
+      "language": "ar",
+      "category": "banking laws",
+      "tokens": 254,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "source_org"
+      ]
+    },
+    {
+      "source": "banking laws/New Presidential Decree No677 for  2019 relating to the appointment.json",
+      "document_id": "693c9b09a70f650d8ffc",
+      "language": "ar",
+      "category": "banking laws",
+      "tokens": 252,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "source_org"
+      ]
+    },
+    {
+      "source": "banking laws/New Presidential Decree No89 for  2017 relating to the formation.json",
+      "document_id": "fac2a3edbe945883d31e",
+      "language": "ar",
+      "category": "banking laws",
+      "tokens": 1241,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "source_org"
+      ]
+    },
+    {
+      "source": "banking laws/Presidential Decree No584 for 2021 establishing the Coordinating Council.json",
+      "document_id": "7ab22087ba961ff3500c",
+      "language": "ar",
+      "category": "banking laws",
+      "tokens": 555,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "source_org"
+      ]
+    },
+    {
+      "source": "Circulars/2nd_Amendment_to_the_mortgage_finance_regulation.json",
+      "document_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+      "language": "ar",
+      "category": "Circulars",
+      "tokens": 2138,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "issue_date",
+        "source_org"
+      ]
+    },
+    {
+      "source": "Circulars/Accepting_subscription_on_behalf_of_other_entities.json",
+      "document_id": "Accepting_subscription_on_behalf_of_other_entities",
+      "language": "ar",
+      "category": "Circulars",
+      "tokens": 183,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "issue_date",
+        "source_org"
+      ]
+    },
+    {
+      "source": "Circulars/Account_no_306_306_Egypt_support.json",
+      "document_id": "Account_no_306_306_Egypt_support",
+      "language": "ar",
+      "category": "Circulars",
+      "tokens": 546,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "issue_date",
+        "source_org"
+      ]
+    },
+    {
+      "source": "Circulars/Acquisition_Finance_and_Good_will.json",
+      "document_id": "Acquisition_Finance_and_Good_will",
+      "language": "ar",
+      "category": "Circulars",
+      "tokens": 3973,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "issue_date",
+        "source_org"
+      ]
+    },
+    {
+      "source": "Circulars/Circular_dated_1_July_2026_regarding_rules_governing_banks_investm.json",
+      "document_id": "Circular_dated_1_July_2026_regarding_rules_governing_banks_investm",
+      "language": "ar",
+      "category": "Circulars",
+      "tokens": 1194,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "issue_date",
+        "source_org"
+      ]
+    },
+    {
+      "source": "Circulars/Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services.json",
+      "document_id": "Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services",
+      "language": "ar",
+      "category": "Circulars",
+      "tokens": 1882,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "issue_date",
+        "source_org"
+      ]
+    },
+    {
+      "source": "Circulars/Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives.json",
+      "document_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+      "language": "ar",
+      "category": "Circulars",
+      "tokens": 1906,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "issue_date",
+        "source_org"
+      ]
+    },
+    {
+      "source": "Circulars/test_01.json",
+      "document_id": "test_01",
+      "language": "ar",
+      "category": "Circulars",
+      "tokens": 11510,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": [
+        "issue_date",
+        "source_org"
+      ]
+    },
+    {
+      "source": "Monetary Policy Committee/json/jsons/Arabic/بيان صحفي لجنة السياسة النقدية 20 أغسطس 2026.json",
+      "document_id": "52bcf9f259019f9d97d3",
+      "language": "ar",
+      "category": "Monetary Policy Committee",
+      "tokens": 1189,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": []
+    },
+    {
+      "source": "Monetary Policy Committee/json/jsons/Arabic/بيان صحفي لجنة السياسة النقدية 21 مايو 2026.json",
+      "document_id": "72f621c01e0c78f1d970",
+      "language": "ar",
+      "category": "Monetary Policy Committee",
+      "tokens": 1266,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": []
+    },
+    {
+      "source": "Monetary Policy Committee/json/jsons/Arabic/بيان صحفي لجنة السياسة النقدية 24 سبتمبر 2026.json",
+      "document_id": "2d04ee7960f4be1050d8",
+      "language": "ar",
+      "category": "Monetary Policy Committee",
+      "tokens": 1137,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": []
+    },
+    {
+      "source": "Monetary Policy Committee/json/jsons/Arabic/بيان صحفي لجنة السياسة النقدية 29 أكتوبر 2026.json",
+      "document_id": "2c6b0d6fd7051046b832",
+      "language": "ar",
+      "category": "Monetary Policy Committee",
+      "tokens": 1160,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": []
+    },
+    {
+      "source": "Monetary Policy Committee/json/jsons/Arabic/بيان صحفي لجنة السياسة النقدية 9 يوليو 2026.json",
+      "document_id": "36865abc8d4416481e3e",
+      "language": "ar",
+      "category": "Monetary Policy Committee",
+      "tokens": 1183,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": []
+    },
+    {
+      "source": "Monetary Policy Committee/json/jsons/English/MPC Press Release - 20 August 2026.json",
+      "document_id": "f4d0dc1b8c5ac91eb968",
+      "language": "en",
+      "category": "Monetary Policy Committee",
+      "tokens": 989,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": []
+    },
+    {
+      "source": "Monetary Policy Committee/json/jsons/English/MPC Press Release - 21 May 2026.json",
+      "document_id": "a6df1af1b58e17de03ab",
+      "language": "en",
+      "category": "Monetary Policy Committee",
+      "tokens": 1064,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": []
+    },
+    {
+      "source": "Monetary Policy Committee/json/jsons/English/MPC Press Release - 24 September 2026.json",
+      "document_id": "85011b1228aa872471d2",
+      "language": "en",
+      "category": "Monetary Policy Committee",
+      "tokens": 1006,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": []
+    },
+    {
+      "source": "Monetary Policy Committee/json/jsons/English/MPC Press Release - 29 October 2026.json",
+      "document_id": "5a28ca44993aa076f827",
+      "language": "en",
+      "category": "Monetary Policy Committee",
+      "tokens": 1015,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": []
+    },
+    {
+      "source": "Monetary Policy Committee/json/jsons/English/MPC Press Release - 9 July 2026.json",
+      "document_id": "c3967d7d8f9a1653cb11",
+      "language": "en",
+      "category": "Monetary Policy Committee",
+      "tokens": 977,
+      "schema_keys": [
+        "document",
+        "schema_version"
+      ],
+      "missing_fields": []
+    },
+    {
+      "source": "Regulations Book/cbe_bank_licensing_ch1_1.json",
+      "document_id": "cbe_bank_licensing_ch1",
+      "language": "ar",
+      "category": "Banking Regulation",
+      "tokens": 4995,
+      "schema_keys": [
+        "document",
+        "links",
+        "schema_version"
+      ],
+      "missing_fields": []
+    },
+    {
+      "source": "Regulations Book/cbe_bank_licensing_ch1_2.json",
+      "document_id": "cbe_rep_office_licensing_ch2",
+      "language": "ar",
+      "category": "Banking Regulation",
+      "tokens": 1297,
+      "schema_keys": [
+        "document",
+        "links",
+        "schema_version"
+      ],
+      "missing_fields": []
+    },
+    {
+      "source": "Regulations Book/cbe_bank_licensing_ch1_3.json",
+      "document_id": "cbe_license_revocation_ch3",
+      "language": "ar",
+      "category": "Banking Regulation",
+      "tokens": 2390,
+      "schema_keys": [
+        "document",
+        "links",
+        "schema_version"
+      ],
+      "missing_fields": []
+    },
+    {
+      "source": "Regulations Book/cbe_bank_licensing_ch1_4.json",
+      "document_id": "cbe_branch_licensing_ch4",
+      "language": "ar",
+      "category": "Banking Regulation",
+      "tokens": 3041,
+      "schema_keys": [
+        "document",
+        "links",
+        "schema_version"
+      ],
+      "missing_fields": []
+    }
+  ],
+  "errors": [],
+  "superseded_directories_excluded": [
+    "dataset_backups",
+    "Monetary Policy Committee/json/out jsons"
+  ]
+}

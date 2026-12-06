@@ -1,0 +1,21 @@
+{
+  "documents": 31,
+  "baseline_chunks": 553,
+  "contextualized_chunks": 553,
+  "pending_chunks": 0,
+  "completed_batches": 328,
+  "total_batches": 328,
+  "issues": [],
+  "complete": true,
+  "original_fields_preserved": true,
+  "external_api_calls_for_codex_stage": 0,
+  "tokenizer": "local BGE-M3 SentencePiece without special tokens",
+  "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+  "semantic_accuracy": "Deterministic integrity checks do not establish factual entailment; source-review samples are provided.",
+  "context_token_measurement": "BGE-M3 local tokenizer; actual Codex session token usage is not exposed",
+  "context_token_distribution_bge": {
+    "min": 36,
+    "max": 95,
+    "mean": 65.00180831826401
+  }
+}

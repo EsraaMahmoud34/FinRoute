@@ -1,0 +1,27 @@
+usage: finroute search [-h] [--qdrant-url QDRANT_URL]
+                       [--qdrant-api-key QDRANT_API_KEY]
+                       [--collection COLLECTION] [--model MODEL]
+                       [--device {cpu,cuda}] [--batch-size BATCH_SIZE]
+                       [--limit LIMIT] [--qdrant-timeout QDRANT_TIMEOUT]
+                       [--max-chars MAX_CHARS] [--json]
+                       query
+
+Search indexed FinRoute chunks with BGE-M3
+
+positional arguments:
+  query                 Arabic or English search question
+
+options:
+  -h, --help            show this help message and exit
+  --qdrant-url QDRANT_URL
+  --qdrant-api-key QDRANT_API_KEY
+  --collection COLLECTION
+  --model MODEL
+  --device {cpu,cuda}
+  --batch-size BATCH_SIZE
+  --limit LIMIT
+  --qdrant-timeout QDRANT_TIMEOUT
+  --max-chars MAX_CHARS
+                        Characters of original text to print per result
+  --json                Emit machine-readable results, including complete
+                        payloads

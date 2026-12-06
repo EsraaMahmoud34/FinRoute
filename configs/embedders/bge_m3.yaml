@@ -1,0 +1,6 @@
+name: bge_m3
+model_name: BAAI/bge-m3
+batch_size: 16
+max_length: 8192
+return_sparse: true
+return_colbert: false

@@ -1,0 +1,67 @@
+{
+  "documents": 31,
+  "baseline_chunks": 553,
+  "corpus_tokens": 112595,
+  "tokenizer": "bge-m3-sentencepiece-local",
+  "target_tokens": 512,
+  "overlap_tokens": 64,
+  "chunk_tokens": {
+    "min": 4,
+    "mean": 215.6980108499096,
+    "max": 512
+  },
+  "scope_distribution": {
+    "article": 230,
+    "chapter": 160,
+    "full_document": 79,
+    "window_fallback": 84
+  },
+  "expected_requests": 553,
+  "input_tokens_estimated": 1012221,
+  "output_tokens_estimated": 55300,
+  "uncached_cost_estimate_usd": 0.4419163,
+  "cache_best_case_estimate_usd": 0.16861663000000002,
+  "generation_output_cap_cost_estimate_usd": 1.0115063,
+  "errors": [],
+  "completed_contexts": 43,
+  "full_execution_authorized": false,
+  "scope_budget_tokens": 12000,
+  "pilot_failures": [
+    {
+      "chunk_id": "bfe4948113ac8ce84b41:00000000-00000351:66d6599108d8",
+      "error_type": "UncertainRequest",
+      "error": "No complete response received. Request outcome is uncertain; checkpoint retained to prevent duplicate billing."
+    },
+    {
+      "chunk_id": "Accepting_subscription_on_behalf_of_other_entities:00000000-00000634:16b00240428e",
+      "error_type": "UncertainRequest",
+      "error": "No complete response received. Request outcome is uncertain; checkpoint retained to prevent duplicate billing."
+    },
+    {
+      "chunk_id": "Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services:00000000-00001663:023f086910da",
+      "error_type": "APIError",
+      "error": "Provider HTTP 0: connection_failed"
+    },
+    {
+      "chunk_id": "Circular_dated_1_July_2026_regarding_rules_governing_banks_investm:00000000-00001701:9961f24c6010",
+      "error_type": "APIError",
+      "error": "Provider HTTP 0: connection_failed"
+    },
+    {
+      "chunk_id": "3f4e38daa931e1918e2f:00000000-00000575:74a8de59e836",
+      "error_type": "APIError",
+      "error": "Provider HTTP 0: connection_failed"
+    },
+    {
+      "chunk_id": "Acquisition_Finance_and_Good_will:00000000-00001338:ba47f842b745",
+      "error_type": "APIError",
+      "error": "Provider HTTP 0: connection_failed"
+    },
+    {
+      "chunk_id": "bfe4948113ac8ce84b41:00000351-00000424:409b20eaf08d",
+      "error_type": "UncertainRequest",
+      "error": "A cache creation has an uncertain outcome. Resolve it before explicitly using --retry-uncertain."
+    }
+  ],
+  "pending_contexts": 510
+}

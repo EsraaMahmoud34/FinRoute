@@ -1,0 +1,4 @@
+name: structure_aware
+size: 512
+overlap: 64
+tokenizer_dir: C:/external/bge-m3-tokenizer

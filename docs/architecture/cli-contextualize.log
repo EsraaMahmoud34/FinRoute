@@ -1,0 +1,9 @@
+usage: finroute contextualize [-h] [--output OUTPUT]
+                              {prepare,status,assemble,validate}
+
+positional arguments:
+  {prepare,status,assemble,validate}
+
+options:
+  -h, --help            show this help message and exit
+  --output OUTPUT

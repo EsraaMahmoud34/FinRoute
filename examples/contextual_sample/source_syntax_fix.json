@@ -1,0 +1,7 @@
+{
+  "file": "C:\\finroute\\FinRoute\\Regulations Book\\cbe_bank_licensing_ch1_4.json",
+  "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\Regulations Book\\cbe_bank_licensing_ch1_4.json",
+  "change": "Escaped an existing double quotation mark inside a JSON text string; source text character retained.",
+  "before_sha256": "fd0c1a0c923b3f8efd3a5e5452246360f16d3ab621fc9592555928707c335388",
+  "after_sha256": "167f649736ab7d82ba563f2e175e7b8fddd3dad812dae49c83d940f6cfcc1970"
+}

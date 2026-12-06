@@ -1,0 +1,112 @@
+{
+  "branch": "experimental-structure",
+  "tests": {
+    "exit_code": 0,
+    "log": "tests.log"
+  },
+  "compile": {
+    "exit_code": 0,
+    "log": "compile.log"
+  },
+  "diff-check": {
+    "exit_code": 0,
+    "log": "diff-check.log"
+  },
+  "cli-root": {
+    "exit_code": 0,
+    "log": "cli-root.log"
+  },
+  "cli-ingest": {
+    "exit_code": 0,
+    "log": "cli-ingest.log"
+  },
+  "cli-chunk": {
+    "exit_code": 0,
+    "log": "cli-chunk.log"
+  },
+  "cli-index": {
+    "exit_code": 0,
+    "log": "cli-index.log"
+  },
+  "cli-eval": {
+    "exit_code": 0,
+    "log": "cli-eval.log"
+  },
+  "cli-search": {
+    "exit_code": 0,
+    "log": "cli-search.log"
+  },
+  "cli-contextualize": {
+    "exit_code": 0,
+    "log": "cli-contextualize.log"
+  },
+  "cli-compare-chunkers": {
+    "exit_code": 0,
+    "log": "cli-compare-chunkers.log"
+  },
+  "console-entrypoint": {
+    "exit_code": 0,
+    "log": "console-entrypoint.log"
+  },
+  "serve-incomplete": {
+    "exit_code": 2,
+    "log": "serve-incomplete.log"
+  },
+  "real-source-validation": {
+    "exit_code": 0,
+    "log": "real-source-validation.log"
+  },
+  "contextual-dry-run": {
+    "exit_code": 0,
+    "log": "contextual-dry-run.log"
+  },
+  "retired-api-cli": {
+    "exit_code": 1,
+    "log": "retired-api-cli.log"
+  },
+  "wheel-import": {
+    "exit_code": 0,
+    "log": "wheel-import.log"
+  },
+  "wheel-schema-count": 5,
+  "notebook": {
+    "compiled_code_cells": 9,
+    "algorithm_ast_matches": true
+  },
+  "unchanged_algorithm_bodies": [
+    "document ingestion module/src/master.py:units",
+    "document ingestion module/src/master.py:cut",
+    "document ingestion module/src/master.py:chunk",
+    "document ingestion module/src/master.py:scope",
+    "document ingestion module/src/master.py:prefix",
+    "document ingestion module/src/master.py:prepare",
+    "document ingestion module/src/chunking_strategies.py:token_windows",
+    "document ingestion module/src/chunking_strategies.py:recursive_ranges",
+    "document ingestion module/src/chunking_strategies.py:sentence_spans",
+    "document ingestion module/src/chunking_strategies.py:sentence_ranges",
+    "document ingestion module/src/chunking_strategies.py:fixed_character_ranges",
+    "document ingestion module/src/chunking_strategies.py:make_records",
+    "document ingestion module/src/embeddings.py:EmbeddingResult",
+    "document ingestion module/src/embeddings.py:BlockEmbedding",
+    "document ingestion module/src/embeddings.py:ChunkEmbedding",
+    "document ingestion module/src/chunking.py:Document",
+    "document ingestion module/src/chunking.py:make_chunks",
+    "document ingestion module/src/chunking.py:existing_chunks"
+  ],
+  "preservation": {
+    "original_files": 2696,
+    "relocated_files": 1444,
+    "byte_identical": 2652,
+    "changed": 44,
+    "missing": [],
+    "protected_artifacts_identical": 2631
+  },
+  "tracked_relocations_visible": 712,
+  "optional_dependencies": {
+    "docling": false,
+    "pypdfium2": false,
+    "FlagEmbedding": false,
+    "qdrant_client": false,
+    "torch": true
+  }
+}

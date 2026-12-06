@@ -10,3 +10,17 @@ Thumbs.db
 .vscode/
 document ingestion module/qdrant_storage/
 model_cache/
+/qdrant_storage/
+/runs/*
+!/runs/legacy/
+!/runs/README.md
+/runs/legacy/contextual/
+/runs/legacy/master/
+/runs/legacy/**/*.sqlite3*
+/runs/legacy/**/*.lock
+!/results/
+/results/*
+!/results/legacy-results.zip
+/build/
+/dist/
+*.egg-info/

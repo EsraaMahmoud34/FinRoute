@@ -1,0 +1,7 @@
+usage: finroute compare-chunkers [-h] [--tokenizer-model TOKENIZER_MODEL]
+
+Offline comparisons of the existing chunking strategies.
+
+options:
+  -h, --help            show this help message and exit
+  --tokenizer-model TOKENIZER_MODEL

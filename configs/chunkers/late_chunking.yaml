@@ -1,0 +1,4 @@
+name: late_chunking
+context_tokens: 8192
+macro_overlap: 256
+# Joint document encoding and pooling; consumes frozen baseline chunks.

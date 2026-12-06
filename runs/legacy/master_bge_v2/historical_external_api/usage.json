@@ -1,0 +1,29 @@
+{
+  "api_generations": 43,
+  "persistent_cache_hits": 0,
+  "remote_caches_created": 0,
+  "remote_cache_reuses": 0,
+  "implicit_cache_prefixes": 37,
+  "remote_cache_fallback_reasons": [
+    "Provider HTTP 429: RESOURCE_EXHAUSTED"
+  ],
+  "cache_storage_upper_bound_usd": 0.0,
+  "validation_errors": 0,
+  "usage": {
+    "input": 87841,
+    "output": 3164,
+    "cache_read": 0,
+    "cache_write": 0
+  },
+  "estimated_generation_cost_usd": 0.0342623,
+  "estimated_total_cost_upper_bound_usd": 0.0342623,
+  "pricing_per_million": {
+    "input": 0.3,
+    "output": 2.5,
+    "cache_read": 0.03,
+    "cache_write": 0.0,
+    "cache_storage_hour": 1.0
+  },
+  "elapsed_seconds": 470.82800000000134,
+  "http_retries": 25
+}

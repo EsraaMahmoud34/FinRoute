@@ -1,0 +1,36 @@
+{
+  "documents": 4,
+  "sample_chunks": 8,
+  "tests_passed": 24,
+  "schemas_valid": true,
+  "original_text_ids_and_metadata_preserved": true,
+  "resume_network_calls": 0,
+  "resume_generation_calls": 0,
+  "resume_persistent_hits": 8,
+  "resume_byte_identical_output": true,
+  "sample_generation_usage": {
+    "input": 31482,
+    "output": 812,
+    "cache_read": 0,
+    "cache_write": 0
+  },
+  "sample_generation_cost_usd": 0.0114746,
+  "all_prompt_validation_generations": 24,
+  "all_prompt_validation_usage": {
+    "input": 93292,
+    "output": 2359,
+    "cache_read": 0,
+    "cache_write": 0
+  },
+  "all_prompt_validation_cost_usd": 0.0338851,
+  "full_dataset_contextualization_started": false,
+  "source_review_notes": [
+    "Letter/publication and board-decision dates distinguished.",
+    "Source regulatory terminology retained.",
+    "Two language-only edits recorded in context_review_edits.json; original provider responses retained and reuse verified."
+  ],
+  "explicit_provider_cache": "Account cache creation returned HTTP429; implicit cache path used; no provider cache-token hits observed.",
+  "source_reviewed_language_edits": 2,
+  "second_key_authentication": "passed",
+  "second_key_explicit_cache": "creation_outcome_uncertain_not_retried"
+}

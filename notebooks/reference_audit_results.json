@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "reference_revision": "1d3bb02bf091becd0771455e4e7959463935e26c",
+  "tests_passed": 10,
+  "tests_skipped": 0,
+  "checks": {
+    "unchanged_upstream_pooling_ast": true,
+    "unchanged_upstream_special_token_ast": true,
+    "float32_pooling_array_equal": true,
+    "float16_pooling_array_equal": true,
+    "sequential_macro_states_array_equal": true,
+    "cross_macro_pooling_array_equal": true,
+    "macro_lengths_tested": [
+      1024,
+      2048,
+      8192
+    ],
+    "macro_overlap": 256,
+    "checkpoint_resume_and_timeout": true,
+    "notebook_schema_and_code_compilation": true,
+    "embedded_module_synchronized": true,
+    "actual_pinned_jina_tokenizer_all_31_documents": true,
+    "joint_instruction_tokenization_all_553_chunks": true,
+    "all_31_documents_end_to_end_with_test_encoder": true
+  },
+  "actual_jina_weights_executed_locally": false,
+  "kaggle_real_model_verification": "Required preflight; results saved as reference_verification.json when executed."
+}

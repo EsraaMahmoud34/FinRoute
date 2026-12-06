@@ -1,0 +1,68 @@
+{
+  "target": "CPython 3.13, Linux x86_64 (Kaggle)",
+  "verification": "PyPI published wheel tags checked against CPython 3.13 compatibility tags; no source distributions selected.",
+  "requirements_have_compatible_binary_wheels": true,
+  "packages": [
+    {
+      "name": "transformers",
+      "version": "4.51.3",
+      "compatible_wheels": [
+        "transformers-4.51.3-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.21.4",
+      "compatible_wheels": [
+        "tokenizers-0.21.4-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      ]
+    },
+    {
+      "name": "huggingface-hub",
+      "version": "0.36.2",
+      "compatible_wheels": [
+        "huggingface_hub-0.36.2-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "einops",
+      "version": "0.8.1",
+      "compatible_wheels": [
+        "einops-0.8.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "name": "sentencepiece",
+      "version": "0.2.3",
+      "compatible_wheels": [
+        "sentencepiece-0.2.3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "compatible_wheels": [
+        "numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"
+      ]
+    },
+    {
+      "name": "safetensors",
+      "version": "0.8.0",
+      "compatible_wheels": [
+        "safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      ]
+    }
+  ],
+  "transformers_tokenizer_requirement": [
+    "tokenizers<0.22,>=0.21",
+    "tokenizers<0.22,>=0.21; extra == \"all\"",
+    "tokenizers<0.22,>=0.21; extra == \"dev\"",
+    "tokenizers<0.22,>=0.21; extra == \"dev-tensorflow\"",
+    "tokenizers<0.22,>=0.21; extra == \"dev-torch\"",
+    "tokenizers<0.22,>=0.21; extra == \"tokenizers\"",
+    "tokenizers<0.22,>=0.21; extra == \"torchhub\""
+  ],
+  "jina_custom_code_import_symbols_present_in_transformers_4_51_3": true,
+  "runtime_model_smoke_test_executed": false,
+  "note": "Linux Python 3.13 binary-wheel tags, package constraints, and upstream import symbols checked. Actual Jina/GPU parity remains the notebook preflight."
+}

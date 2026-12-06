@@ -1,0 +1,99 @@
+  macro 1/5: tokens 0:1024 saved
+  macro 2/5: tokens 768:1792 saved
+  macro 3/5: tokens 1536:2560 saved
+  macro 4/5: tokens 2304:3203 saved
+  macro 5/5: tokens 3072:3203 saved
+[1/1] Circulars/example.json: 8/8 chunks saved
+  macro 1/5: tokens 0:1024 saved
+  macro 1/5: tokens 0:1024 saved
+  macro 1/5: tokens 0:1024 saved
+  macro 2/5: tokens 768:1792 saved
+  macro 3/5: tokens 1536:2560 saved
+  macro 4/5: tokens 2304:3203 saved
+  macro 5/5: tokens 3072:3203 saved
+[1/1] Circulars/example.json: 8/8 chunks saved
+  macro 1/5: tokens 0:1024 saved
+  macro 2/5: tokens 768:1792 saved
+  macro 3/5: tokens 1536:2560 saved
+  macro 4/5: tokens 2304:3203 saved
+  macro 5/5: tokens 3072:3203 saved
+[1/1] Circulars/example.json: 8/8 chunks saved
+[1/1] Circulars/example.json: 8/8 chunks saved
+  macro 1/6: tokens 0:1024 saved
+  macro 2/6: tokens 768:1792 saved
+  macro 3/6: tokens 1536:2560 saved
+  macro 4/6: tokens 2304:3328 saved
+  macro 5/6: tokens 3072:4096 saved
+  macro 6/6: tokens 3840:4203 saved
+  macro 1/3: tokens 0:2048 saved
+  macro 2/3: tokens 1792:3840 saved
+  macro 3/3: tokens 3584:4203 saved
+  macro 1/1: tokens 0:4203 saved
+test_real_token_limits_with_unicode_long_sentences_and_repeated_text (test_chunking_strategies.RealBGETests.test_real_token_limits_with_unicode_long_sentences_and_repeated_text) ... ok
+test_utf8_offsets_are_converted_to_character_offsets (test_chunking_strategies.RealBGETests.test_utf8_offsets_are_converted_to_character_offsets) ... ok
+test_fixed_size_windows_ignore_word_and_sentence_boundaries (test_chunking_strategies.StrategyTests.test_fixed_size_windows_ignore_word_and_sentence_boundaries) ... ok
+test_metadata_and_ids_preserved_and_validation_rejects_tampering (test_chunking_strategies.StrategyTests.test_metadata_and_ids_preserved_and_validation_rejects_tampering) ... ok
+test_overlap_does_not_emit_a_duplicate_tail_before_a_full_size_unit (test_chunking_strategies.StrategyTests.test_overlap_does_not_emit_a_duplicate_tail_before_a_full_size_unit) ... ok
+test_oversized_sentence_uses_token_windows_and_progresses (test_chunking_strategies.StrategyTests.test_oversized_sentence_uses_token_windows_and_progresses) ... ok
+test_recursive_uses_langchain_and_preserves_repeated_source_offsets (test_chunking_strategies.StrategyTests.test_recursive_uses_langchain_and_preserves_repeated_source_offsets) ... ok
+test_sentence_boundaries_support_arabic_english_decimals_and_abbreviations (test_chunking_strategies.StrategyTests.test_sentence_boundaries_support_arabic_english_decimals_and_abbreviations) ... ok
+test_sentence_packing_keeps_complete_sentences_and_complete_overlap (test_chunking_strategies.StrategyTests.test_sentence_packing_keeps_complete_sentences_and_complete_overlap) ... ok
+test_assemble_preserves_every_baseline_field_without_network (test_codex_contexts.CodexBatchTests.test_assemble_preserves_every_baseline_field_without_network) ... ok
+test_changed_original_batch_text_is_rejected (test_codex_contexts.CodexBatchTests.test_changed_original_batch_text_is_rejected) ... ok
+test_mismatched_result_ids_are_reported (test_codex_contexts.CodexBatchTests.test_mismatched_result_ids_are_reported) ... ok
+test_missing_batch_is_incomplete_not_published_as_final (test_codex_contexts.CodexBatchTests.test_missing_batch_is_incomplete_not_published_as_final) ... ok
+test_prepare_has_exact_ids_and_original_text_and_resumes (test_codex_contexts.CodexBatchTests.test_prepare_has_exact_ids_and_original_text_and_resumes) ... ok
+test_anthropic_document_cache_breakpoint (test_contextual.ContextTests.test_anthropic_document_cache_breakpoint) ... ok
+test_arabic_context_and_original_preserved (test_contextual.ContextTests.test_arabic_context_and_original_preserved) ... ok
+test_bad_baseline_and_duplicate_ids_rejected (test_contextual.ContextTests.test_bad_baseline_and_duplicate_ids_rejected) ... ok
+test_chunks_are_verbatim_stable_and_cover_document (test_contextual.ContextTests.test_chunks_are_verbatim_stable_and_cover_document) ... ok
+test_concurrent_duplicates_generate_once (test_contextual.ContextTests.test_concurrent_duplicates_generate_once) ... ok
+test_crash_after_paid_response_resumes_without_paid_calls (test_contextual.ContextTests.test_crash_after_paid_response_resumes_without_paid_calls) ... ok
+test_dry_run_uses_no_provider (test_contextual.ContextTests.test_dry_run_uses_no_provider) ... ok
+test_explicit_remote_cache_created_once_and_reused (test_contextual.ContextTests.test_explicit_remote_cache_created_once_and_reused) ... ok
+test_frozen_baseline_ids_and_arbitrary_metadata_preserved (test_contextual.ContextTests.test_frozen_baseline_ids_and_arbitrary_metadata_preserved) ... ok
+test_full_metadata_and_empty_block_metadata_retained (test_contextual.ContextTests.test_full_metadata_and_empty_block_metadata_retained) ... ok
+test_invalid_cli_override_limits_are_rejected (test_contextual.ContextTests.test_invalid_cli_override_limits_are_rejected) ... ok
+test_language_and_length_validation (test_contextual.ContextTests.test_language_and_length_validation) ... ok
+test_overlap_starts_at_word_boundary (test_contextual.ContextTests.test_overlap_starts_at_word_boundary) ... ok
+test_persistent_cache_and_metadata_preservation (test_contextual.ContextTests.test_persistent_cache_and_metadata_preservation) ... ok
+test_process_lock_blocks_duplicate_writer (test_contextual.ContextTests.test_process_lock_blocks_duplicate_writer) ... ok
+test_prompt_change_invalidates_context_cache_without_rechunking (test_contextual.ContextTests.test_prompt_change_invalidates_context_cache_without_rechunking) ... ok
+test_rate_limit_backoff_and_no_secret_in_errors (test_contextual.ContextTests.test_rate_limit_backoff_and_no_secret_in_errors) ... ok
+test_rejected_expired_remote_cache_retries_full_source_once (test_contextual.ContextTests.test_rejected_expired_remote_cache_retries_full_source_once) ... ok
+test_reviewed_context_survives_resume_with_raw_response_retained (test_contextual.ContextTests.test_reviewed_context_survives_resume_with_raw_response_retained) ... ok
+test_section_fallback_keeps_chunk_whole (test_contextual.ContextTests.test_section_fallback_keeps_chunk_whole) ... ok
+test_token_accounting_includes_gemini_thinking_and_cache (test_contextual.ContextTests.test_token_accounting_includes_gemini_thinking_and_cache) ... ok
+test_too_small_context_fails_without_truncation (test_contextual.ContextTests.test_too_small_context_fails_without_truncation) ... ok
+test_uncertain_outcome_not_automatically_reissued (test_contextual.ContextTests.test_uncertain_outcome_not_automatically_reissued) ... ok
+test_unsupported_numbers_rejected_without_rebilling (test_contextual.ContextTests.test_unsupported_numbers_rejected_without_rebilling) ... ok
+test_core_storage_and_cli_import_without_model_backends (test_contracts.ArchitectureContracts.test_core_storage_and_cli_import_without_model_backends) ... ok
+test_dependency_boundaries (test_contracts.ArchitectureContracts.test_dependency_boundaries) ... ok
+test_relocated_manifest_is_rebased_without_rewriting_it (test_contracts.ArchitectureContracts.test_relocated_manifest_is_rebased_without_rewriting_it) ... ok
+test_schema_resources_exist_and_are_valid (test_contracts.ArchitectureContracts.test_schema_resources_exist_and_are_valid) ... ok
+test_yaml_overrides_and_order_independent_fingerprint (test_contracts.ArchitectureContracts.test_yaml_overrides_and_order_independent_fingerprint) ... ok
+test_every_registered_embedder_preserves_the_chunk_contract (test_contracts.RegistryContracts.test_every_registered_embedder_preserves_the_chunk_contract) ... ok
+test_every_registered_text_chunker_preserves_source_and_metadata (test_contracts.RegistryContracts.test_every_registered_text_chunker_preserves_source_and_metadata) ... ok
+test_registered_late_chunker_preserves_frozen_records (test_contracts.RegistryContracts.test_registered_late_chunker_preserves_frozen_records) ... ok
+test_baseline_record_falls_back_to_original_text (test_embeddings_chunks.ChunkEmbeddingTests.test_baseline_record_falls_back_to_original_text) ... ok
+test_contextualized_text_is_embedded_but_source_text_is_retained (test_embeddings_chunks.ChunkEmbeddingTests.test_contextualized_text_is_embedded_but_source_text_is_retained) ... ok
+test_duplicate_chunk_ids_are_rejected (test_embeddings_chunks.ChunkEmbeddingTests.test_duplicate_chunk_ids_are_rejected) ... ok
+test_search_returns_score_and_payload_without_vectors (test_embeddings_chunks.ChunkEmbeddingTests.test_search_returns_score_and_payload_without_vectors) ... ok
+test_vector_payload_has_stable_identity_and_retrieval_fields (test_embeddings_chunks.ChunkEmbeddingTests.test_vector_payload_has_stable_identity_and_retrieval_fields) ... ok
+test_changed_source_or_unused_json_fails_before_inference (test_late_chunking.LateChunkingTests.test_changed_source_or_unused_json_fails_before_inference) ... ok
+test_graceful_timeout_produces_a_downloadable_partial_run (test_late_chunking.LateChunkingTests.test_graceful_timeout_produces_a_downloadable_partial_run) ... ok
+test_incompatible_or_corrupt_checkpoints_are_rejected (test_late_chunking.LateChunkingTests.test_incompatible_or_corrupt_checkpoints_are_rejected) ... ok
+test_interrupted_run_resumes_from_attached_previous_outputs (test_late_chunking.LateChunkingTests.test_interrupted_run_resumes_from_attached_previous_outputs) ... ok
+test_oom_never_silently_changes_the_algorithm_or_context (test_late_chunking.LateChunkingTests.test_oom_never_silently_changes_the_algorithm_or_context) ... ok
+test_real_inputs_and_saved_metadata_roundtrip (test_late_chunking.LateChunkingTests.test_real_inputs_and_saved_metadata_roundtrip) ... ok
+test_token_offsets_include_intersecting_tokens_and_exclude_adjacent_tokens (test_late_chunking.LateChunkingTests.test_token_offsets_include_intersecting_tokens_and_exclude_adjacent_tokens) ... ok
+test_long_document_numerical_parity_with_original_overlap_function (test_late_chunking.ReferenceParityTests.test_long_document_numerical_parity_with_original_overlap_function) ... ok
+test_numerical_pooling_parity_including_prompt_cls_and_sep (test_late_chunking.ReferenceParityTests.test_numerical_pooling_parity_including_prompt_cls_and_sep) ... ok
+test_vendored_pooling_and_special_token_functions_are_unchanged (test_late_chunking.ReferenceParityTests.test_vendored_pooling_and_special_token_functions_are_unchanged) ... ok
+test_original_ranges_and_token_limits (test_master.MasterTests.test_original_ranges_and_token_limits) ... ok
+test_structure_and_stable_ids (test_master.MasterTests.test_structure_and_stable_ids) ... ok
+
+----------------------------------------------------------------------
+Ran 63 tests in 3.528s
+
+OK

@@ -1,0 +1,11 @@
+# Paths are relative to the project workspace (FINROUTE_ROOT overrides discovery).
+paths:
+  data: data
+  documents: data/docs
+  canonical: data/jsons
+  runs: runs
+  results: results
+qdrant:
+  url: http://localhost:6333
+  collection: finroute_chunks
+# Reserved by the architecture; no Redis or DuckDB implementation exists yet.

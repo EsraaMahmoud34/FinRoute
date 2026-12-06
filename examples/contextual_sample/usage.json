@@ -1,0 +1,45 @@
+{
+  "documents": 4,
+  "chunks": 8,
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "sample_limited": true,
+  "input_files": [
+    "Circulars/Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services.json",
+    "Monetary Policy Committee/json/jsons/Arabic/بيان صحفي لجنة السياسة النقدية 9 يوليو 2026.json",
+    "Monetary Policy Committee/json/jsons/English/MPC Press Release - 9 July 2026.json",
+    "Regulations Book/cbe_bank_licensing_ch1_1.json"
+  ],
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "api_generations": 0,
+  "persistent_cache_hits": 8,
+  "remote_caches_created": 0,
+  "remote_cache_reuses": 0,
+  "implicit_cache_prefixes": 0,
+  "remote_cache_fallback_reasons": [],
+  "cache_storage_upper_bound_usd": 0.0,
+  "validation_errors": 0,
+  "usage": {
+    "input": 0,
+    "output": 0,
+    "cache_read": 0,
+    "cache_write": 0
+  },
+  "estimated_generation_cost_usd": 0.0,
+  "estimated_total_cost_upper_bound_usd": 0.0,
+  "pricing_per_million": {
+    "input": 0.3,
+    "output": 2.5,
+    "cache_read": 0.03,
+    "cache_write": 0.0,
+    "cache_storage_hour": 1.0
+  },
+  "elapsed_seconds": 0.06199999999989814,
+  "http_retries": 0,
+  "completed": true,
+  "checkpoint": "C:\\finroute\\FinRoute\\document ingestion module\\data\\contextual\\checkpoint.sqlite3",
+  "original_text_and_metadata_preserved": true
+}

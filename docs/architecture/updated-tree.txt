@@ -1,0 +1,2894 @@
+FinRoute/
+├── configs/
+│   ├── chunkers/
+│   │   ├── fixed_character.yaml
+│   │   ├── late_chunking.yaml
+│   │   ├── recursive.yaml
+│   │   ├── sentence.yaml
+│   │   └── structure_aware.yaml
+│   ├── embedders/
+│   │   └── bge_m3.yaml
+│   ├── experiments/
+│   │   ├── codex.json
+│   │   ├── contextual.json
+│   │   ├── contextual_anthropic.json
+│   │   └── contextual_sample.json
+│   ├── prompts/
+│   │   ├── contextual_codex_v1.txt
+│   │   ├── contextual_prompt.txt
+│   │   └── contextual_v2.txt
+│   └── base.yaml
+├── contextual retrieval/
+│   ├── baseline/
+│   │   ├── banking laws/
+│   │   │   ├── CBE Law No. 194 of 2020/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   ├── chunk_0005.json
+│   │   │   │   ├── chunk_0006.json
+│   │   │   │   ├── chunk_0007.json
+│   │   │   │   ├── chunk_0008.json
+│   │   │   │   ├── chunk_0009.json
+│   │   │   │   ├── chunk_0010.json
+│   │   │   │   ├── chunk_0011.json
+│   │   │   │   ├── chunk_0012.json
+│   │   │   │   ├── chunk_0013.json
+│   │   │   │   ├── chunk_0014.json
+│   │   │   │   ├── chunk_0015.json
+│   │   │   │   ├── chunk_0016.json
+│   │   │   │   ├── chunk_0017.json
+│   │   │   │   ├── chunk_0018.json
+│   │   │   │   ├── chunk_0019.json
+│   │   │   │   ├── chunk_0020.json
+│   │   │   │   ├── chunk_0021.json
+│   │   │   │   ├── chunk_0022.json
+│   │   │   │   ├── chunk_0023.json
+│   │   │   │   ├── chunk_0024.json
+│   │   │   │   ├── chunk_0025.json
+│   │   │   │   ├── chunk_0026.json
+│   │   │   │   ├── chunk_0027.json
+│   │   │   │   ├── chunk_0028.json
+│   │   │   │   ├── chunk_0029.json
+│   │   │   │   ├── chunk_0030.json
+│   │   │   │   ├── chunk_0031.json
+│   │   │   │   ├── chunk_0032.json
+│   │   │   │   ├── chunk_0033.json
+│   │   │   │   ├── chunk_0034.json
+│   │   │   │   ├── chunk_0035.json
+│   │   │   │   ├── chunk_0036.json
+│   │   │   │   ├── chunk_0037.json
+│   │   │   │   ├── chunk_0038.json
+│   │   │   │   ├── chunk_0039.json
+│   │   │   │   ├── chunk_0040.json
+│   │   │   │   ├── chunk_0041.json
+│   │   │   │   ├── chunk_0042.json
+│   │   │   │   ├── chunk_0043.json
+│   │   │   │   ├── chunk_0044.json
+│   │   │   │   ├── chunk_0045.json
+│   │   │   │   ├── chunk_0046.json
+│   │   │   │   ├── chunk_0047.json
+│   │   │   │   ├── chunk_0048.json
+│   │   │   │   ├── chunk_0049.json
+│   │   │   │   ├── chunk_0050.json
+│   │   │   │   ├── chunk_0051.json
+│   │   │   │   ├── chunk_0052.json
+│   │   │   │   ├── chunk_0053.json
+│   │   │   │   ├── chunk_0054.json
+│   │   │   │   ├── chunk_0055.json
+│   │   │   │   ├── chunk_0056.json
+│   │   │   │   ├── chunk_0057.json
+│   │   │   │   ├── chunk_0058.json
+│   │   │   │   ├── chunk_0059.json
+│   │   │   │   ├── chunk_0060.json
+│   │   │   │   ├── chunk_0061.json
+│   │   │   │   ├── chunk_0062.json
+│   │   │   │   ├── chunk_0063.json
+│   │   │   │   ├── chunk_0064.json
+│   │   │   │   ├── chunk_0065.json
+│   │   │   │   ├── chunk_0066.json
+│   │   │   │   ├── chunk_0067.json
+│   │   │   │   ├── chunk_0068.json
+│   │   │   │   ├── chunk_0069.json
+│   │   │   │   ├── chunk_0070.json
+│   │   │   │   ├── chunk_0071.json
+│   │   │   │   ├── chunk_0072.json
+│   │   │   │   ├── chunk_0073.json
+│   │   │   │   ├── chunk_0074.json
+│   │   │   │   ├── chunk_0075.json
+│   │   │   │   ├── chunk_0076.json
+│   │   │   │   ├── chunk_0077.json
+│   │   │   │   ├── chunk_0078.json
+│   │   │   │   ├── chunk_0079.json
+│   │   │   │   ├── chunk_0080.json
+│   │   │   │   ├── chunk_0081.json
+│   │   │   │   ├── chunk_0082.json
+│   │   │   │   ├── chunk_0083.json
+│   │   │   │   ├── chunk_0084.json
+│   │   │   │   ├── chunk_0085.json
+│   │   │   │   ├── chunk_0086.json
+│   │   │   │   ├── chunk_0087.json
+│   │   │   │   ├── chunk_0088.json
+│   │   │   │   ├── chunk_0089.json
+│   │   │   │   ├── chunk_0090.json
+│   │   │   │   ├── chunk_0091.json
+│   │   │   │   ├── chunk_0092.json
+│   │   │   │   ├── chunk_0093.json
+│   │   │   │   ├── chunk_0094.json
+│   │   │   │   ├── chunk_0095.json
+│   │   │   │   ├── chunk_0096.json
+│   │   │   │   ├── chunk_0097.json
+│   │   │   │   ├── chunk_0098.json
+│   │   │   │   ├── chunk_0099.json
+│   │   │   │   ├── chunk_0100.json
+│   │   │   │   ├── chunk_0101.json
+│   │   │   │   ├── chunk_0102.json
+│   │   │   │   ├── chunk_0103.json
+│   │   │   │   ├── chunk_0104.json
+│   │   │   │   ├── chunk_0105.json
+│   │   │   │   ├── chunk_0106.json
+│   │   │   │   ├── chunk_0107.json
+│   │   │   │   ├── chunk_0108.json
+│   │   │   │   ├── chunk_0109.json
+│   │   │   │   ├── chunk_0110.json
+│   │   │   │   ├── chunk_0111.json
+│   │   │   │   ├── chunk_0112.json
+│   │   │   │   ├── chunk_0113.json
+│   │   │   │   ├── chunk_0114.json
+│   │   │   │   ├── chunk_0115.json
+│   │   │   │   ├── chunk_0116.json
+│   │   │   │   ├── chunk_0117.json
+│   │   │   │   ├── chunk_0118.json
+│   │   │   │   ├── chunk_0119.json
+│   │   │   │   ├── chunk_0120.json
+│   │   │   │   ├── chunk_0121.json
+│   │   │   │   ├── chunk_0122.json
+│   │   │   │   ├── chunk_0123.json
+│   │   │   │   ├── chunk_0124.json
+│   │   │   │   ├── chunk_0125.json
+│   │   │   │   ├── chunk_0126.json
+│   │   │   │   ├── chunk_0127.json
+│   │   │   │   ├── chunk_0128.json
+│   │   │   │   ├── chunk_0129.json
+│   │   │   │   ├── chunk_0130.json
+│   │   │   │   ├── chunk_0131.json
+│   │   │   │   ├── chunk_0132.json
+│   │   │   │   ├── chunk_0133.json
+│   │   │   │   ├── chunk_0134.json
+│   │   │   │   ├── chunk_0135.json
+│   │   │   │   ├── chunk_0136.json
+│   │   │   │   ├── chunk_0137.json
+│   │   │   │   ├── chunk_0138.json
+│   │   │   │   ├── chunk_0139.json
+│   │   │   │   ├── chunk_0140.json
+│   │   │   │   ├── chunk_0141.json
+│   │   │   │   ├── chunk_0142.json
+│   │   │   │   ├── chunk_0143.json
+│   │   │   │   ├── chunk_0144.json
+│   │   │   │   ├── chunk_0145.json
+│   │   │   │   ├── chunk_0146.json
+│   │   │   │   ├── chunk_0147.json
+│   │   │   │   ├── chunk_0148.json
+│   │   │   │   ├── chunk_0149.json
+│   │   │   │   ├── chunk_0150.json
+│   │   │   │   ├── chunk_0151.json
+│   │   │   │   ├── chunk_0152.json
+│   │   │   │   ├── chunk_0153.json
+│   │   │   │   ├── chunk_0154.json
+│   │   │   │   ├── chunk_0155.json
+│   │   │   │   ├── chunk_0156.json
+│   │   │   │   ├── chunk_0157.json
+│   │   │   │   ├── chunk_0158.json
+│   │   │   │   ├── chunk_0159.json
+│   │   │   │   ├── chunk_0160.json
+│   │   │   │   ├── chunk_0161.json
+│   │   │   │   ├── chunk_0162.json
+│   │   │   │   ├── chunk_0163.json
+│   │   │   │   ├── chunk_0164.json
+│   │   │   │   ├── chunk_0165.json
+│   │   │   │   ├── chunk_0166.json
+│   │   │   │   ├── chunk_0167.json
+│   │   │   │   ├── chunk_0168.json
+│   │   │   │   ├── chunk_0169.json
+│   │   │   │   ├── chunk_0170.json
+│   │   │   │   ├── chunk_0171.json
+│   │   │   │   ├── chunk_0172.json
+│   │   │   │   ├── chunk_0173.json
+│   │   │   │   ├── chunk_0174.json
+│   │   │   │   ├── chunk_0175.json
+│   │   │   │   ├── chunk_0176.json
+│   │   │   │   ├── chunk_0177.json
+│   │   │   │   ├── chunk_0178.json
+│   │   │   │   ├── chunk_0179.json
+│   │   │   │   ├── chunk_0180.json
+│   │   │   │   ├── chunk_0181.json
+│   │   │   │   ├── chunk_0182.json
+│   │   │   │   ├── chunk_0183.json
+│   │   │   │   ├── chunk_0184.json
+│   │   │   │   ├── chunk_0185.json
+│   │   │   │   ├── chunk_0186.json
+│   │   │   │   ├── chunk_0187.json
+│   │   │   │   ├── chunk_0188.json
+│   │   │   │   ├── chunk_0189.json
+│   │   │   │   ├── chunk_0190.json
+│   │   │   │   ├── chunk_0191.json
+│   │   │   │   ├── chunk_0192.json
+│   │   │   │   ├── chunk_0193.json
+│   │   │   │   ├── chunk_0194.json
+│   │   │   │   ├── chunk_0195.json
+│   │   │   │   ├── chunk_0196.json
+│   │   │   │   ├── chunk_0197.json
+│   │   │   │   ├── chunk_0198.json
+│   │   │   │   ├── chunk_0199.json
+│   │   │   │   ├── chunk_0200.json
+│   │   │   │   ├── chunk_0201.json
+│   │   │   │   ├── chunk_0202.json
+│   │   │   │   ├── chunk_0203.json
+│   │   │   │   ├── chunk_0204.json
+│   │   │   │   ├── chunk_0205.json
+│   │   │   │   ├── chunk_0206.json
+│   │   │   │   ├── chunk_0207.json
+│   │   │   │   ├── chunk_0208.json
+│   │   │   │   ├── chunk_0209.json
+│   │   │   │   ├── chunk_0210.json
+│   │   │   │   ├── chunk_0211.json
+│   │   │   │   ├── chunk_0212.json
+│   │   │   │   ├── chunk_0213.json
+│   │   │   │   ├── chunk_0214.json
+│   │   │   │   ├── chunk_0215.json
+│   │   │   │   ├── chunk_0216.json
+│   │   │   │   ├── chunk_0217.json
+│   │   │   │   ├── chunk_0218.json
+│   │   │   │   ├── chunk_0219.json
+│   │   │   │   ├── chunk_0220.json
+│   │   │   │   ├── chunk_0221.json
+│   │   │   │   ├── chunk_0222.json
+│   │   │   │   ├── chunk_0223.json
+│   │   │   │   ├── chunk_0224.json
+│   │   │   │   ├── chunk_0225.json
+│   │   │   │   ├── chunk_0226.json
+│   │   │   │   ├── chunk_0227.json
+│   │   │   │   ├── chunk_0228.json
+│   │   │   │   ├── chunk_0229.json
+│   │   │   │   ├── chunk_0230.json
+│   │   │   │   ├── chunk_0231.json
+│   │   │   │   ├── chunk_0232.json
+│   │   │   │   ├── chunk_0233.json
+│   │   │   │   ├── chunk_0234.json
+│   │   │   │   ├── chunk_0235.json
+│   │   │   │   ├── chunk_0236.json
+│   │   │   │   ├── chunk_0237.json
+│   │   │   │   ├── chunk_0238.json
+│   │   │   │   ├── chunk_0239.json
+│   │   │   │   ├── chunk_0240.json
+│   │   │   │   ├── chunk_0241.json
+│   │   │   │   ├── chunk_0242.json
+│   │   │   │   ├── chunk_0243.json
+│   │   │   │   ├── chunk_0244.json
+│   │   │   │   ├── chunk_0245.json
+│   │   │   │   ├── chunk_0246.json
+│   │   │   │   ├── chunk_0247.json
+│   │   │   │   ├── chunk_0248.json
+│   │   │   │   ├── chunk_0249.json
+│   │   │   │   ├── chunk_0250.json
+│   │   │   │   ├── chunk_0251.json
+│   │   │   │   ├── chunk_0252.json
+│   │   │   │   ├── chunk_0253.json
+│   │   │   │   ├── chunk_0254.json
+│   │   │   │   ├── chunk_0255.json
+│   │   │   │   ├── chunk_0256.json
+│   │   │   │   ├── chunk_0257.json
+│   │   │   │   ├── chunk_0258.json
+│   │   │   │   ├── chunk_0259.json
+│   │   │   │   ├── chunk_0260.json
+│   │   │   │   ├── chunk_0261.json
+│   │   │   │   ├── chunk_0262.json
+│   │   │   │   ├── chunk_0263.json
+│   │   │   │   ├── chunk_0264.json
+│   │   │   │   ├── chunk_0265.json
+│   │   │   │   ├── chunk_0266.json
+│   │   │   │   ├── chunk_0267.json
+│   │   │   │   ├── chunk_0268.json
+│   │   │   │   ├── chunk_0269.json
+│   │   │   │   ├── chunk_0270.json
+│   │   │   │   ├── chunk_0271.json
+│   │   │   │   ├── chunk_0272.json
+│   │   │   │   ├── chunk_0273.json
+│   │   │   │   ├── chunk_0274.json
+│   │   │   │   ├── chunk_0275.json
+│   │   │   │   ├── chunk_0276.json
+│   │   │   │   ├── chunk_0277.json
+│   │   │   │   ├── chunk_0278.json
+│   │   │   │   ├── chunk_0279.json
+│   │   │   │   ├── chunk_0280.json
+│   │   │   │   ├── chunk_0281.json
+│   │   │   │   ├── chunk_0282.json
+│   │   │   │   ├── chunk_0283.json
+│   │   │   │   ├── chunk_0284.json
+│   │   │   │   ├── chunk_0285.json
+│   │   │   │   ├── chunk_0286.json
+│   │   │   │   ├── chunk_0287.json
+│   │   │   │   ├── chunk_0288.json
+│   │   │   │   ├── chunk_0289.json
+│   │   │   │   ├── chunk_0290.json
+│   │   │   │   ├── chunk_0291.json
+│   │   │   │   ├── chunk_0292.json
+│   │   │   │   ├── chunk_0293.json
+│   │   │   │   └── chunk_0294.json
+│   │   │   ├── CBEStatuteArabic/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   ├── chunk_0005.json
+│   │   │   │   ├── chunk_0006.json
+│   │   │   │   ├── chunk_0007.json
+│   │   │   │   ├── chunk_0008.json
+│   │   │   │   ├── chunk_0009.json
+│   │   │   │   ├── chunk_0010.json
+│   │   │   │   ├── chunk_0011.json
+│   │   │   │   ├── chunk_0012.json
+│   │   │   │   ├── chunk_0013.json
+│   │   │   │   ├── chunk_0014.json
+│   │   │   │   ├── chunk_0015.json
+│   │   │   │   ├── chunk_0016.json
+│   │   │   │   ├── chunk_0017.json
+│   │   │   │   ├── chunk_0018.json
+│   │   │   │   ├── chunk_0019.json
+│   │   │   │   ├── chunk_0020.json
+│   │   │   │   ├── chunk_0021.json
+│   │   │   │   ├── chunk_0022.json
+│   │   │   │   ├── chunk_0023.json
+│   │   │   │   ├── chunk_0024.json
+│   │   │   │   ├── chunk_0025.json
+│   │   │   │   ├── chunk_0026.json
+│   │   │   │   ├── chunk_0027.json
+│   │   │   │   ├── chunk_0028.json
+│   │   │   │   ├── chunk_0029.json
+│   │   │   │   ├── chunk_0030.json
+│   │   │   │   ├── chunk_0031.json
+│   │   │   │   ├── chunk_0032.json
+│   │   │   │   ├── chunk_0033.json
+│   │   │   │   ├── chunk_0034.json
+│   │   │   │   ├── chunk_0035.json
+│   │   │   │   ├── chunk_0036.json
+│   │   │   │   ├── chunk_0037.json
+│   │   │   │   ├── chunk_0038.json
+│   │   │   │   ├── chunk_0039.json
+│   │   │   │   ├── chunk_0040.json
+│   │   │   │   ├── chunk_0041.json
+│   │   │   │   ├── chunk_0042.json
+│   │   │   │   ├── chunk_0043.json
+│   │   │   │   ├── chunk_0044.json
+│   │   │   │   ├── chunk_0045.json
+│   │   │   │   ├── chunk_0046.json
+│   │   │   │   ├── chunk_0047.json
+│   │   │   │   ├── chunk_0048.json
+│   │   │   │   ├── chunk_0049.json
+│   │   │   │   ├── chunk_0050.json
+│   │   │   │   └── chunk_0051.json
+│   │   │   ├── ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   ├── chunk_0005.json
+│   │   │   │   ├── chunk_0006.json
+│   │   │   │   ├── chunk_0007.json
+│   │   │   │   ├── chunk_0008.json
+│   │   │   │   ├── chunk_0009.json
+│   │   │   │   ├── chunk_0010.json
+│   │   │   │   ├── chunk_0011.json
+│   │   │   │   ├── chunk_0012.json
+│   │   │   │   ├── chunk_0013.json
+│   │   │   │   ├── chunk_0014.json
+│   │   │   │   ├── chunk_0015.json
+│   │   │   │   ├── chunk_0016.json
+│   │   │   │   ├── chunk_0017.json
+│   │   │   │   ├── chunk_0018.json
+│   │   │   │   ├── chunk_0019.json
+│   │   │   │   ├── chunk_0020.json
+│   │   │   │   ├── chunk_0021.json
+│   │   │   │   ├── chunk_0022.json
+│   │   │   │   ├── chunk_0023.json
+│   │   │   │   ├── chunk_0024.json
+│   │   │   │   ├── chunk_0025.json
+│   │   │   │   ├── chunk_0026.json
+│   │   │   │   ├── chunk_0027.json
+│   │   │   │   ├── chunk_0028.json
+│   │   │   │   ├── chunk_0029.json
+│   │   │   │   ├── chunk_0030.json
+│   │   │   │   ├── chunk_0031.json
+│   │   │   │   ├── chunk_0032.json
+│   │   │   │   ├── chunk_0033.json
+│   │   │   │   ├── chunk_0034.json
+│   │   │   │   ├── chunk_0035.json
+│   │   │   │   ├── chunk_0036.json
+│   │   │   │   ├── chunk_0037.json
+│   │   │   │   ├── chunk_0038.json
+│   │   │   │   ├── chunk_0039.json
+│   │   │   │   ├── chunk_0040.json
+│   │   │   │   ├── chunk_0041.json
+│   │   │   │   ├── chunk_0042.json
+│   │   │   │   ├── chunk_0043.json
+│   │   │   │   ├── chunk_0044.json
+│   │   │   │   ├── chunk_0045.json
+│   │   │   │   ├── chunk_0046.json
+│   │   │   │   ├── chunk_0047.json
+│   │   │   │   ├── chunk_0048.json
+│   │   │   │   ├── chunk_0049.json
+│   │   │   │   ├── chunk_0050.json
+│   │   │   │   ├── chunk_0051.json
+│   │   │   │   ├── chunk_0052.json
+│   │   │   │   ├── chunk_0053.json
+│   │   │   │   ├── chunk_0054.json
+│   │   │   │   ├── chunk_0055.json
+│   │   │   │   ├── chunk_0056.json
+│   │   │   │   ├── chunk_0057.json
+│   │   │   │   ├── chunk_0058.json
+│   │   │   │   ├── chunk_0059.json
+│   │   │   │   ├── chunk_0060.json
+│   │   │   │   └── chunk_0061.json
+│   │   │   ├── New Presidential Decree No 609 for  2019 relating to the renewal of/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   └── chunk_0003.json
+│   │   │   ├── New Presidential Decree No 678 for 2019 relating to the formation of  the Board of Director/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   └── chunk_0003.json
+│   │   │   ├── New Presidential Decree No458 for  2018 adding the Deputy/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   └── chunk_0003.json
+│   │   │   ├── New Presidential Decree No677 for  2019 relating to the appointment/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   └── chunk_0004.json
+│   │   │   ├── New Presidential Decree No89 for  2017 relating to the formation/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   ├── chunk_0005.json
+│   │   │   │   ├── chunk_0006.json
+│   │   │   │   ├── chunk_0007.json
+│   │   │   │   ├── chunk_0008.json
+│   │   │   │   ├── chunk_0009.json
+│   │   │   │   └── chunk_0010.json
+│   │   │   └── Presidential Decree No584 for 2021 establishing the Coordinating Council/
+│   │   │       ├── chunk_0001.json
+│   │   │       ├── chunk_0002.json
+│   │   │       ├── chunk_0003.json
+│   │   │       ├── chunk_0004.json
+│   │   │       ├── chunk_0005.json
+│   │   │       ├── chunk_0006.json
+│   │   │       └── chunk_0007.json
+│   │   ├── Circulars/
+│   │   │   ├── 2nd_Amendment_to_the_mortgage_finance_regulation/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   └── chunk_0005.json
+│   │   │   ├── Accepting_subscription_on_behalf_of_other_entities/
+│   │   │   │   └── chunk_0001.json
+│   │   │   ├── Account_no_306_306_Egypt_support/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   └── chunk_0002.json
+│   │   │   ├── Acquisition_Finance_and_Good_will/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   ├── chunk_0005.json
+│   │   │   │   ├── chunk_0006.json
+│   │   │   │   ├── chunk_0007.json
+│   │   │   │   ├── chunk_0008.json
+│   │   │   │   ├── chunk_0009.json
+│   │   │   │   ├── chunk_0010.json
+│   │   │   │   ├── chunk_0011.json
+│   │   │   │   └── chunk_0012.json
+│   │   │   ├── Circular_dated_1_July_2026_regarding_rules_governing_banks_investm/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   └── chunk_0003.json
+│   │   │   ├── Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   └── chunk_0005.json
+│   │   │   ├── Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   └── chunk_0005.json
+│   │   │   └── test_01/
+│   │   │       ├── chunk_0001.json
+│   │   │       ├── chunk_0002.json
+│   │   │       ├── chunk_0003.json
+│   │   │       ├── chunk_0004.json
+│   │   │       ├── chunk_0005.json
+│   │   │       ├── chunk_0006.json
+│   │   │       ├── chunk_0007.json
+│   │   │       ├── chunk_0008.json
+│   │   │       ├── chunk_0009.json
+│   │   │       ├── chunk_0010.json
+│   │   │       ├── chunk_0011.json
+│   │   │       ├── chunk_0012.json
+│   │   │       ├── chunk_0013.json
+│   │   │       ├── chunk_0014.json
+│   │   │       ├── chunk_0015.json
+│   │   │       ├── chunk_0016.json
+│   │   │       ├── chunk_0017.json
+│   │   │       ├── chunk_0018.json
+│   │   │       ├── chunk_0019.json
+│   │   │       ├── chunk_0020.json
+│   │   │       ├── chunk_0021.json
+│   │   │       ├── chunk_0022.json
+│   │   │       ├── chunk_0023.json
+│   │   │       ├── chunk_0024.json
+│   │   │       ├── chunk_0025.json
+│   │   │       └── chunk_0026.json
+│   │   ├── Monetary Policy Committee/
+│   │   │   ├── Arabic/
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 20 أغسطس 2026/
+│   │   │   │   │   ├── chunk_0001.json
+│   │   │   │   │   ├── chunk_0002.json
+│   │   │   │   │   └── chunk_0003.json
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 21 مايو 2026/
+│   │   │   │   │   ├── chunk_0001.json
+│   │   │   │   │   ├── chunk_0002.json
+│   │   │   │   │   └── chunk_0003.json
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 24 سبتمبر 2026/
+│   │   │   │   │   ├── chunk_0001.json
+│   │   │   │   │   ├── chunk_0002.json
+│   │   │   │   │   └── chunk_0003.json
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 29 أكتوبر 2026/
+│   │   │   │   │   ├── chunk_0001.json
+│   │   │   │   │   ├── chunk_0002.json
+│   │   │   │   │   └── chunk_0003.json
+│   │   │   │   └── بيان صحفي لجنة السياسة النقدية 9 يوليو 2026/
+│   │   │   │       ├── chunk_0001.json
+│   │   │   │       ├── chunk_0002.json
+│   │   │   │       └── chunk_0003.json
+│   │   │   └── English/
+│   │   │       ├── MPC Press Release - 20 August 2026/
+│   │   │       │   ├── chunk_0001.json
+│   │   │       │   ├── chunk_0002.json
+│   │   │       │   └── chunk_0003.json
+│   │   │       ├── MPC Press Release - 21 May 2026/
+│   │   │       │   ├── chunk_0001.json
+│   │   │       │   ├── chunk_0002.json
+│   │   │       │   └── chunk_0003.json
+│   │   │       ├── MPC Press Release - 24 September 2026/
+│   │   │       │   ├── chunk_0001.json
+│   │   │       │   ├── chunk_0002.json
+│   │   │       │   └── chunk_0003.json
+│   │   │       ├── MPC Press Release - 29 October 2026/
+│   │   │       │   ├── chunk_0001.json
+│   │   │       │   ├── chunk_0002.json
+│   │   │       │   └── chunk_0003.json
+│   │   │       └── MPC Press Release - 9 July 2026/
+│   │   │           ├── chunk_0001.json
+│   │   │           ├── chunk_0002.json
+│   │   │           └── chunk_0003.json
+│   │   └── Regulations Book/
+│   │       ├── cbe_bank_licensing_ch1_1/
+│   │       │   ├── chunk_0001.json
+│   │       │   ├── chunk_0002.json
+│   │       │   ├── chunk_0003.json
+│   │       │   ├── chunk_0004.json
+│   │       │   ├── chunk_0005.json
+│   │       │   ├── chunk_0006.json
+│   │       │   ├── chunk_0007.json
+│   │       │   ├── chunk_0008.json
+│   │       │   ├── chunk_0009.json
+│   │       │   ├── chunk_0010.json
+│   │       │   ├── chunk_0011.json
+│   │       │   └── chunk_0012.json
+│   │       ├── cbe_bank_licensing_ch1_2/
+│   │       │   ├── chunk_0001.json
+│   │       │   ├── chunk_0002.json
+│   │       │   └── chunk_0003.json
+│   │       ├── cbe_bank_licensing_ch1_3/
+│   │       │   ├── chunk_0001.json
+│   │       │   ├── chunk_0002.json
+│   │       │   ├── chunk_0003.json
+│   │       │   ├── chunk_0004.json
+│   │       │   ├── chunk_0005.json
+│   │       │   └── chunk_0006.json
+│   │       └── cbe_bank_licensing_ch1_4/
+│   │           ├── chunk_0001.json
+│   │           ├── chunk_0002.json
+│   │           ├── chunk_0003.json
+│   │           ├── chunk_0004.json
+│   │           ├── chunk_0005.json
+│   │           ├── chunk_0006.json
+│   │           └── chunk_0007.json
+│   ├── chunked/
+│   │   ├── comparison_report.json
+│   │   ├── comparison_report.md
+│   │   ├── dataset_a.baseline.jsonl
+│   │   ├── dataset_b.contextualized.jsonl
+│   │   ├── dataset_fixed_character.baseline.jsonl
+│   │   ├── dataset_recursive.baseline.jsonl
+│   │   └── dataset_sentence.baseline.jsonl
+│   ├── contextualized/
+│   │   ├── banking laws/
+│   │   │   ├── CBE Law No. 194 of 2020/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   ├── chunk_0005.json
+│   │   │   │   ├── chunk_0006.json
+│   │   │   │   ├── chunk_0007.json
+│   │   │   │   ├── chunk_0008.json
+│   │   │   │   ├── chunk_0009.json
+│   │   │   │   ├── chunk_0010.json
+│   │   │   │   ├── chunk_0011.json
+│   │   │   │   ├── chunk_0012.json
+│   │   │   │   ├── chunk_0013.json
+│   │   │   │   ├── chunk_0014.json
+│   │   │   │   ├── chunk_0015.json
+│   │   │   │   ├── chunk_0016.json
+│   │   │   │   ├── chunk_0017.json
+│   │   │   │   ├── chunk_0018.json
+│   │   │   │   ├── chunk_0019.json
+│   │   │   │   ├── chunk_0020.json
+│   │   │   │   ├── chunk_0021.json
+│   │   │   │   ├── chunk_0022.json
+│   │   │   │   ├── chunk_0023.json
+│   │   │   │   ├── chunk_0024.json
+│   │   │   │   ├── chunk_0025.json
+│   │   │   │   ├── chunk_0026.json
+│   │   │   │   ├── chunk_0027.json
+│   │   │   │   ├── chunk_0028.json
+│   │   │   │   ├── chunk_0029.json
+│   │   │   │   ├── chunk_0030.json
+│   │   │   │   ├── chunk_0031.json
+│   │   │   │   ├── chunk_0032.json
+│   │   │   │   ├── chunk_0033.json
+│   │   │   │   ├── chunk_0034.json
+│   │   │   │   ├── chunk_0035.json
+│   │   │   │   ├── chunk_0036.json
+│   │   │   │   ├── chunk_0037.json
+│   │   │   │   ├── chunk_0038.json
+│   │   │   │   ├── chunk_0039.json
+│   │   │   │   ├── chunk_0040.json
+│   │   │   │   ├── chunk_0041.json
+│   │   │   │   ├── chunk_0042.json
+│   │   │   │   ├── chunk_0043.json
+│   │   │   │   ├── chunk_0044.json
+│   │   │   │   ├── chunk_0045.json
+│   │   │   │   ├── chunk_0046.json
+│   │   │   │   ├── chunk_0047.json
+│   │   │   │   ├── chunk_0048.json
+│   │   │   │   ├── chunk_0049.json
+│   │   │   │   ├── chunk_0050.json
+│   │   │   │   ├── chunk_0051.json
+│   │   │   │   ├── chunk_0052.json
+│   │   │   │   ├── chunk_0053.json
+│   │   │   │   ├── chunk_0054.json
+│   │   │   │   ├── chunk_0055.json
+│   │   │   │   ├── chunk_0056.json
+│   │   │   │   ├── chunk_0057.json
+│   │   │   │   ├── chunk_0058.json
+│   │   │   │   ├── chunk_0059.json
+│   │   │   │   ├── chunk_0060.json
+│   │   │   │   ├── chunk_0061.json
+│   │   │   │   ├── chunk_0062.json
+│   │   │   │   ├── chunk_0063.json
+│   │   │   │   ├── chunk_0064.json
+│   │   │   │   ├── chunk_0065.json
+│   │   │   │   ├── chunk_0066.json
+│   │   │   │   ├── chunk_0067.json
+│   │   │   │   ├── chunk_0068.json
+│   │   │   │   ├── chunk_0069.json
+│   │   │   │   ├── chunk_0070.json
+│   │   │   │   ├── chunk_0071.json
+│   │   │   │   ├── chunk_0072.json
+│   │   │   │   ├── chunk_0073.json
+│   │   │   │   ├── chunk_0074.json
+│   │   │   │   ├── chunk_0075.json
+│   │   │   │   ├── chunk_0076.json
+│   │   │   │   ├── chunk_0077.json
+│   │   │   │   ├── chunk_0078.json
+│   │   │   │   ├── chunk_0079.json
+│   │   │   │   ├── chunk_0080.json
+│   │   │   │   ├── chunk_0081.json
+│   │   │   │   ├── chunk_0082.json
+│   │   │   │   ├── chunk_0083.json
+│   │   │   │   ├── chunk_0084.json
+│   │   │   │   ├── chunk_0085.json
+│   │   │   │   ├── chunk_0086.json
+│   │   │   │   ├── chunk_0087.json
+│   │   │   │   ├── chunk_0088.json
+│   │   │   │   ├── chunk_0089.json
+│   │   │   │   ├── chunk_0090.json
+│   │   │   │   ├── chunk_0091.json
+│   │   │   │   ├── chunk_0092.json
+│   │   │   │   ├── chunk_0093.json
+│   │   │   │   ├── chunk_0094.json
+│   │   │   │   ├── chunk_0095.json
+│   │   │   │   ├── chunk_0096.json
+│   │   │   │   ├── chunk_0097.json
+│   │   │   │   ├── chunk_0098.json
+│   │   │   │   ├── chunk_0099.json
+│   │   │   │   ├── chunk_0100.json
+│   │   │   │   ├── chunk_0101.json
+│   │   │   │   ├── chunk_0102.json
+│   │   │   │   ├── chunk_0103.json
+│   │   │   │   ├── chunk_0104.json
+│   │   │   │   ├── chunk_0105.json
+│   │   │   │   ├── chunk_0106.json
+│   │   │   │   ├── chunk_0107.json
+│   │   │   │   ├── chunk_0108.json
+│   │   │   │   ├── chunk_0109.json
+│   │   │   │   ├── chunk_0110.json
+│   │   │   │   ├── chunk_0111.json
+│   │   │   │   ├── chunk_0112.json
+│   │   │   │   ├── chunk_0113.json
+│   │   │   │   ├── chunk_0114.json
+│   │   │   │   ├── chunk_0115.json
+│   │   │   │   ├── chunk_0116.json
+│   │   │   │   ├── chunk_0117.json
+│   │   │   │   ├── chunk_0118.json
+│   │   │   │   ├── chunk_0119.json
+│   │   │   │   ├── chunk_0120.json
+│   │   │   │   ├── chunk_0121.json
+│   │   │   │   ├── chunk_0122.json
+│   │   │   │   ├── chunk_0123.json
+│   │   │   │   ├── chunk_0124.json
+│   │   │   │   ├── chunk_0125.json
+│   │   │   │   ├── chunk_0126.json
+│   │   │   │   ├── chunk_0127.json
+│   │   │   │   ├── chunk_0128.json
+│   │   │   │   ├── chunk_0129.json
+│   │   │   │   ├── chunk_0130.json
+│   │   │   │   ├── chunk_0131.json
+│   │   │   │   ├── chunk_0132.json
+│   │   │   │   ├── chunk_0133.json
+│   │   │   │   ├── chunk_0134.json
+│   │   │   │   ├── chunk_0135.json
+│   │   │   │   ├── chunk_0136.json
+│   │   │   │   ├── chunk_0137.json
+│   │   │   │   ├── chunk_0138.json
+│   │   │   │   ├── chunk_0139.json
+│   │   │   │   ├── chunk_0140.json
+│   │   │   │   ├── chunk_0141.json
+│   │   │   │   ├── chunk_0142.json
+│   │   │   │   ├── chunk_0143.json
+│   │   │   │   ├── chunk_0144.json
+│   │   │   │   ├── chunk_0145.json
+│   │   │   │   ├── chunk_0146.json
+│   │   │   │   ├── chunk_0147.json
+│   │   │   │   ├── chunk_0148.json
+│   │   │   │   ├── chunk_0149.json
+│   │   │   │   ├── chunk_0150.json
+│   │   │   │   ├── chunk_0151.json
+│   │   │   │   ├── chunk_0152.json
+│   │   │   │   ├── chunk_0153.json
+│   │   │   │   ├── chunk_0154.json
+│   │   │   │   ├── chunk_0155.json
+│   │   │   │   ├── chunk_0156.json
+│   │   │   │   ├── chunk_0157.json
+│   │   │   │   ├── chunk_0158.json
+│   │   │   │   ├── chunk_0159.json
+│   │   │   │   ├── chunk_0160.json
+│   │   │   │   ├── chunk_0161.json
+│   │   │   │   ├── chunk_0162.json
+│   │   │   │   ├── chunk_0163.json
+│   │   │   │   ├── chunk_0164.json
+│   │   │   │   ├── chunk_0165.json
+│   │   │   │   ├── chunk_0166.json
+│   │   │   │   ├── chunk_0167.json
+│   │   │   │   ├── chunk_0168.json
+│   │   │   │   ├── chunk_0169.json
+│   │   │   │   ├── chunk_0170.json
+│   │   │   │   ├── chunk_0171.json
+│   │   │   │   ├── chunk_0172.json
+│   │   │   │   ├── chunk_0173.json
+│   │   │   │   ├── chunk_0174.json
+│   │   │   │   ├── chunk_0175.json
+│   │   │   │   ├── chunk_0176.json
+│   │   │   │   ├── chunk_0177.json
+│   │   │   │   ├── chunk_0178.json
+│   │   │   │   ├── chunk_0179.json
+│   │   │   │   ├── chunk_0180.json
+│   │   │   │   ├── chunk_0181.json
+│   │   │   │   ├── chunk_0182.json
+│   │   │   │   ├── chunk_0183.json
+│   │   │   │   ├── chunk_0184.json
+│   │   │   │   ├── chunk_0185.json
+│   │   │   │   ├── chunk_0186.json
+│   │   │   │   ├── chunk_0187.json
+│   │   │   │   ├── chunk_0188.json
+│   │   │   │   ├── chunk_0189.json
+│   │   │   │   ├── chunk_0190.json
+│   │   │   │   ├── chunk_0191.json
+│   │   │   │   ├── chunk_0192.json
+│   │   │   │   ├── chunk_0193.json
+│   │   │   │   ├── chunk_0194.json
+│   │   │   │   ├── chunk_0195.json
+│   │   │   │   ├── chunk_0196.json
+│   │   │   │   ├── chunk_0197.json
+│   │   │   │   ├── chunk_0198.json
+│   │   │   │   ├── chunk_0199.json
+│   │   │   │   ├── chunk_0200.json
+│   │   │   │   ├── chunk_0201.json
+│   │   │   │   ├── chunk_0202.json
+│   │   │   │   ├── chunk_0203.json
+│   │   │   │   ├── chunk_0204.json
+│   │   │   │   ├── chunk_0205.json
+│   │   │   │   ├── chunk_0206.json
+│   │   │   │   ├── chunk_0207.json
+│   │   │   │   ├── chunk_0208.json
+│   │   │   │   ├── chunk_0209.json
+│   │   │   │   ├── chunk_0210.json
+│   │   │   │   ├── chunk_0211.json
+│   │   │   │   ├── chunk_0212.json
+│   │   │   │   ├── chunk_0213.json
+│   │   │   │   ├── chunk_0214.json
+│   │   │   │   ├── chunk_0215.json
+│   │   │   │   ├── chunk_0216.json
+│   │   │   │   ├── chunk_0217.json
+│   │   │   │   ├── chunk_0218.json
+│   │   │   │   ├── chunk_0219.json
+│   │   │   │   ├── chunk_0220.json
+│   │   │   │   ├── chunk_0221.json
+│   │   │   │   ├── chunk_0222.json
+│   │   │   │   ├── chunk_0223.json
+│   │   │   │   ├── chunk_0224.json
+│   │   │   │   ├── chunk_0225.json
+│   │   │   │   ├── chunk_0226.json
+│   │   │   │   ├── chunk_0227.json
+│   │   │   │   ├── chunk_0228.json
+│   │   │   │   ├── chunk_0229.json
+│   │   │   │   ├── chunk_0230.json
+│   │   │   │   ├── chunk_0231.json
+│   │   │   │   ├── chunk_0232.json
+│   │   │   │   ├── chunk_0233.json
+│   │   │   │   ├── chunk_0234.json
+│   │   │   │   ├── chunk_0235.json
+│   │   │   │   ├── chunk_0236.json
+│   │   │   │   ├── chunk_0237.json
+│   │   │   │   ├── chunk_0238.json
+│   │   │   │   ├── chunk_0239.json
+│   │   │   │   ├── chunk_0240.json
+│   │   │   │   ├── chunk_0241.json
+│   │   │   │   ├── chunk_0242.json
+│   │   │   │   ├── chunk_0243.json
+│   │   │   │   ├── chunk_0244.json
+│   │   │   │   ├── chunk_0245.json
+│   │   │   │   ├── chunk_0246.json
+│   │   │   │   ├── chunk_0247.json
+│   │   │   │   ├── chunk_0248.json
+│   │   │   │   ├── chunk_0249.json
+│   │   │   │   ├── chunk_0250.json
+│   │   │   │   ├── chunk_0251.json
+│   │   │   │   ├── chunk_0252.json
+│   │   │   │   ├── chunk_0253.json
+│   │   │   │   ├── chunk_0254.json
+│   │   │   │   ├── chunk_0255.json
+│   │   │   │   ├── chunk_0256.json
+│   │   │   │   ├── chunk_0257.json
+│   │   │   │   ├── chunk_0258.json
+│   │   │   │   ├── chunk_0259.json
+│   │   │   │   ├── chunk_0260.json
+│   │   │   │   ├── chunk_0261.json
+│   │   │   │   ├── chunk_0262.json
+│   │   │   │   ├── chunk_0263.json
+│   │   │   │   ├── chunk_0264.json
+│   │   │   │   ├── chunk_0265.json
+│   │   │   │   ├── chunk_0266.json
+│   │   │   │   ├── chunk_0267.json
+│   │   │   │   ├── chunk_0268.json
+│   │   │   │   ├── chunk_0269.json
+│   │   │   │   ├── chunk_0270.json
+│   │   │   │   ├── chunk_0271.json
+│   │   │   │   ├── chunk_0272.json
+│   │   │   │   ├── chunk_0273.json
+│   │   │   │   ├── chunk_0274.json
+│   │   │   │   ├── chunk_0275.json
+│   │   │   │   ├── chunk_0276.json
+│   │   │   │   ├── chunk_0277.json
+│   │   │   │   ├── chunk_0278.json
+│   │   │   │   ├── chunk_0279.json
+│   │   │   │   ├── chunk_0280.json
+│   │   │   │   ├── chunk_0281.json
+│   │   │   │   ├── chunk_0282.json
+│   │   │   │   ├── chunk_0283.json
+│   │   │   │   ├── chunk_0284.json
+│   │   │   │   ├── chunk_0285.json
+│   │   │   │   ├── chunk_0286.json
+│   │   │   │   ├── chunk_0287.json
+│   │   │   │   ├── chunk_0288.json
+│   │   │   │   ├── chunk_0289.json
+│   │   │   │   ├── chunk_0290.json
+│   │   │   │   ├── chunk_0291.json
+│   │   │   │   ├── chunk_0292.json
+│   │   │   │   ├── chunk_0293.json
+│   │   │   │   └── chunk_0294.json
+│   │   │   ├── CBEStatuteArabic/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   ├── chunk_0005.json
+│   │   │   │   ├── chunk_0006.json
+│   │   │   │   ├── chunk_0007.json
+│   │   │   │   ├── chunk_0008.json
+│   │   │   │   ├── chunk_0009.json
+│   │   │   │   ├── chunk_0010.json
+│   │   │   │   ├── chunk_0011.json
+│   │   │   │   ├── chunk_0012.json
+│   │   │   │   ├── chunk_0013.json
+│   │   │   │   ├── chunk_0014.json
+│   │   │   │   ├── chunk_0015.json
+│   │   │   │   ├── chunk_0016.json
+│   │   │   │   ├── chunk_0017.json
+│   │   │   │   ├── chunk_0018.json
+│   │   │   │   ├── chunk_0019.json
+│   │   │   │   ├── chunk_0020.json
+│   │   │   │   ├── chunk_0021.json
+│   │   │   │   ├── chunk_0022.json
+│   │   │   │   ├── chunk_0023.json
+│   │   │   │   ├── chunk_0024.json
+│   │   │   │   ├── chunk_0025.json
+│   │   │   │   ├── chunk_0026.json
+│   │   │   │   ├── chunk_0027.json
+│   │   │   │   ├── chunk_0028.json
+│   │   │   │   ├── chunk_0029.json
+│   │   │   │   ├── chunk_0030.json
+│   │   │   │   ├── chunk_0031.json
+│   │   │   │   ├── chunk_0032.json
+│   │   │   │   ├── chunk_0033.json
+│   │   │   │   ├── chunk_0034.json
+│   │   │   │   ├── chunk_0035.json
+│   │   │   │   ├── chunk_0036.json
+│   │   │   │   ├── chunk_0037.json
+│   │   │   │   ├── chunk_0038.json
+│   │   │   │   ├── chunk_0039.json
+│   │   │   │   ├── chunk_0040.json
+│   │   │   │   ├── chunk_0041.json
+│   │   │   │   ├── chunk_0042.json
+│   │   │   │   ├── chunk_0043.json
+│   │   │   │   ├── chunk_0044.json
+│   │   │   │   ├── chunk_0045.json
+│   │   │   │   ├── chunk_0046.json
+│   │   │   │   ├── chunk_0047.json
+│   │   │   │   ├── chunk_0048.json
+│   │   │   │   ├── chunk_0049.json
+│   │   │   │   ├── chunk_0050.json
+│   │   │   │   └── chunk_0051.json
+│   │   │   ├── ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   ├── chunk_0005.json
+│   │   │   │   ├── chunk_0006.json
+│   │   │   │   ├── chunk_0007.json
+│   │   │   │   ├── chunk_0008.json
+│   │   │   │   ├── chunk_0009.json
+│   │   │   │   ├── chunk_0010.json
+│   │   │   │   ├── chunk_0011.json
+│   │   │   │   ├── chunk_0012.json
+│   │   │   │   ├── chunk_0013.json
+│   │   │   │   ├── chunk_0014.json
+│   │   │   │   ├── chunk_0015.json
+│   │   │   │   ├── chunk_0016.json
+│   │   │   │   ├── chunk_0017.json
+│   │   │   │   ├── chunk_0018.json
+│   │   │   │   ├── chunk_0019.json
+│   │   │   │   ├── chunk_0020.json
+│   │   │   │   ├── chunk_0021.json
+│   │   │   │   ├── chunk_0022.json
+│   │   │   │   ├── chunk_0023.json
+│   │   │   │   ├── chunk_0024.json
+│   │   │   │   ├── chunk_0025.json
+│   │   │   │   ├── chunk_0026.json
+│   │   │   │   ├── chunk_0027.json
+│   │   │   │   ├── chunk_0028.json
+│   │   │   │   ├── chunk_0029.json
+│   │   │   │   ├── chunk_0030.json
+│   │   │   │   ├── chunk_0031.json
+│   │   │   │   ├── chunk_0032.json
+│   │   │   │   ├── chunk_0033.json
+│   │   │   │   ├── chunk_0034.json
+│   │   │   │   ├── chunk_0035.json
+│   │   │   │   ├── chunk_0036.json
+│   │   │   │   ├── chunk_0037.json
+│   │   │   │   ├── chunk_0038.json
+│   │   │   │   ├── chunk_0039.json
+│   │   │   │   ├── chunk_0040.json
+│   │   │   │   ├── chunk_0041.json
+│   │   │   │   ├── chunk_0042.json
+│   │   │   │   ├── chunk_0043.json
+│   │   │   │   ├── chunk_0044.json
+│   │   │   │   ├── chunk_0045.json
+│   │   │   │   ├── chunk_0046.json
+│   │   │   │   ├── chunk_0047.json
+│   │   │   │   ├── chunk_0048.json
+│   │   │   │   ├── chunk_0049.json
+│   │   │   │   ├── chunk_0050.json
+│   │   │   │   ├── chunk_0051.json
+│   │   │   │   ├── chunk_0052.json
+│   │   │   │   ├── chunk_0053.json
+│   │   │   │   ├── chunk_0054.json
+│   │   │   │   ├── chunk_0055.json
+│   │   │   │   ├── chunk_0056.json
+│   │   │   │   ├── chunk_0057.json
+│   │   │   │   ├── chunk_0058.json
+│   │   │   │   ├── chunk_0059.json
+│   │   │   │   ├── chunk_0060.json
+│   │   │   │   └── chunk_0061.json
+│   │   │   ├── New Presidential Decree No 609 for  2019 relating to the renewal of/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   └── chunk_0003.json
+│   │   │   ├── New Presidential Decree No 678 for 2019 relating to the formation of  the Board of Director/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   └── chunk_0003.json
+│   │   │   ├── New Presidential Decree No458 for  2018 adding the Deputy/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   └── chunk_0003.json
+│   │   │   ├── New Presidential Decree No677 for  2019 relating to the appointment/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   └── chunk_0004.json
+│   │   │   ├── New Presidential Decree No89 for  2017 relating to the formation/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   ├── chunk_0005.json
+│   │   │   │   ├── chunk_0006.json
+│   │   │   │   ├── chunk_0007.json
+│   │   │   │   ├── chunk_0008.json
+│   │   │   │   ├── chunk_0009.json
+│   │   │   │   └── chunk_0010.json
+│   │   │   └── Presidential Decree No584 for 2021 establishing the Coordinating Council/
+│   │   │       ├── chunk_0001.json
+│   │   │       ├── chunk_0002.json
+│   │   │       ├── chunk_0003.json
+│   │   │       ├── chunk_0004.json
+│   │   │       ├── chunk_0005.json
+│   │   │       ├── chunk_0006.json
+│   │   │       └── chunk_0007.json
+│   │   ├── Circulars/
+│   │   │   ├── 2nd_Amendment_to_the_mortgage_finance_regulation/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   └── chunk_0005.json
+│   │   │   ├── Accepting_subscription_on_behalf_of_other_entities/
+│   │   │   │   └── chunk_0001.json
+│   │   │   ├── Account_no_306_306_Egypt_support/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   └── chunk_0002.json
+│   │   │   ├── Acquisition_Finance_and_Good_will/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   ├── chunk_0005.json
+│   │   │   │   ├── chunk_0006.json
+│   │   │   │   ├── chunk_0007.json
+│   │   │   │   ├── chunk_0008.json
+│   │   │   │   ├── chunk_0009.json
+│   │   │   │   ├── chunk_0010.json
+│   │   │   │   ├── chunk_0011.json
+│   │   │   │   └── chunk_0012.json
+│   │   │   ├── Circular_dated_1_July_2026_regarding_rules_governing_banks_investm/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   └── chunk_0003.json
+│   │   │   ├── Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   └── chunk_0005.json
+│   │   │   ├── Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives/
+│   │   │   │   ├── chunk_0001.json
+│   │   │   │   ├── chunk_0002.json
+│   │   │   │   ├── chunk_0003.json
+│   │   │   │   ├── chunk_0004.json
+│   │   │   │   └── chunk_0005.json
+│   │   │   └── test_01/
+│   │   │       ├── chunk_0001.json
+│   │   │       ├── chunk_0002.json
+│   │   │       ├── chunk_0003.json
+│   │   │       ├── chunk_0004.json
+│   │   │       ├── chunk_0005.json
+│   │   │       ├── chunk_0006.json
+│   │   │       ├── chunk_0007.json
+│   │   │       ├── chunk_0008.json
+│   │   │       ├── chunk_0009.json
+│   │   │       ├── chunk_0010.json
+│   │   │       ├── chunk_0011.json
+│   │   │       ├── chunk_0012.json
+│   │   │       ├── chunk_0013.json
+│   │   │       ├── chunk_0014.json
+│   │   │       ├── chunk_0015.json
+│   │   │       ├── chunk_0016.json
+│   │   │       ├── chunk_0017.json
+│   │   │       ├── chunk_0018.json
+│   │   │       ├── chunk_0019.json
+│   │   │       ├── chunk_0020.json
+│   │   │       ├── chunk_0021.json
+│   │   │       ├── chunk_0022.json
+│   │   │       ├── chunk_0023.json
+│   │   │       ├── chunk_0024.json
+│   │   │       ├── chunk_0025.json
+│   │   │       └── chunk_0026.json
+│   │   ├── Monetary Policy Committee/
+│   │   │   ├── Arabic/
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 20 أغسطس 2026/
+│   │   │   │   │   ├── chunk_0001.json
+│   │   │   │   │   ├── chunk_0002.json
+│   │   │   │   │   └── chunk_0003.json
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 21 مايو 2026/
+│   │   │   │   │   ├── chunk_0001.json
+│   │   │   │   │   ├── chunk_0002.json
+│   │   │   │   │   └── chunk_0003.json
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 24 سبتمبر 2026/
+│   │   │   │   │   ├── chunk_0001.json
+│   │   │   │   │   ├── chunk_0002.json
+│   │   │   │   │   └── chunk_0003.json
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 29 أكتوبر 2026/
+│   │   │   │   │   ├── chunk_0001.json
+│   │   │   │   │   ├── chunk_0002.json
+│   │   │   │   │   └── chunk_0003.json
+│   │   │   │   └── بيان صحفي لجنة السياسة النقدية 9 يوليو 2026/
+│   │   │   │       ├── chunk_0001.json
+│   │   │   │       ├── chunk_0002.json
+│   │   │   │       └── chunk_0003.json
+│   │   │   └── English/
+│   │   │       ├── MPC Press Release - 20 August 2026/
+│   │   │       │   ├── chunk_0001.json
+│   │   │       │   ├── chunk_0002.json
+│   │   │       │   └── chunk_0003.json
+│   │   │       ├── MPC Press Release - 21 May 2026/
+│   │   │       │   ├── chunk_0001.json
+│   │   │       │   ├── chunk_0002.json
+│   │   │       │   └── chunk_0003.json
+│   │   │       ├── MPC Press Release - 24 September 2026/
+│   │   │       │   ├── chunk_0001.json
+│   │   │       │   ├── chunk_0002.json
+│   │   │       │   └── chunk_0003.json
+│   │   │       ├── MPC Press Release - 29 October 2026/
+│   │   │       │   ├── chunk_0001.json
+│   │   │       │   ├── chunk_0002.json
+│   │   │       │   └── chunk_0003.json
+│   │   │       └── MPC Press Release - 9 July 2026/
+│   │   │           ├── chunk_0001.json
+│   │   │           ├── chunk_0002.json
+│   │   │           └── chunk_0003.json
+│   │   └── Regulations Book/
+│   │       ├── cbe_bank_licensing_ch1_1/
+│   │       │   ├── chunk_0001.json
+│   │       │   ├── chunk_0002.json
+│   │       │   ├── chunk_0003.json
+│   │       │   ├── chunk_0004.json
+│   │       │   ├── chunk_0005.json
+│   │       │   ├── chunk_0006.json
+│   │       │   ├── chunk_0007.json
+│   │       │   ├── chunk_0008.json
+│   │       │   ├── chunk_0009.json
+│   │       │   ├── chunk_0010.json
+│   │       │   ├── chunk_0011.json
+│   │       │   └── chunk_0012.json
+│   │       ├── cbe_bank_licensing_ch1_2/
+│   │       │   ├── chunk_0001.json
+│   │       │   ├── chunk_0002.json
+│   │       │   └── chunk_0003.json
+│   │       ├── cbe_bank_licensing_ch1_3/
+│   │       │   ├── chunk_0001.json
+│   │       │   ├── chunk_0002.json
+│   │       │   ├── chunk_0003.json
+│   │       │   ├── chunk_0004.json
+│   │       │   ├── chunk_0005.json
+│   │       │   └── chunk_0006.json
+│   │       └── cbe_bank_licensing_ch1_4/
+│   │           ├── chunk_0001.json
+│   │           ├── chunk_0002.json
+│   │           ├── chunk_0003.json
+│   │           ├── chunk_0004.json
+│   │           ├── chunk_0005.json
+│   │           ├── chunk_0006.json
+│   │           └── chunk_0007.json
+│   ├── reports/
+│   │   ├── active_input_manifest.json
+│   │   ├── baseline_validation.json
+│   │   ├── manual_review_sample.md
+│   │   └── report.json
+│   └── README.md
+├── data/
+│   ├── docs/
+│   │   ├── banking laws/
+│   │   │   ├── CBE Law No. 194 of 2020.pdf
+│   │   │   ├── CBEStatuteArabic.pdf
+│   │   │   ├── ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.pdf
+│   │   │   ├── New Presidential Decree No 609 for  2019 relating to the renewal of.pdf
+│   │   │   ├── New Presidential Decree No 678 for 2019 relating to the formation of  the Board of Director.pdf
+│   │   │   ├── New Presidential Decree No458 for  2018 adding the Deputy.pdf
+│   │   │   ├── New Presidential Decree No677 for  2019 relating to the appointment.pdf
+│   │   │   ├── New Presidential Decree No89 for  2017 relating to the formation.pdf
+│   │   │   └── Presidential Decree No584 for 2021 establishing the Coordinating Council.pdf
+│   │   ├── Circulars/
+│   │   │   └── .gitkeep
+│   │   ├── Monetary Policy Committee/
+│   │   │   ├── Arabic/
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 20 أغسطس 2026.pdf
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 21 مايو 2026.pdf
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 24 سبتمبر 2026.pdf
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 29 أكتوبر 2026.pdf
+│   │   │   │   └── بيان صحفي لجنة السياسة النقدية 9 يوليو 2026.pdf
+│   │   │   └── English/
+│   │   │       ├── MPC Press Release - 20 August 2026.pdf
+│   │   │       ├── MPC Press Release - 21 May 2026.pdf
+│   │   │       ├── MPC Press Release - 24 September 2026.pdf
+│   │   │       ├── MPC Press Release - 29 October 2026.pdf
+│   │   │       └── MPC Press Release - 9 July 2026.pdf
+│   │   └── Regulations Book/
+│   │       └── .gitkeep
+│   ├── jsons/
+│   │   ├── banking laws/
+│   │   │   ├── CBE Law No. 194 of 2020.json
+│   │   │   ├── CBEStatuteArabic.json
+│   │   │   ├── ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json
+│   │   │   ├── New Presidential Decree No 609 for  2019 relating to the renewal of.json
+│   │   │   ├── New Presidential Decree No 678 for 2019 relating to the formation of  the Board of Director.json
+│   │   │   ├── New Presidential Decree No458 for  2018 adding the Deputy.json
+│   │   │   ├── New Presidential Decree No677 for  2019 relating to the appointment.json
+│   │   │   ├── New Presidential Decree No89 for  2017 relating to the formation.json
+│   │   │   └── Presidential Decree No584 for 2021 establishing the Coordinating Council.json
+│   │   ├── Circulars/
+│   │   │   ├── 2nd_Amendment_to_the_mortgage_finance_regulation_images/
+│   │   │   │   ├── p0001_page.png
+│   │   │   │   ├── p0002_page.png
+│   │   │   │   └── p0003_page.png
+│   │   │   ├── Account_no_306_306_Egypt_support_images/
+│   │   │   │   └── p0001_page.png
+│   │   │   ├── Acquisition_Finance_and_Good_will_images/
+│   │   │   │   ├── p0001_page.png
+│   │   │   │   ├── p0002_fig_001.png
+│   │   │   │   ├── p0002_page.png
+│   │   │   │   ├── p0003_fig_002.png
+│   │   │   │   ├── p0003_page.png
+│   │   │   │   ├── p0004_fig_003.png
+│   │   │   │   ├── p0004_page.png
+│   │   │   │   ├── p0005_fig_004.png
+│   │   │   │   ├── p0005_page.png
+│   │   │   │   ├── p0006_fig_005.png
+│   │   │   │   └── p0006_page.png
+│   │   │   ├── Circular_dated_1_July_2026_regarding_rules_governing_banks_investm_images/
+│   │   │   │   ├── p0001_page.png
+│   │   │   │   └── p0002_page.png
+│   │   │   ├── Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services_images/
+│   │   │   │   ├── p0001_page.png
+│   │   │   │   ├── p0002_page.png
+│   │   │   │   ├── p0003_page.png
+│   │   │   │   └── p0004_page.png
+│   │   │   ├── Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images/
+│   │   │   │   ├── p0001_page.png
+│   │   │   │   ├── p0002_page.png
+│   │   │   │   └── p0003_page.png
+│   │   │   ├── test_01_images/
+│   │   │   │   ├── p0001_fig_001.png
+│   │   │   │   ├── p0001_fig_002.png
+│   │   │   │   ├── p0001_fig_003.png
+│   │   │   │   ├── p0002_fig_004.png
+│   │   │   │   ├── p0002_fig_005.png
+│   │   │   │   ├── p0002_fig_006.png
+│   │   │   │   ├── p0003_fig_007.png
+│   │   │   │   ├── p0003_fig_008.png
+│   │   │   │   ├── p0003_fig_009.png
+│   │   │   │   ├── p0004_fig_010.png
+│   │   │   │   ├── p0005_fig_011.png
+│   │   │   │   ├── p0006_fig_012.png
+│   │   │   │   ├── p0006_fig_013.png
+│   │   │   │   ├── p0006_fig_014.png
+│   │   │   │   ├── p0006_page.png
+│   │   │   │   ├── p0007_fig_015.png
+│   │   │   │   ├── p0007_fig_016.png
+│   │   │   │   ├── p0007_fig_017.png
+│   │   │   │   ├── p0007_page.png
+│   │   │   │   ├── p0008_fig_018.png
+│   │   │   │   ├── p0008_fig_019.png
+│   │   │   │   ├── p0008_fig_020.png
+│   │   │   │   ├── p0008_page.png
+│   │   │   │   ├── p0009_fig_021.png
+│   │   │   │   ├── p0010_fig_022.png
+│   │   │   │   ├── p0010_page.png
+│   │   │   │   ├── p0011_fig_023.png
+│   │   │   │   ├── p0011_page.png
+│   │   │   │   ├── p0012_page.png
+│   │   │   │   ├── p0013_fig_024.png
+│   │   │   │   ├── p0013_page.png
+│   │   │   │   └── p0014_page.png
+│   │   │   ├── 2nd_Amendment_to_the_mortgage_finance_regulation.json
+│   │   │   ├── Accepting_subscription_on_behalf_of_other_entities.json
+│   │   │   ├── Account_no_306_306_Egypt_support.json
+│   │   │   ├── Acquisition_Finance_and_Good_will.json
+│   │   │   ├── Circular_dated_1_July_2026_regarding_rules_governing_banks_investm.json
+│   │   │   ├── Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services.json
+│   │   │   ├── Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives.json
+│   │   │   └── test_01.json
+│   │   ├── Monetary Policy Committee/
+│   │   │   ├── Arabic/
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 20 أغسطس 2026.json
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 21 مايو 2026.json
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 24 سبتمبر 2026.json
+│   │   │   │   ├── بيان صحفي لجنة السياسة النقدية 29 أكتوبر 2026.json
+│   │   │   │   └── بيان صحفي لجنة السياسة النقدية 9 يوليو 2026.json
+│   │   │   └── English/
+│   │   │       ├── MPC Press Release - 20 August 2026.json
+│   │   │       ├── MPC Press Release - 21 May 2026.json
+│   │   │       ├── MPC Press Release - 24 September 2026.json
+│   │   │       ├── MPC Press Release - 29 October 2026.json
+│   │   │       └── MPC Press Release - 9 July 2026.json
+│   │   └── Regulations Book/
+│   │       ├── cbe_bank_licensing_ch1_1.json
+│   │       ├── cbe_bank_licensing_ch1_2.json
+│   │       ├── cbe_bank_licensing_ch1_3.json
+│   │       └── cbe_bank_licensing_ch1_4.json
+│   ├── README.md
+│   └── source_paths.json
+├── dataset_backups/
+│   └── 2026-11-28/
+│       ├── banking laws/
+│       │   ├── CBE Law No. 194 of 2020.json
+│       │   ├── CBEStatuteArabic.json
+│       │   ├── ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json
+│       │   ├── finroute_v4_2_lite.schema.json
+│       │   ├── New Presidential Decree No 609 for  2019 relating to the renewal of.json
+│       │   ├── New Presidential Decree No 678 for 2019 relating to the formation of  the Board of Director.json
+│       │   ├── New Presidential Decree No17 for 2005 establishing the Coordinating Council.json
+│       │   ├── New Presidential Decree No458 for  2018 adding the Deputy.json
+│       │   ├── New Presidential Decree No677 for  2019 relating to the appointment.json
+│       │   └── New Presidential Decree No89 for  2017 relating to the formation.json
+│       ├── banking laws docs/
+│       │   ├── CBE Law No. 194 of 2020.pdf
+│       │   ├── CBEStatuteArabic.pdf
+│       │   ├── ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.pdf
+│       │   ├── New Presidential Decree No 609 for  2019 relating to the renewal of.pdf
+│       │   ├── New Presidential Decree No 678 for 2019 relating to the formation of  the Board of Director.pdf
+│       │   ├── New Presidential Decree No17 for 2005 establishing the Coordinating Council.pdf
+│       │   ├── New Presidential Decree No458 for  2018 adding the Deputy.pdf
+│       │   ├── New Presidential Decree No677 for  2019 relating to the appointment.pdf
+│       │   └── New Presidential Decree No89 for  2017 relating to the formation.pdf
+│       ├── Regulations Book/
+│       │   └── cbe_bank_licensing_ch1_4.json
+│       └── manifest.json
+├── docs/
+│   ├── architecture/
+│   │   ├── before-files.json
+│   │   ├── changes.csv
+│   │   ├── cli-chunk.log
+│   │   ├── cli-compare-chunkers.log
+│   │   ├── cli-contextualize.log
+│   │   ├── cli-eval.log
+│   │   ├── cli-index.log
+│   │   ├── cli-ingest.log
+│   │   ├── cli-root.log
+│   │   ├── cli-search.log
+│   │   ├── compile.log
+│   │   ├── console-entrypoint.log
+│   │   ├── contextual-dry-run.log
+│   │   ├── diff-check.log
+│   │   ├── legacy-module.gitignore
+│   │   ├── previous-tree.txt
+│   │   ├── real-source-validation.log
+│   │   ├── relocations.csv
+│   │   ├── relocations.json
+│   │   ├── RESTRUCTURING_REPORT.md
+│   │   ├── retired-api-cli.log
+│   │   ├── serve-incomplete.log
+│   │   ├── target-structure.md
+│   │   ├── tests.log
+│   │   ├── updated-tree.txt
+│   │   ├── validation.json
+│   │   └── wheel-import.log
+│   ├── CONTEXTUAL_RETRIEVAL.md
+│   └── MASTER_EXPERIMENT.md
+├── examples/
+│   └── contextual_sample/
+│       ├── context_review_edits.json
+│       ├── contextualized.jsonl
+│       ├── dry_run.json
+│       ├── first_run_usage.json
+│       ├── input_audit.json
+│       ├── pilot_usage.json
+│       ├── prompt_revision_usage.json
+│       ├── resume_usage.json
+│       ├── review.md
+│       ├── second_key_check.json
+│       ├── source_syntax_fix.json
+│       ├── traditional.jsonl
+│       ├── usage.json
+│       └── verification.json
+├── notebooks/
+│   ├── dependency_compatibility.json
+│   ├── finroute_jina_v3_late_chunking.ipynb
+│   ├── finroute_late_chunking_inputs.zip
+│   ├── JINA_LATE_CHUNKING_LICENSE.txt
+│   ├── README.md
+│   ├── REFERENCE_AUDIT.md
+│   └── reference_audit_results.json
+├── results/
+│   ├── banking_laws_check/
+│   │   ├── decree_review_images/
+│   │   │   ├── 609footer.png
+│   │   │   └── 89p4.png
+│   │   ├── experiments_decrees/
+│   │   │   ├── cleared_structtext.pdf
+│   │   │   ├── crossreader.pdf
+│   │   │   ├── crossreader_32.pdf
+│   │   │   ├── crossreader_32_helv_lre.pdf
+│   │   │   ├── crossreader_32_helv_lri.pdf
+│   │   │   ├── crossreader_32_helv_lrm.pdf
+│   │   │   ├── crossreader_32_helv_lrm_CBELawNo194of2020.pdf
+│   │   │   ├── crossreader_32_helv_lrm_CBEStatuteArabic_linetj.pdf
+│   │   │   ├── crossreader_32_helv_lrm_CBEStatuteArabic_wordpos.pdf
+│   │   │   ├── crossreader_32_helv_lrm_ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.pdf
+│   │   │   ├── crossreader_32_helv_rtl_CBEStatuteArabic_wordpos.pdf
+│   │   │   ├── crossreader_empty.pdf
+│   │   │   ├── crossreader_report.json
+│   │   │   ├── crossreader_report_32.json
+│   │   │   ├── crossreader_report_32_helv_lre.json
+│   │   │   ├── crossreader_report_32_helv_lri.json
+│   │   │   ├── crossreader_report_32_helv_lrm.json
+│   │   │   ├── crossreader_report_32_helv_lrm_CBELawNo194of2020.json
+│   │   │   ├── crossreader_report_32_helv_lrm_CBEStatuteArabic_linetj.json
+│   │   │   ├── crossreader_report_32_helv_lrm_CBEStatuteArabic_wordpos.json
+│   │   │   ├── crossreader_report_32_helv_lrm_ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json
+│   │   │   ├── crossreader_report_32_helv_rtl_CBEStatuteArabic_wordpos.json
+│   │   │   ├── crossreader_report_empty.json
+│   │   │   ├── empty.log
+│   │   │   ├── linetj.log
+│   │   │   ├── longlaw.log
+│   │   │   ├── lre.log
+│   │   │   ├── lri.log
+│   │   │   ├── lrm.log
+│   │   │   ├── negative.log
+│   │   │   ├── regulations.log
+│   │   │   ├── test_crossreader.py
+│   │   │   ├── wordpos.log
+│   │   │   └── wordposrtl.log
+│   │   ├── law57_86_images/
+│   │   │   ├── p61_crop.png
+│   │   │   ├── page_057.png
+│   │   │   ├── page_058.png
+│   │   │   ├── page_059.png
+│   │   │   ├── page_060.png
+│   │   │   ├── page_061.png
+│   │   │   ├── page_062.png
+│   │   │   ├── page_063.png
+│   │   │   ├── page_064.png
+│   │   │   ├── page_065.png
+│   │   │   ├── page_066.png
+│   │   │   ├── page_067.png
+│   │   │   ├── page_068.png
+│   │   │   ├── page_069.png
+│   │   │   ├── page_070.png
+│   │   │   ├── page_071.png
+│   │   │   ├── page_072.png
+│   │   │   ├── page_073.png
+│   │   │   ├── page_074.png
+│   │   │   ├── page_075.png
+│   │   │   ├── page_076.png
+│   │   │   ├── page_077.png
+│   │   │   ├── page_078.png
+│   │   │   ├── page_079.png
+│   │   │   ├── page_080.png
+│   │   │   ├── page_081.png
+│   │   │   ├── page_082.png
+│   │   │   ├── page_083.png
+│   │   │   ├── page_084.png
+│   │   │   ├── page_085.png
+│   │   │   └── page_086.png
+│   │   ├── long_law_images/
+│   │   │   ├── direct_017_018.png
+│   │   │   ├── direct_019_020.png
+│   │   │   ├── direct_021_022.png
+│   │   │   ├── direct_023_024.png
+│   │   │   ├── direct_025_026.png
+│   │   │   ├── direct_027_028.png
+│   │   │   ├── direct_029_030.png
+│   │   │   ├── direct_031_032.png
+│   │   │   ├── direct_033_034.png
+│   │   │   ├── direct_035_036.png
+│   │   │   ├── direct_037_038.png
+│   │   │   ├── direct_039_040.png
+│   │   │   ├── direct_041_042.png
+│   │   │   ├── direct_043_044.png
+│   │   │   ├── direct_045_046.png
+│   │   │   ├── direct_047_048.png
+│   │   │   ├── direct_049_050.png
+│   │   │   ├── direct_051_052.png
+│   │   │   ├── direct_053_054.png
+│   │   │   ├── direct_055_056.png
+│   │   │   ├── direct_087_088.png
+│   │   │   ├── direct_089_090.png
+│   │   │   ├── direct_091_092.png
+│   │   │   ├── direct_093_094.png
+│   │   │   ├── direct_095_096.png
+│   │   │   ├── direct_097_098.png
+│   │   │   ├── direct_099_100.png
+│   │   │   ├── direct_101_102.png
+│   │   │   ├── direct_103_104.png
+│   │   │   ├── direct_105_106.png
+│   │   │   ├── direct_107_108.png
+│   │   │   ├── direct_109_110.png
+│   │   │   ├── direct_111_112.png
+│   │   │   ├── direct_113_114.png
+│   │   │   ├── direct_115_116.png
+│   │   │   ├── direct_top_003.png
+│   │   │   ├── direct_top_004.png
+│   │   │   ├── direct_top_005.png
+│   │   │   ├── direct_top_006.png
+│   │   │   ├── direct_top_009.png
+│   │   │   ├── direct_top_010.png
+│   │   │   ├── direct_top_011.png
+│   │   │   ├── direct_top_012.png
+│   │   │   ├── glyph_positions.json
+│   │   │   ├── glyphs_000.png
+│   │   │   ├── glyphs_080.png
+│   │   │   ├── glyphs_160.png
+│   │   │   ├── ocr_001_002.png
+│   │   │   ├── ocr_003_004.png
+│   │   │   ├── ocr_005_006.png
+│   │   │   ├── ocr_007_008.png
+│   │   │   ├── ocr_009_010.png
+│   │   │   ├── ocr_011_012.png
+│   │   │   ├── ocr_013_014.png
+│   │   │   ├── ocr_015_016.png
+│   │   │   ├── ocr_017_018.png
+│   │   │   ├── ocr_019_020.png
+│   │   │   ├── ocr_021_022.png
+│   │   │   ├── ocr_023_024.png
+│   │   │   ├── ocr_025_026.png
+│   │   │   ├── ocr_027_028.png
+│   │   │   ├── ocr_029_030.png
+│   │   │   ├── ocr_031_032.png
+│   │   │   ├── ocr_033_034.png
+│   │   │   ├── ocr_035_036.png
+│   │   │   ├── ocr_037_038.png
+│   │   │   ├── ocr_039_040.png
+│   │   │   ├── ocr_041_042.png
+│   │   │   ├── ocr_043_044.png
+│   │   │   ├── ocr_045_046.png
+│   │   │   ├── ocr_047_048.png
+│   │   │   ├── ocr_049_050.png
+│   │   │   ├── ocr_051_052.png
+│   │   │   ├── ocr_053_054.png
+│   │   │   ├── ocr_055_056.png
+│   │   │   ├── ocr_087_088.png
+│   │   │   ├── ocr_089_090.png
+│   │   │   ├── ocr_091_092.png
+│   │   │   ├── ocr_093_094.png
+│   │   │   ├── ocr_095_096.png
+│   │   │   ├── ocr_097_098.png
+│   │   │   ├── ocr_099_100.png
+│   │   │   ├── ocr_101_102.png
+│   │   │   ├── ocr_103_104.png
+│   │   │   ├── ocr_105_106.png
+│   │   │   ├── ocr_107_108.png
+│   │   │   ├── ocr_109_110.png
+│   │   │   ├── ocr_111_112.png
+│   │   │   ├── ocr_113_114.png
+│   │   │   ├── ocr_115_116.png
+│   │   │   ├── pages_001_002.png
+│   │   │   ├── pages_003_004.png
+│   │   │   ├── pages_005_006.png
+│   │   │   ├── pages_007_008.png
+│   │   │   ├── pages_009_010.png
+│   │   │   ├── pages_011_012.png
+│   │   │   ├── pages_013_014.png
+│   │   │   ├── pages_015_016.png
+│   │   │   ├── pages_017_018.png
+│   │   │   ├── pages_019_020.png
+│   │   │   ├── pages_021_022.png
+│   │   │   ├── pages_023_024.png
+│   │   │   ├── pages_025_026.png
+│   │   │   ├── pages_027_028.png
+│   │   │   ├── pages_029_030.png
+│   │   │   ├── pages_031_032.png
+│   │   │   ├── pages_033_034.png
+│   │   │   ├── pages_035_036.png
+│   │   │   ├── pages_037_038.png
+│   │   │   ├── pages_039_040.png
+│   │   │   ├── pages_041_042.png
+│   │   │   ├── pages_043_044.png
+│   │   │   ├── pages_045_046.png
+│   │   │   ├── pages_047_048.png
+│   │   │   ├── pages_049_050.png
+│   │   │   ├── pages_051_052.png
+│   │   │   ├── pages_053_054.png
+│   │   │   ├── pages_055_056.png
+│   │   │   ├── pages_057_058.png
+│   │   │   ├── pages_059_060.png
+│   │   │   ├── pages_061_062.png
+│   │   │   ├── pages_063_064.png
+│   │   │   ├── pages_065_066.png
+│   │   │   ├── pages_067_068.png
+│   │   │   ├── pages_069_070.png
+│   │   │   ├── pages_071_072.png
+│   │   │   ├── pages_073_074.png
+│   │   │   ├── pages_075_076.png
+│   │   │   ├── pages_077_078.png
+│   │   │   ├── pages_079_080.png
+│   │   │   ├── pages_081_082.png
+│   │   │   ├── pages_083_084.png
+│   │   │   ├── pages_085_086.png
+│   │   │   ├── pages_087_088.png
+│   │   │   ├── pages_089_090.png
+│   │   │   ├── pages_091_092.png
+│   │   │   ├── pages_093_094.png
+│   │   │   ├── pages_095_096.png
+│   │   │   ├── pages_097_098.png
+│   │   │   ├── pages_099_100.png
+│   │   │   ├── pages_101_102.png
+│   │   │   ├── pages_103_104.png
+│   │   │   ├── pages_105_106.png
+│   │   │   ├── pages_107_108.png
+│   │   │   ├── pages_109_110.png
+│   │   │   ├── pages_111_112.png
+│   │   │   ├── pages_113_114.png
+│   │   │   └── pages_115_116.png
+│   │   ├── ocr/
+│   │   │   ├── ara.traineddata
+│   │   │   ├── ara.traineddata.gz
+│   │   │   ├── doc01_p001.json
+│   │   │   ├── doc01_p001.png
+│   │   │   ├── doc01_p002.json
+│   │   │   ├── doc01_p002.png
+│   │   │   ├── doc01_p003.json
+│   │   │   ├── doc01_p003.png
+│   │   │   ├── doc01_p004.json
+│   │   │   ├── doc01_p004.png
+│   │   │   ├── doc01_p005.json
+│   │   │   ├── doc01_p005.png
+│   │   │   ├── doc01_p006.json
+│   │   │   ├── doc01_p006.png
+│   │   │   ├── doc01_p007.json
+│   │   │   ├── doc01_p007.png
+│   │   │   ├── doc01_p008.json
+│   │   │   ├── doc01_p008.png
+│   │   │   ├── doc01_p009.json
+│   │   │   ├── doc01_p009.png
+│   │   │   ├── doc01_p010.json
+│   │   │   ├── doc01_p010.png
+│   │   │   ├── doc01_p011.json
+│   │   │   ├── doc01_p011.png
+│   │   │   ├── doc01_p012.json
+│   │   │   ├── doc01_p012.png
+│   │   │   ├── doc01_p013.json
+│   │   │   ├── doc01_p013.png
+│   │   │   ├── doc01_p014.json
+│   │   │   ├── doc01_p014.png
+│   │   │   ├── doc01_p015.json
+│   │   │   ├── doc01_p015.png
+│   │   │   ├── doc01_p016.json
+│   │   │   ├── doc01_p016.png
+│   │   │   ├── doc01_p017.json
+│   │   │   ├── doc01_p017.png
+│   │   │   ├── doc01_p018.json
+│   │   │   ├── doc01_p018.png
+│   │   │   ├── doc01_p019.json
+│   │   │   ├── doc01_p019.png
+│   │   │   ├── doc01_p020.json
+│   │   │   ├── doc01_p020.png
+│   │   │   ├── doc01_p021.json
+│   │   │   ├── doc01_p021.png
+│   │   │   ├── doc01_p022.json
+│   │   │   ├── doc01_p022.png
+│   │   │   ├── doc01_p023.json
+│   │   │   ├── doc01_p023.png
+│   │   │   ├── doc01_p024.json
+│   │   │   ├── doc01_p024.png
+│   │   │   ├── doc01_p025.json
+│   │   │   ├── doc01_p025.png
+│   │   │   ├── doc01_p026.json
+│   │   │   ├── doc01_p026.png
+│   │   │   ├── doc01_p027.json
+│   │   │   ├── doc01_p027.png
+│   │   │   ├── doc01_p028.json
+│   │   │   ├── doc01_p028.png
+│   │   │   ├── doc01_p029.json
+│   │   │   ├── doc01_p029.png
+│   │   │   ├── doc01_p030.json
+│   │   │   ├── doc01_p030.png
+│   │   │   ├── doc01_p031.json
+│   │   │   ├── doc01_p031.png
+│   │   │   ├── doc01_p032.json
+│   │   │   ├── doc01_p032.png
+│   │   │   ├── doc01_p033.json
+│   │   │   ├── doc01_p033.png
+│   │   │   ├── doc01_p034.json
+│   │   │   ├── doc01_p034.png
+│   │   │   ├── doc01_p035.json
+│   │   │   ├── doc01_p035.png
+│   │   │   ├── doc01_p036.json
+│   │   │   ├── doc01_p036.png
+│   │   │   ├── doc01_p037.json
+│   │   │   ├── doc01_p037.png
+│   │   │   ├── doc01_p038.json
+│   │   │   ├── doc01_p038.png
+│   │   │   ├── doc01_p039.json
+│   │   │   ├── doc01_p039.png
+│   │   │   ├── doc01_p040.json
+│   │   │   ├── doc01_p040.png
+│   │   │   ├── doc01_p041.json
+│   │   │   ├── doc01_p041.png
+│   │   │   ├── doc01_p042.json
+│   │   │   ├── doc01_p042.png
+│   │   │   ├── doc01_p043.json
+│   │   │   ├── doc01_p043.png
+│   │   │   ├── doc01_p044.json
+│   │   │   ├── doc01_p044.png
+│   │   │   ├── doc01_p045.json
+│   │   │   ├── doc01_p045.png
+│   │   │   ├── doc01_p046.json
+│   │   │   ├── doc01_p046.png
+│   │   │   ├── doc01_p047.json
+│   │   │   ├── doc01_p047.png
+│   │   │   ├── doc01_p048.json
+│   │   │   ├── doc01_p048.png
+│   │   │   ├── doc01_p049.json
+│   │   │   ├── doc01_p049.png
+│   │   │   ├── doc01_p050.json
+│   │   │   ├── doc01_p050.png
+│   │   │   ├── doc01_p051.json
+│   │   │   ├── doc01_p051.png
+│   │   │   ├── doc01_p052.json
+│   │   │   ├── doc01_p052.png
+│   │   │   ├── doc01_p053.json
+│   │   │   ├── doc01_p053.png
+│   │   │   ├── doc01_p054.json
+│   │   │   ├── doc01_p054.png
+│   │   │   ├── doc01_p055.json
+│   │   │   ├── doc01_p055.png
+│   │   │   ├── doc01_p056.json
+│   │   │   ├── doc01_p056.png
+│   │   │   ├── doc01_p057.json
+│   │   │   ├── doc01_p057.png
+│   │   │   ├── doc01_p058.json
+│   │   │   ├── doc01_p058.png
+│   │   │   ├── doc01_p059.json
+│   │   │   ├── doc01_p059.png
+│   │   │   ├── doc01_p060.json
+│   │   │   ├── doc01_p060.png
+│   │   │   ├── doc01_p061.json
+│   │   │   ├── doc01_p061.png
+│   │   │   ├── doc01_p062.json
+│   │   │   ├── doc01_p062.png
+│   │   │   ├── doc01_p063.json
+│   │   │   ├── doc01_p063.png
+│   │   │   ├── doc01_p064.json
+│   │   │   ├── doc01_p064.png
+│   │   │   ├── doc01_p065.json
+│   │   │   ├── doc01_p065.png
+│   │   │   ├── doc01_p066.json
+│   │   │   ├── doc01_p066.png
+│   │   │   ├── doc01_p067.json
+│   │   │   ├── doc01_p067.png
+│   │   │   ├── doc01_p068.json
+│   │   │   ├── doc01_p068.png
+│   │   │   ├── doc01_p069.json
+│   │   │   ├── doc01_p069.png
+│   │   │   ├── doc01_p070.json
+│   │   │   ├── doc01_p070.png
+│   │   │   ├── doc01_p071.json
+│   │   │   ├── doc01_p071.png
+│   │   │   ├── doc01_p072.json
+│   │   │   ├── doc01_p072.png
+│   │   │   ├── doc01_p073.json
+│   │   │   ├── doc01_p073.png
+│   │   │   ├── doc01_p074.json
+│   │   │   ├── doc01_p074.png
+│   │   │   ├── doc01_p075.json
+│   │   │   ├── doc01_p075.png
+│   │   │   ├── doc01_p076.json
+│   │   │   ├── doc01_p076.png
+│   │   │   ├── doc01_p077.json
+│   │   │   ├── doc01_p077.png
+│   │   │   ├── doc01_p078.json
+│   │   │   ├── doc01_p078.png
+│   │   │   ├── doc01_p079.json
+│   │   │   ├── doc01_p079.png
+│   │   │   ├── doc01_p080.json
+│   │   │   ├── doc01_p080.png
+│   │   │   ├── doc01_p081.json
+│   │   │   ├── doc01_p081.png
+│   │   │   ├── doc01_p082.json
+│   │   │   ├── doc01_p082.png
+│   │   │   ├── doc01_p083.json
+│   │   │   ├── doc01_p083.png
+│   │   │   ├── doc01_p084.json
+│   │   │   ├── doc01_p084.png
+│   │   │   ├── doc01_p085.json
+│   │   │   ├── doc01_p085.png
+│   │   │   ├── doc01_p086.json
+│   │   │   ├── doc01_p086.png
+│   │   │   ├── doc01_p087.json
+│   │   │   ├── doc01_p087.png
+│   │   │   ├── doc01_p088.json
+│   │   │   ├── doc01_p088.png
+│   │   │   ├── doc01_p089.json
+│   │   │   ├── doc01_p089.png
+│   │   │   ├── doc01_p090.json
+│   │   │   ├── doc01_p090.png
+│   │   │   ├── doc01_p091.json
+│   │   │   ├── doc01_p091.png
+│   │   │   ├── doc01_p092.json
+│   │   │   ├── doc01_p092.png
+│   │   │   ├── doc01_p093.json
+│   │   │   ├── doc01_p093.png
+│   │   │   ├── doc01_p094.json
+│   │   │   ├── doc01_p094.png
+│   │   │   ├── doc01_p095.json
+│   │   │   ├── doc01_p095.png
+│   │   │   ├── doc01_p096.json
+│   │   │   ├── doc01_p096.png
+│   │   │   ├── doc01_p097.json
+│   │   │   ├── doc01_p097.png
+│   │   │   ├── doc01_p098.json
+│   │   │   ├── doc01_p098.png
+│   │   │   ├── doc01_p099.json
+│   │   │   ├── doc01_p099.png
+│   │   │   ├── doc01_p100.json
+│   │   │   ├── doc01_p100.png
+│   │   │   ├── doc01_p101.json
+│   │   │   ├── doc01_p101.png
+│   │   │   ├── doc01_p102.json
+│   │   │   ├── doc01_p102.png
+│   │   │   ├── doc01_p103.json
+│   │   │   ├── doc01_p103.png
+│   │   │   ├── doc01_p104.json
+│   │   │   ├── doc01_p104.png
+│   │   │   ├── doc01_p105.json
+│   │   │   ├── doc01_p105.png
+│   │   │   ├── doc01_p106.json
+│   │   │   ├── doc01_p106.png
+│   │   │   ├── doc01_p107.json
+│   │   │   ├── doc01_p107.png
+│   │   │   ├── doc01_p108.json
+│   │   │   ├── doc01_p108.png
+│   │   │   ├── doc01_p109.json
+│   │   │   ├── doc01_p109.png
+│   │   │   ├── doc01_p110.json
+│   │   │   ├── doc01_p110.png
+│   │   │   ├── doc01_p111.json
+│   │   │   ├── doc01_p111.png
+│   │   │   ├── doc01_p112.json
+│   │   │   ├── doc01_p112.png
+│   │   │   ├── doc01_p113.json
+│   │   │   ├── doc01_p113.png
+│   │   │   ├── doc01_p114.json
+│   │   │   ├── doc01_p114.png
+│   │   │   ├── doc01_p115.json
+│   │   │   ├── doc01_p115.png
+│   │   │   ├── doc01_p116.json
+│   │   │   ├── doc01_p116.png
+│   │   │   ├── doc02_p001.json
+│   │   │   ├── doc02_p001.png
+│   │   │   ├── doc02_p002.json
+│   │   │   ├── doc02_p002.png
+│   │   │   ├── doc02_p003.json
+│   │   │   ├── doc02_p003.png
+│   │   │   ├── doc02_p004.json
+│   │   │   ├── doc02_p004.png
+│   │   │   ├── doc02_p005.json
+│   │   │   ├── doc02_p005.png
+│   │   │   ├── doc02_p006.json
+│   │   │   ├── doc02_p006.png
+│   │   │   ├── doc02_p007.json
+│   │   │   ├── doc02_p007.png
+│   │   │   ├── doc02_p008.json
+│   │   │   ├── doc02_p008.png
+│   │   │   ├── doc02_p009.json
+│   │   │   ├── doc02_p009.png
+│   │   │   ├── doc02_p010.json
+│   │   │   ├── doc02_p010.png
+│   │   │   ├── doc02_p011.json
+│   │   │   ├── doc02_p011.png
+│   │   │   ├── doc03_p001.json
+│   │   │   ├── doc03_p001.png
+│   │   │   ├── doc03_p002.json
+│   │   │   ├── doc03_p002.png
+│   │   │   ├── doc03_p003.json
+│   │   │   ├── doc03_p003.png
+│   │   │   ├── doc03_p004.json
+│   │   │   ├── doc03_p004.png
+│   │   │   ├── doc03_p005.json
+│   │   │   ├── doc03_p005.png
+│   │   │   ├── doc03_p006.json
+│   │   │   ├── doc03_p006.png
+│   │   │   ├── doc03_p007.json
+│   │   │   ├── doc03_p007.png
+│   │   │   ├── doc03_p008.json
+│   │   │   ├── doc03_p008.png
+│   │   │   ├── doc03_p009.json
+│   │   │   ├── doc03_p009.png
+│   │   │   ├── doc03_p010.json
+│   │   │   ├── doc03_p010.png
+│   │   │   ├── doc03_p011.json
+│   │   │   ├── doc03_p011.png
+│   │   │   ├── doc03_p012.json
+│   │   │   ├── doc03_p012.png
+│   │   │   ├── doc03_p013.json
+│   │   │   ├── doc03_p013.png
+│   │   │   ├── doc03_p014.json
+│   │   │   ├── doc03_p014.png
+│   │   │   ├── doc03_p015.json
+│   │   │   ├── doc03_p015.png
+│   │   │   ├── doc03_p016.json
+│   │   │   ├── doc03_p016.png
+│   │   │   ├── doc03_p017.json
+│   │   │   ├── doc03_p017.png
+│   │   │   ├── doc03_p018.json
+│   │   │   ├── doc03_p018.png
+│   │   │   ├── doc03_p019.json
+│   │   │   ├── doc03_p019.png
+│   │   │   ├── doc03_p020.json
+│   │   │   ├── doc03_p020.png
+│   │   │   ├── doc03_p021.json
+│   │   │   ├── doc03_p021.png
+│   │   │   ├── doc03_p022.json
+│   │   │   ├── doc03_p022.png
+│   │   │   ├── doc03_p023.json
+│   │   │   ├── doc03_p023.png
+│   │   │   ├── doc03_p024.json
+│   │   │   ├── doc03_p024.png
+│   │   │   ├── doc03_p025.json
+│   │   │   ├── doc03_p025.png
+│   │   │   ├── doc03_p026.json
+│   │   │   ├── doc03_p026.png
+│   │   │   ├── doc03_p027.json
+│   │   │   ├── doc03_p027.png
+│   │   │   ├── doc03_p028.json
+│   │   │   ├── doc03_p028.png
+│   │   │   ├── doc03_p029.json
+│   │   │   ├── doc03_p029.png
+│   │   │   ├── doc03_p030.json
+│   │   │   ├── doc03_p030.png
+│   │   │   ├── doc03_p031.json
+│   │   │   ├── doc03_p031.png
+│   │   │   ├── doc03_p032.json
+│   │   │   ├── doc03_p032.png
+│   │   │   ├── doc04_p001.json
+│   │   │   ├── doc04_p001.png
+│   │   │   ├── doc05_p001.json
+│   │   │   ├── doc05_p001.png
+│   │   │   ├── doc05_p002.json
+│   │   │   ├── doc05_p002.png
+│   │   │   ├── doc06_p001.json
+│   │   │   ├── doc06_p001.png
+│   │   │   ├── doc06_p002.json
+│   │   │   ├── doc06_p002.png
+│   │   │   ├── doc07_p001.json
+│   │   │   ├── doc07_p001.png
+│   │   │   ├── doc08_p001.json
+│   │   │   ├── doc08_p001.png
+│   │   │   ├── doc09_p001.json
+│   │   │   ├── doc09_p001.png
+│   │   │   ├── doc09_p002.json
+│   │   │   ├── doc09_p002.png
+│   │   │   ├── doc09_p003.json
+│   │   │   ├── doc09_p003.png
+│   │   │   ├── doc09_p004.json
+│   │   │   ├── doc09_p004.png
+│   │   │   ├── manifest.json
+│   │   │   ├── ocr_progress.log
+│   │   │   └── run_ocr.cjs
+│   │   ├── page_images/
+│   │   │   ├── doc01_p001.png
+│   │   │   ├── doc01_p059.png
+│   │   │   ├── doc01_p116.png
+│   │   │   ├── doc02_p001.png
+│   │   │   ├── doc02_p006.png
+│   │   │   ├── doc02_p011.png
+│   │   │   ├── doc03_p001.png
+│   │   │   ├── doc03_p017.png
+│   │   │   ├── doc03_p032.png
+│   │   │   ├── doc04_p001.png
+│   │   │   ├── doc05_p001.png
+│   │   │   ├── doc05_p002.png
+│   │   │   ├── doc06_p001.png
+│   │   │   ├── doc06_p002.png
+│   │   │   ├── doc07_p001.png
+│   │   │   ├── doc08_p001.png
+│   │   │   ├── doc09_p001.png
+│   │   │   ├── doc09_p002.png
+│   │   │   ├── doc09_p003.png
+│   │   │   └── doc09_p004.png
+│   │   ├── regulations_images/
+│   │   │   ├── reg32bottom.png
+│   │   │   ├── regulations_01.png
+│   │   │   ├── regulations_02.png
+│   │   │   ├── regulations_03.png
+│   │   │   ├── regulations_04.png
+│   │   │   ├── regulations_05.png
+│   │   │   ├── regulations_06.png
+│   │   │   ├── regulations_07.png
+│   │   │   ├── regulations_08.png
+│   │   │   ├── regulations_09.png
+│   │   │   ├── regulations_10.png
+│   │   │   ├── regulations_11.png
+│   │   │   ├── regulations_12.png
+│   │   │   ├── regulations_13.png
+│   │   │   ├── regulations_14.png
+│   │   │   ├── regulations_15.png
+│   │   │   ├── regulations_16.png
+│   │   │   ├── regulations_17.png
+│   │   │   ├── regulations_18.png
+│   │   │   ├── regulations_19.png
+│   │   │   ├── regulations_20.png
+│   │   │   ├── regulations_21.png
+│   │   │   ├── regulations_22.png
+│   │   │   ├── regulations_23.png
+│   │   │   ├── regulations_24.png
+│   │   │   ├── regulations_25.png
+│   │   │   ├── regulations_26.png
+│   │   │   ├── regulations_27.png
+│   │   │   ├── regulations_28.png
+│   │   │   ├── regulations_29.png
+│   │   │   ├── regulations_30.png
+│   │   │   ├── regulations_31.png
+│   │   │   ├── regulations_32.png
+│   │   │   ├── stat10bottom.png
+│   │   │   ├── stat4bottom.png
+│   │   │   ├── statute_01.png
+│   │   │   ├── statute_02.png
+│   │   │   ├── statute_03.png
+│   │   │   ├── statute_04.png
+│   │   │   ├── statute_05.png
+│   │   │   ├── statute_06.png
+│   │   │   ├── statute_07.png
+│   │   │   ├── statute_08.png
+│   │   │   ├── statute_09.png
+│   │   │   ├── statute_10.png
+│   │   │   └── statute_11.png
+│   │   ├── verified_text/
+│   │   │   ├── CBE Law No. 194 of 2020.txt
+│   │   │   ├── CBEStatuteArabic.txt
+│   │   │   ├── ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.txt
+│   │   │   ├── New Presidential Decree No 609 for  2019 relating to the renewal of.txt
+│   │   │   ├── New Presidential Decree No 678 for 2019 relating to the formation of  the Board of Director.txt
+│   │   │   ├── New Presidential Decree No458 for  2018 adding the Deputy.txt
+│   │   │   ├── New Presidential Decree No677 for  2019 relating to the appointment.txt
+│   │   │   ├── New Presidential Decree No89 for  2017 relating to the formation.txt
+│   │   │   └── Presidential Decree No584 for 2021 establishing the Coordinating Council.txt
+│   │   ├── actualtext_test.pdf
+│   │   ├── apply_decree_review.py
+│   │   ├── CBE Law No. 194 of 2020.qa.json
+│   │   ├── CBEStatuteArabic.qa.json
+│   │   ├── correct_regulations_json.py
+│   │   ├── decode_long_law.py
+│   │   ├── decree_final_progress.log
+│   │   ├── ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.qa.json
+│   │   ├── final_report.json
+│   │   ├── finalize_dataset.py
+│   │   ├── law_final_progress.log
+│   │   ├── law_pages57_86_review.json
+│   │   ├── long_law_decoded_source.json
+│   │   ├── New Presidential Decree No 609 for  2019 relating to the renewal of.qa.json
+│   │   ├── New Presidential Decree No 678 for 2019 relating to the formation of  the Board of Director.qa.json
+│   │   ├── New Presidential Decree No17 for 2005 establishing the Coordinating Council.qa.json
+│   │   ├── New Presidential Decree No458 for  2018 adding the Deputy.qa.json
+│   │   ├── New Presidential Decree No677 for  2019 relating to the appointment.qa.json
+│   │   ├── New Presidential Decree No89 for  2017 relating to the formation.qa.json
+│   │   ├── position_text.py
+│   │   ├── rebuild_progress.log
+│   │   ├── repair_dataset.py
+│   │   ├── repair_dataset_base14_backup.py
+│   │   ├── repair_dataset_test_backup.py
+│   │   ├── repair_dataset_type3_experiment.py
+│   │   ├── review_decrees.json
+│   │   ├── review_long_law.json
+│   │   ├── review_regulations.json
+│   │   ├── review_statute.json
+│   │   ├── searchability_checks.json
+│   │   ├── suppress_test.pdf
+│   │   ├── text_layer_test.pdf
+│   │   ├── unicode_actualrev_test.pdf
+│   │   ├── unicode_font_test.pdf
+│   │   ├── unicode_noactual_test.pdf
+│   │   ├── unicode_rev_test.pdf
+│   │   ├── words_ltrpos_test.pdf
+│   │   ├── words_perline_test.pdf
+│   │   └── words_rtlpos_test.pdf
+│   ├── per_category/
+│   │   ├── Circulars.xlsx
+│   │   └── Monetary_Policy_Inflation.xlsx
+│   ├── banking_laws_setup.log
+│   ├── banking_laws_validation.json
+│   ├── block_details.csv
+│   ├── comparison_results.json
+│   ├── legacy-results.zip
+│   └── metrics_summary.xlsx
+├── runs/
+│   ├── legacy/
+│   │   ├── contextual/
+│   │   │   ├── checkpoint.sqlite3
+│   │   │   └── checkpoint.sqlite3.lock
+│   │   ├── master/
+│   │   │   ├── baseline.jsonl
+│   │   │   ├── checkpoint.sqlite3
+│   │   │   ├── checkpoint.sqlite3.lock
+│   │   │   ├── contextualized.jsonl
+│   │   │   ├── failures.json
+│   │   │   ├── inventory.json
+│   │   │   ├── pilot_review.md
+│   │   │   ├── report.json
+│   │   │   ├── scopes.json
+│   │   │   └── usage.json
+│   │   └── master_bge_v2/
+│   │       ├── codex_batches/
+│   │       │   ├── batch_000.contexts.json
+│   │       │   ├── batch_000.json
+│   │       │   ├── batch_001.contexts.json
+│   │       │   ├── batch_001.json
+│   │       │   ├── batch_002.contexts.json
+│   │       │   ├── batch_002.json
+│   │       │   ├── batch_003.contexts.json
+│   │       │   ├── batch_003.json
+│   │       │   ├── batch_004.contexts.json
+│   │       │   ├── batch_004.json
+│   │       │   ├── batch_005.contexts.json
+│   │       │   ├── batch_005.json
+│   │       │   ├── batch_006.contexts.json
+│   │       │   ├── batch_006.json
+│   │       │   ├── batch_007.contexts.json
+│   │       │   ├── batch_007.json
+│   │       │   ├── batch_008.contexts.json
+│   │       │   ├── batch_008.json
+│   │       │   ├── batch_009.contexts.json
+│   │       │   ├── batch_009.json
+│   │       │   ├── batch_010.contexts.json
+│   │       │   ├── batch_010.json
+│   │       │   ├── batch_011.contexts.json
+│   │       │   ├── batch_011.json
+│   │       │   ├── batch_012.contexts.json
+│   │       │   ├── batch_012.json
+│   │       │   ├── batch_013.contexts.json
+│   │       │   ├── batch_013.json
+│   │       │   ├── batch_014.contexts.json
+│   │       │   ├── batch_014.json
+│   │       │   ├── batch_015.contexts.json
+│   │       │   ├── batch_015.json
+│   │       │   ├── batch_016.contexts.json
+│   │       │   ├── batch_016.json
+│   │       │   ├── batch_017.contexts.json
+│   │       │   ├── batch_017.json
+│   │       │   ├── batch_018.contexts.json
+│   │       │   ├── batch_018.json
+│   │       │   ├── batch_019.contexts.json
+│   │       │   ├── batch_019.json
+│   │       │   ├── batch_020.contexts.json
+│   │       │   ├── batch_020.json
+│   │       │   ├── batch_021.contexts.json
+│   │       │   ├── batch_021.json
+│   │       │   ├── batch_022.contexts.json
+│   │       │   ├── batch_022.json
+│   │       │   ├── batch_023.contexts.json
+│   │       │   ├── batch_023.json
+│   │       │   ├── batch_024.contexts.json
+│   │       │   ├── batch_024.json
+│   │       │   ├── batch_025.contexts.json
+│   │       │   ├── batch_025.json
+│   │       │   ├── batch_026.contexts.json
+│   │       │   ├── batch_026.json
+│   │       │   ├── batch_027.contexts.json
+│   │       │   ├── batch_027.json
+│   │       │   ├── batch_028.contexts.json
+│   │       │   ├── batch_028.json
+│   │       │   ├── batch_029.contexts.json
+│   │       │   ├── batch_029.json
+│   │       │   ├── batch_030.contexts.json
+│   │       │   ├── batch_030.json
+│   │       │   ├── batch_031.contexts.json
+│   │       │   ├── batch_031.json
+│   │       │   ├── batch_032.contexts.json
+│   │       │   ├── batch_032.json
+│   │       │   ├── batch_033.contexts.json
+│   │       │   ├── batch_033.json
+│   │       │   ├── batch_034.contexts.json
+│   │       │   ├── batch_034.json
+│   │       │   ├── batch_035.contexts.json
+│   │       │   ├── batch_035.json
+│   │       │   ├── batch_036.contexts.json
+│   │       │   ├── batch_036.json
+│   │       │   ├── batch_037.contexts.json
+│   │       │   ├── batch_037.json
+│   │       │   ├── batch_038.contexts.json
+│   │       │   ├── batch_038.json
+│   │       │   ├── batch_039.contexts.json
+│   │       │   ├── batch_039.json
+│   │       │   ├── batch_040.contexts.json
+│   │       │   ├── batch_040.json
+│   │       │   ├── batch_041.contexts.json
+│   │       │   ├── batch_041.json
+│   │       │   ├── batch_042.contexts.json
+│   │       │   ├── batch_042.json
+│   │       │   ├── batch_043.contexts.json
+│   │       │   ├── batch_043.json
+│   │       │   ├── batch_044.contexts.json
+│   │       │   ├── batch_044.json
+│   │       │   ├── batch_045.contexts.json
+│   │       │   ├── batch_045.json
+│   │       │   ├── batch_046.contexts.json
+│   │       │   ├── batch_046.json
+│   │       │   ├── batch_047.contexts.json
+│   │       │   ├── batch_047.json
+│   │       │   ├── batch_048.contexts.json
+│   │       │   ├── batch_048.json
+│   │       │   ├── batch_049.contexts.json
+│   │       │   ├── batch_049.json
+│   │       │   ├── batch_050.contexts.json
+│   │       │   ├── batch_050.json
+│   │       │   ├── batch_051.contexts.json
+│   │       │   ├── batch_051.json
+│   │       │   ├── batch_052.contexts.json
+│   │       │   ├── batch_052.json
+│   │       │   ├── batch_053.contexts.json
+│   │       │   ├── batch_053.json
+│   │       │   ├── batch_054.contexts.json
+│   │       │   ├── batch_054.json
+│   │       │   ├── batch_055.contexts.json
+│   │       │   ├── batch_055.json
+│   │       │   ├── batch_056.contexts.json
+│   │       │   ├── batch_056.json
+│   │       │   ├── batch_057.contexts.json
+│   │       │   ├── batch_057.json
+│   │       │   ├── batch_058.contexts.json
+│   │       │   ├── batch_058.json
+│   │       │   ├── batch_059.contexts.json
+│   │       │   ├── batch_059.json
+│   │       │   ├── batch_060.contexts.json
+│   │       │   ├── batch_060.json
+│   │       │   ├── batch_061.contexts.json
+│   │       │   ├── batch_061.json
+│   │       │   ├── batch_062.contexts.json
+│   │       │   ├── batch_062.json
+│   │       │   ├── batch_063.contexts.json
+│   │       │   ├── batch_063.json
+│   │       │   ├── batch_064.contexts.json
+│   │       │   ├── batch_064.json
+│   │       │   ├── batch_065.contexts.json
+│   │       │   ├── batch_065.json
+│   │       │   ├── batch_066.contexts.json
+│   │       │   ├── batch_066.json
+│   │       │   ├── batch_067.contexts.json
+│   │       │   ├── batch_067.json
+│   │       │   ├── batch_068.contexts.json
+│   │       │   ├── batch_068.json
+│   │       │   ├── batch_069.contexts.json
+│   │       │   ├── batch_069.json
+│   │       │   ├── batch_070.contexts.json
+│   │       │   ├── batch_070.json
+│   │       │   ├── batch_071.contexts.json
+│   │       │   ├── batch_071.json
+│   │       │   ├── batch_072.contexts.json
+│   │       │   ├── batch_072.json
+│   │       │   ├── batch_073.contexts.json
+│   │       │   ├── batch_073.json
+│   │       │   ├── batch_074.contexts.json
+│   │       │   ├── batch_074.json
+│   │       │   ├── batch_075.contexts.json
+│   │       │   ├── batch_075.json
+│   │       │   ├── batch_076.contexts.json
+│   │       │   ├── batch_076.json
+│   │       │   ├── batch_077.contexts.json
+│   │       │   ├── batch_077.json
+│   │       │   ├── batch_078.contexts.json
+│   │       │   ├── batch_078.json
+│   │       │   ├── batch_079.contexts.json
+│   │       │   ├── batch_079.json
+│   │       │   ├── batch_080.contexts.json
+│   │       │   ├── batch_080.json
+│   │       │   ├── batch_081.contexts.json
+│   │       │   ├── batch_081.json
+│   │       │   ├── batch_082.contexts.json
+│   │       │   ├── batch_082.json
+│   │       │   ├── batch_083.contexts.json
+│   │       │   ├── batch_083.json
+│   │       │   ├── batch_084.contexts.json
+│   │       │   ├── batch_084.json
+│   │       │   ├── batch_085.contexts.json
+│   │       │   ├── batch_085.json
+│   │       │   ├── batch_086.contexts.json
+│   │       │   ├── batch_086.json
+│   │       │   ├── batch_087.contexts.json
+│   │       │   ├── batch_087.json
+│   │       │   ├── batch_088.contexts.json
+│   │       │   ├── batch_088.json
+│   │       │   ├── batch_089.contexts.json
+│   │       │   ├── batch_089.json
+│   │       │   ├── batch_090.contexts.json
+│   │       │   ├── batch_090.json
+│   │       │   ├── batch_091.contexts.json
+│   │       │   ├── batch_091.json
+│   │       │   ├── batch_092.contexts.json
+│   │       │   ├── batch_092.json
+│   │       │   ├── batch_093.contexts.json
+│   │       │   ├── batch_093.json
+│   │       │   ├── batch_094.contexts.json
+│   │       │   ├── batch_094.json
+│   │       │   ├── batch_095.contexts.json
+│   │       │   ├── batch_095.json
+│   │       │   ├── batch_096.contexts.json
+│   │       │   ├── batch_096.json
+│   │       │   ├── batch_097.contexts.json
+│   │       │   ├── batch_097.json
+│   │       │   ├── batch_098.contexts.json
+│   │       │   ├── batch_098.json
+│   │       │   ├── batch_099.contexts.json
+│   │       │   ├── batch_099.json
+│   │       │   ├── batch_100.contexts.json
+│   │       │   ├── batch_100.json
+│   │       │   ├── batch_101.contexts.json
+│   │       │   ├── batch_101.json
+│   │       │   ├── batch_102.contexts.json
+│   │       │   ├── batch_102.json
+│   │       │   ├── batch_103.contexts.json
+│   │       │   ├── batch_103.json
+│   │       │   ├── batch_104.contexts.json
+│   │       │   ├── batch_104.json
+│   │       │   ├── batch_105.contexts.json
+│   │       │   ├── batch_105.json
+│   │       │   ├── batch_106.contexts.json
+│   │       │   ├── batch_106.json
+│   │       │   ├── batch_107.contexts.json
+│   │       │   ├── batch_107.json
+│   │       │   ├── batch_108.contexts.json
+│   │       │   ├── batch_108.json
+│   │       │   ├── batch_109.contexts.json
+│   │       │   ├── batch_109.json
+│   │       │   ├── batch_110.contexts.json
+│   │       │   ├── batch_110.json
+│   │       │   ├── batch_111.contexts.json
+│   │       │   ├── batch_111.json
+│   │       │   ├── batch_112.contexts.json
+│   │       │   ├── batch_112.json
+│   │       │   ├── batch_113.contexts.json
+│   │       │   ├── batch_113.json
+│   │       │   ├── batch_114.contexts.json
+│   │       │   ├── batch_114.json
+│   │       │   ├── batch_115.contexts.json
+│   │       │   ├── batch_115.json
+│   │       │   ├── batch_116.contexts.json
+│   │       │   ├── batch_116.json
+│   │       │   ├── batch_117.contexts.json
+│   │       │   ├── batch_117.json
+│   │       │   ├── batch_118.contexts.json
+│   │       │   ├── batch_118.json
+│   │       │   ├── batch_119.contexts.json
+│   │       │   ├── batch_119.json
+│   │       │   ├── batch_120.contexts.json
+│   │       │   ├── batch_120.json
+│   │       │   ├── batch_121.contexts.json
+│   │       │   ├── batch_121.json
+│   │       │   ├── batch_122.contexts.json
+│   │       │   ├── batch_122.json
+│   │       │   ├── batch_123.contexts.json
+│   │       │   ├── batch_123.json
+│   │       │   ├── batch_124.contexts.json
+│   │       │   ├── batch_124.json
+│   │       │   ├── batch_125.contexts.json
+│   │       │   ├── batch_125.json
+│   │       │   ├── batch_126.contexts.json
+│   │       │   ├── batch_126.json
+│   │       │   ├── batch_127.contexts.json
+│   │       │   ├── batch_127.json
+│   │       │   ├── batch_128.contexts.json
+│   │       │   ├── batch_128.json
+│   │       │   ├── batch_129.contexts.json
+│   │       │   ├── batch_129.json
+│   │       │   ├── batch_130.contexts.json
+│   │       │   ├── batch_130.json
+│   │       │   ├── batch_131.contexts.json
+│   │       │   ├── batch_131.json
+│   │       │   ├── batch_132.contexts.json
+│   │       │   ├── batch_132.json
+│   │       │   ├── batch_133.contexts.json
+│   │       │   ├── batch_133.json
+│   │       │   ├── batch_134.contexts.json
+│   │       │   ├── batch_134.json
+│   │       │   ├── batch_135.contexts.json
+│   │       │   ├── batch_135.json
+│   │       │   ├── batch_136.contexts.json
+│   │       │   ├── batch_136.json
+│   │       │   ├── batch_137.contexts.json
+│   │       │   ├── batch_137.json
+│   │       │   ├── batch_138.contexts.json
+│   │       │   ├── batch_138.json
+│   │       │   ├── batch_139.contexts.json
+│   │       │   ├── batch_139.json
+│   │       │   ├── batch_140.contexts.json
+│   │       │   ├── batch_140.json
+│   │       │   ├── batch_141.contexts.json
+│   │       │   ├── batch_141.json
+│   │       │   ├── batch_142.contexts.json
+│   │       │   ├── batch_142.json
+│   │       │   ├── batch_143.contexts.json
+│   │       │   ├── batch_143.json
+│   │       │   ├── batch_144.contexts.json
+│   │       │   ├── batch_144.json
+│   │       │   ├── batch_145.contexts.json
+│   │       │   ├── batch_145.json
+│   │       │   ├── batch_146.contexts.json
+│   │       │   ├── batch_146.json
+│   │       │   ├── batch_147.contexts.json
+│   │       │   ├── batch_147.json
+│   │       │   ├── batch_148.contexts.json
+│   │       │   ├── batch_148.json
+│   │       │   ├── batch_149.contexts.json
+│   │       │   ├── batch_149.json
+│   │       │   ├── batch_150.contexts.json
+│   │       │   ├── batch_150.json
+│   │       │   ├── batch_151.contexts.json
+│   │       │   ├── batch_151.json
+│   │       │   ├── batch_152.contexts.json
+│   │       │   ├── batch_152.json
+│   │       │   ├── batch_153.contexts.json
+│   │       │   ├── batch_153.json
+│   │       │   ├── batch_154.contexts.json
+│   │       │   ├── batch_154.json
+│   │       │   ├── batch_155.contexts.json
+│   │       │   ├── batch_155.json
+│   │       │   ├── batch_156.contexts.json
+│   │       │   ├── batch_156.json
+│   │       │   ├── batch_157.contexts.json
+│   │       │   ├── batch_157.json
+│   │       │   ├── batch_158.contexts.json
+│   │       │   ├── batch_158.json
+│   │       │   ├── batch_159.contexts.json
+│   │       │   ├── batch_159.json
+│   │       │   ├── batch_160.contexts.json
+│   │       │   ├── batch_160.json
+│   │       │   ├── batch_161.contexts.json
+│   │       │   ├── batch_161.json
+│   │       │   ├── batch_162.contexts.json
+│   │       │   ├── batch_162.json
+│   │       │   ├── batch_163.contexts.json
+│   │       │   ├── batch_163.json
+│   │       │   ├── batch_164.contexts.json
+│   │       │   ├── batch_164.json
+│   │       │   ├── batch_165.contexts.json
+│   │       │   ├── batch_165.json
+│   │       │   ├── batch_166.contexts.json
+│   │       │   ├── batch_166.json
+│   │       │   ├── batch_167.contexts.json
+│   │       │   ├── batch_167.json
+│   │       │   ├── batch_168.contexts.json
+│   │       │   ├── batch_168.json
+│   │       │   ├── batch_169.contexts.json
+│   │       │   ├── batch_169.json
+│   │       │   ├── batch_170.contexts.json
+│   │       │   ├── batch_170.json
+│   │       │   ├── batch_171.contexts.json
+│   │       │   ├── batch_171.json
+│   │       │   ├── batch_172.contexts.json
+│   │       │   ├── batch_172.json
+│   │       │   ├── batch_173.contexts.json
+│   │       │   ├── batch_173.json
+│   │       │   ├── batch_174.contexts.json
+│   │       │   ├── batch_174.json
+│   │       │   ├── batch_175.contexts.json
+│   │       │   ├── batch_175.json
+│   │       │   ├── batch_176.contexts.json
+│   │       │   ├── batch_176.json
+│   │       │   ├── batch_177.contexts.json
+│   │       │   ├── batch_177.json
+│   │       │   ├── batch_178.contexts.json
+│   │       │   ├── batch_178.json
+│   │       │   ├── batch_179.contexts.json
+│   │       │   ├── batch_179.json
+│   │       │   ├── batch_180.contexts.json
+│   │       │   ├── batch_180.json
+│   │       │   ├── batch_181.contexts.json
+│   │       │   ├── batch_181.json
+│   │       │   ├── batch_182.contexts.json
+│   │       │   ├── batch_182.json
+│   │       │   ├── batch_183.contexts.json
+│   │       │   ├── batch_183.json
+│   │       │   ├── batch_184.contexts.json
+│   │       │   ├── batch_184.json
+│   │       │   ├── batch_185.contexts.json
+│   │       │   ├── batch_185.json
+│   │       │   ├── batch_186.contexts.json
+│   │       │   ├── batch_186.json
+│   │       │   ├── batch_187.contexts.json
+│   │       │   ├── batch_187.json
+│   │       │   ├── batch_188.contexts.json
+│   │       │   ├── batch_188.json
+│   │       │   ├── batch_189.contexts.json
+│   │       │   ├── batch_189.json
+│   │       │   ├── batch_190.contexts.json
+│   │       │   ├── batch_190.json
+│   │       │   ├── batch_191.contexts.json
+│   │       │   ├── batch_191.json
+│   │       │   ├── batch_192.contexts.json
+│   │       │   ├── batch_192.json
+│   │       │   ├── batch_193.contexts.json
+│   │       │   ├── batch_193.json
+│   │       │   ├── batch_194.contexts.json
+│   │       │   ├── batch_194.json
+│   │       │   ├── batch_195.contexts.json
+│   │       │   ├── batch_195.json
+│   │       │   ├── batch_196.contexts.json
+│   │       │   ├── batch_196.json
+│   │       │   ├── batch_197.contexts.json
+│   │       │   ├── batch_197.json
+│   │       │   ├── batch_198.contexts.json
+│   │       │   ├── batch_198.json
+│   │       │   ├── batch_199.contexts.json
+│   │       │   ├── batch_199.json
+│   │       │   ├── batch_200.contexts.json
+│   │       │   ├── batch_200.json
+│   │       │   ├── batch_201.contexts.json
+│   │       │   ├── batch_201.json
+│   │       │   ├── batch_202.contexts.json
+│   │       │   ├── batch_202.json
+│   │       │   ├── batch_203.contexts.json
+│   │       │   ├── batch_203.json
+│   │       │   ├── batch_204.contexts.json
+│   │       │   ├── batch_204.json
+│   │       │   ├── batch_205.contexts.json
+│   │       │   ├── batch_205.json
+│   │       │   ├── batch_206.contexts.json
+│   │       │   ├── batch_206.json
+│   │       │   ├── batch_207.contexts.json
+│   │       │   ├── batch_207.json
+│   │       │   ├── batch_208.contexts.json
+│   │       │   ├── batch_208.json
+│   │       │   ├── batch_209.contexts.json
+│   │       │   ├── batch_209.json
+│   │       │   ├── batch_210.contexts.json
+│   │       │   ├── batch_210.json
+│   │       │   ├── batch_211.contexts.json
+│   │       │   ├── batch_211.json
+│   │       │   ├── batch_212.contexts.json
+│   │       │   ├── batch_212.json
+│   │       │   ├── batch_213.contexts.json
+│   │       │   ├── batch_213.json
+│   │       │   ├── batch_214.contexts.json
+│   │       │   ├── batch_214.json
+│   │       │   ├── batch_215.contexts.json
+│   │       │   ├── batch_215.json
+│   │       │   ├── batch_216.contexts.json
+│   │       │   ├── batch_216.json
+│   │       │   ├── batch_217.contexts.json
+│   │       │   ├── batch_217.json
+│   │       │   ├── batch_218.contexts.json
+│   │       │   ├── batch_218.json
+│   │       │   ├── batch_219.contexts.json
+│   │       │   ├── batch_219.json
+│   │       │   ├── batch_220.contexts.json
+│   │       │   ├── batch_220.json
+│   │       │   ├── batch_221.contexts.json
+│   │       │   ├── batch_221.json
+│   │       │   ├── batch_222.contexts.json
+│   │       │   ├── batch_222.json
+│   │       │   ├── batch_223.contexts.json
+│   │       │   ├── batch_223.json
+│   │       │   ├── batch_224.contexts.json
+│   │       │   ├── batch_224.json
+│   │       │   ├── batch_225.contexts.json
+│   │       │   ├── batch_225.json
+│   │       │   ├── batch_226.contexts.json
+│   │       │   ├── batch_226.json
+│   │       │   ├── batch_227.contexts.json
+│   │       │   ├── batch_227.json
+│   │       │   ├── batch_228.contexts.json
+│   │       │   ├── batch_228.json
+│   │       │   ├── batch_229.contexts.json
+│   │       │   ├── batch_229.json
+│   │       │   ├── batch_230.contexts.json
+│   │       │   ├── batch_230.json
+│   │       │   ├── batch_231.contexts.json
+│   │       │   ├── batch_231.json
+│   │       │   ├── batch_232.contexts.json
+│   │       │   ├── batch_232.json
+│   │       │   ├── batch_233.contexts.json
+│   │       │   ├── batch_233.json
+│   │       │   ├── batch_234.contexts.json
+│   │       │   ├── batch_234.json
+│   │       │   ├── batch_235.contexts.json
+│   │       │   ├── batch_235.json
+│   │       │   ├── batch_236.contexts.json
+│   │       │   ├── batch_236.json
+│   │       │   ├── batch_237.contexts.json
+│   │       │   ├── batch_237.json
+│   │       │   ├── batch_238.contexts.json
+│   │       │   ├── batch_238.json
+│   │       │   ├── batch_239.contexts.json
+│   │       │   ├── batch_239.json
+│   │       │   ├── batch_240.contexts.json
+│   │       │   ├── batch_240.json
+│   │       │   ├── batch_241.contexts.json
+│   │       │   ├── batch_241.json
+│   │       │   ├── batch_242.contexts.json
+│   │       │   ├── batch_242.json
+│   │       │   ├── batch_243.contexts.json
+│   │       │   ├── batch_243.json
+│   │       │   ├── batch_244.contexts.json
+│   │       │   ├── batch_244.json
+│   │       │   ├── batch_245.contexts.json
+│   │       │   ├── batch_245.json
+│   │       │   ├── batch_246.contexts.json
+│   │       │   ├── batch_246.json
+│   │       │   ├── batch_247.contexts.json
+│   │       │   ├── batch_247.json
+│   │       │   ├── batch_248.contexts.json
+│   │       │   ├── batch_248.json
+│   │       │   ├── batch_249.contexts.json
+│   │       │   ├── batch_249.json
+│   │       │   ├── batch_250.contexts.json
+│   │       │   ├── batch_250.json
+│   │       │   ├── batch_251.contexts.json
+│   │       │   ├── batch_251.json
+│   │       │   ├── batch_252.contexts.json
+│   │       │   ├── batch_252.json
+│   │       │   ├── batch_253.contexts.json
+│   │       │   ├── batch_253.json
+│   │       │   ├── batch_254.contexts.json
+│   │       │   ├── batch_254.json
+│   │       │   ├── batch_255.contexts.json
+│   │       │   ├── batch_255.json
+│   │       │   ├── batch_256.contexts.json
+│   │       │   ├── batch_256.json
+│   │       │   ├── batch_257.contexts.json
+│   │       │   ├── batch_257.json
+│   │       │   ├── batch_258.contexts.json
+│   │       │   ├── batch_258.json
+│   │       │   ├── batch_259.contexts.json
+│   │       │   ├── batch_259.json
+│   │       │   ├── batch_260.contexts.json
+│   │       │   ├── batch_260.json
+│   │       │   ├── batch_261.contexts.json
+│   │       │   ├── batch_261.json
+│   │       │   ├── batch_262.contexts.json
+│   │       │   ├── batch_262.json
+│   │       │   ├── batch_263.contexts.json
+│   │       │   ├── batch_263.json
+│   │       │   ├── batch_264.contexts.json
+│   │       │   ├── batch_264.json
+│   │       │   ├── batch_265.contexts.json
+│   │       │   ├── batch_265.json
+│   │       │   ├── batch_266.contexts.json
+│   │       │   ├── batch_266.json
+│   │       │   ├── batch_267.contexts.json
+│   │       │   ├── batch_267.json
+│   │       │   ├── batch_268.contexts.json
+│   │       │   ├── batch_268.json
+│   │       │   ├── batch_269.contexts.json
+│   │       │   ├── batch_269.json
+│   │       │   ├── batch_270.contexts.json
+│   │       │   ├── batch_270.json
+│   │       │   ├── batch_271.contexts.json
+│   │       │   ├── batch_271.json
+│   │       │   ├── batch_272.contexts.json
+│   │       │   ├── batch_272.json
+│   │       │   ├── batch_273.contexts.json
+│   │       │   ├── batch_273.json
+│   │       │   ├── batch_274.contexts.json
+│   │       │   ├── batch_274.json
+│   │       │   ├── batch_275.contexts.json
+│   │       │   ├── batch_275.json
+│   │       │   ├── batch_276.contexts.json
+│   │       │   ├── batch_276.json
+│   │       │   ├── batch_277.contexts.json
+│   │       │   ├── batch_277.json
+│   │       │   ├── batch_278.contexts.json
+│   │       │   ├── batch_278.json
+│   │       │   ├── batch_279.contexts.json
+│   │       │   ├── batch_279.json
+│   │       │   ├── batch_280.contexts.json
+│   │       │   ├── batch_280.json
+│   │       │   ├── batch_281.contexts.json
+│   │       │   ├── batch_281.json
+│   │       │   ├── batch_282.contexts.json
+│   │       │   ├── batch_282.json
+│   │       │   ├── batch_283.contexts.json
+│   │       │   ├── batch_283.json
+│   │       │   ├── batch_284.contexts.json
+│   │       │   ├── batch_284.json
+│   │       │   ├── batch_285.contexts.json
+│   │       │   ├── batch_285.json
+│   │       │   ├── batch_286.contexts.json
+│   │       │   ├── batch_286.json
+│   │       │   ├── batch_287.contexts.json
+│   │       │   ├── batch_287.json
+│   │       │   ├── batch_288.contexts.json
+│   │       │   ├── batch_288.json
+│   │       │   ├── batch_289.contexts.json
+│   │       │   ├── batch_289.json
+│   │       │   ├── batch_290.contexts.json
+│   │       │   ├── batch_290.json
+│   │       │   ├── batch_291.contexts.json
+│   │       │   ├── batch_291.json
+│   │       │   ├── batch_292.contexts.json
+│   │       │   ├── batch_292.json
+│   │       │   ├── batch_293.contexts.json
+│   │       │   ├── batch_293.json
+│   │       │   ├── batch_294.contexts.json
+│   │       │   ├── batch_294.json
+│   │       │   ├── batch_295.contexts.json
+│   │       │   ├── batch_295.json
+│   │       │   ├── batch_296.contexts.json
+│   │       │   ├── batch_296.json
+│   │       │   ├── batch_297.contexts.json
+│   │       │   ├── batch_297.json
+│   │       │   ├── batch_298.contexts.json
+│   │       │   ├── batch_298.json
+│   │       │   ├── batch_299.contexts.json
+│   │       │   ├── batch_299.json
+│   │       │   ├── batch_300.contexts.json
+│   │       │   ├── batch_300.json
+│   │       │   ├── batch_301.contexts.json
+│   │       │   ├── batch_301.json
+│   │       │   ├── batch_302.contexts.json
+│   │       │   ├── batch_302.json
+│   │       │   ├── batch_303.contexts.json
+│   │       │   ├── batch_303.json
+│   │       │   ├── batch_304.contexts.json
+│   │       │   ├── batch_304.json
+│   │       │   ├── batch_305.contexts.json
+│   │       │   ├── batch_305.json
+│   │       │   ├── batch_306.contexts.json
+│   │       │   ├── batch_306.json
+│   │       │   ├── batch_307.contexts.json
+│   │       │   ├── batch_307.json
+│   │       │   ├── batch_308.contexts.json
+│   │       │   ├── batch_308.json
+│   │       │   ├── batch_309.contexts.json
+│   │       │   ├── batch_309.json
+│   │       │   ├── batch_310.contexts.json
+│   │       │   ├── batch_310.json
+│   │       │   ├── batch_311.contexts.json
+│   │       │   ├── batch_311.json
+│   │       │   ├── batch_312.contexts.json
+│   │       │   ├── batch_312.json
+│   │       │   ├── batch_313.contexts.json
+│   │       │   ├── batch_313.json
+│   │       │   ├── batch_314.contexts.json
+│   │       │   ├── batch_314.json
+│   │       │   ├── batch_315.contexts.json
+│   │       │   ├── batch_315.json
+│   │       │   ├── batch_316.contexts.json
+│   │       │   ├── batch_316.json
+│   │       │   ├── batch_317.contexts.json
+│   │       │   ├── batch_317.json
+│   │       │   ├── batch_318.contexts.json
+│   │       │   ├── batch_318.json
+│   │       │   ├── batch_319.contexts.json
+│   │       │   ├── batch_319.json
+│   │       │   ├── batch_320.contexts.json
+│   │       │   ├── batch_320.json
+│   │       │   ├── batch_321.contexts.json
+│   │       │   ├── batch_321.json
+│   │       │   ├── batch_322.contexts.json
+│   │       │   ├── batch_322.json
+│   │       │   ├── batch_323.contexts.json
+│   │       │   ├── batch_323.json
+│   │       │   ├── batch_324.contexts.json
+│   │       │   ├── batch_324.json
+│   │       │   ├── batch_325.contexts.json
+│   │       │   ├── batch_325.json
+│   │       │   ├── batch_326.contexts.json
+│   │       │   ├── batch_326.json
+│   │       │   ├── batch_327.contexts.json
+│   │       │   ├── batch_327.json
+│   │       │   ├── experiment.json
+│   │       │   └── manifest.json
+│   │       ├── historical_external_api/
+│   │       │   ├── contextualized.jsonl
+│   │       │   ├── failures.json
+│   │       │   ├── report.json
+│   │       │   └── usage.json
+│   │       ├── active_input_manifest.json
+│   │       ├── baseline.jsonl
+│   │       ├── baseline_validation.json
+│   │       ├── checkpoint.sqlite3
+│   │       ├── checkpoint.sqlite3.lock
+│   │       ├── codex_checkpoint.sqlite3
+│   │       ├── codex_report.json
+│   │       ├── contextualized.codex.jsonl
+│   │       ├── contextualized.codex.partial.jsonl
+│   │       ├── contextualized.jsonl
+│   │       ├── failures.json
+│   │       ├── inventory.json
+│   │       ├── report.json
+│   │       ├── scopes.json
+│   │       └── usage.json
+│   └── README.md
+├── src/
+│   └── finroute/
+│       ├── api/
+│       │   └── __init__.py
+│       ├── chunking/
+│       │   ├── __init__.py
+│       │   ├── chunking.py
+│       │   ├── chunking_strategies.py
+│       │   ├── codex_contexts.py
+│       │   ├── codex_validation.py
+│       │   ├── context_checkpoint.py
+│       │   ├── context_providers.py
+│       │   ├── contextualize.py
+│       │   ├── export_chunk_files.py
+│       │   ├── late_chunking.py
+│       │   └── master.py
+│       ├── core/
+│       │   ├── schema_files/
+│       │   │   ├── chunk_input.schema.json
+│       │   │   └── contextual_chunk.schema.json
+│       │   ├── __init__.py
+│       │   ├── config.py
+│       │   ├── registry.py
+│       │   └── schemas.py
+│       ├── embeddings/
+│       │   ├── __init__.py
+│       │   ├── bge_m3.py
+│       │   └── embed_demo.py
+│       ├── evaluation/
+│       │   ├── __init__.py
+│       │   ├── chunking_eval.py
+│       │   ├── export_excel.py
+│       │   └── ingestion_eval.py
+│       ├── generation/
+│       │   └── __init__.py
+│       ├── ingestion/
+│       │   ├── schemas/
+│       │   │   ├── finroute_Ingestion_schema_V1.json
+│       │   │   ├── finroute_v4_2_lite.schema (1).json
+│       │   │   └── finroute_v4_2_lite.schema.json
+│       │   ├── __init__.py
+│       │   ├── arabic_table_fixer.py
+│       │   ├── docling_extractor.py
+│       │   ├── organizer.py
+│       │   ├── pipeline.py
+│       │   ├── validator.py
+│       │   └── vlm_enricher.py
+│       ├── retrieval/
+│       │   ├── __init__.py
+│       │   └── search_chunks.py
+│       ├── routing/
+│       │   └── __init__.py
+│       ├── stores/
+│       │   ├── __init__.py
+│       │   └── vector_store.py
+│       ├── __init__.py
+│       ├── __main__.py
+│       └── cli.py
+├── tests/
+│   ├── test_chunking_strategies.py
+│   ├── test_codex_contexts.py
+│   ├── test_contextual.py
+│   ├── test_contracts.py
+│   ├── test_embeddings_chunks.py
+│   ├── test_late_chunking.py
+│   └── test_master.py
+├── .gitattributes
+├── .gitignore
+├── ANTHROPIC_COOKBOOK_LICENSE.txt
+├── docker-compose.yml
+├── pyproject.toml
+├── README.md
+├── requirements-contextual.txt
+└── requirements.txt

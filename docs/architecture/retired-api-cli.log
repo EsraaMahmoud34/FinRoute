@@ -1,0 +1,1 @@
+External API execution has been retired. Use python -m finroute.chunking.codex_contexts assemble or python -m finroute.chunking.master contextualize for the Codex-authored dataset.

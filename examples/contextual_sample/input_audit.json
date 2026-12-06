@@ -1,0 +1,7 @@
+{
+  "parsed_documents_checked": 31,
+  "errors": [],
+  "duplicate_document_ids": [],
+  "generation_calls": 0,
+  "note": "Input parsing audit only; no full-dataset contextualization was run."
+}

@@ -1,0 +1,24 @@
+usage: finroute index [-h] [--chunks CHUNKS] [--qdrant-url QDRANT_URL]
+                      [--qdrant-api-key QDRANT_API_KEY]
+                      [--collection COLLECTION] [--model MODEL]
+                      [--device {cpu,cuda}] [--batch-size BATCH_SIZE]
+                      [--upsert-batch-size UPSERT_BATCH_SIZE]
+                      [--qdrant-timeout QDRANT_TIMEOUT] [--original-text]
+                      [--recreate]
+
+Embed FinRoute chunks and persist them in Qdrant
+
+options:
+  -h, --help            show this help message and exit
+  --chunks CHUNKS       Baseline or contextualized chunk JSONL
+  --qdrant-url QDRANT_URL
+  --qdrant-api-key QDRANT_API_KEY
+  --collection COLLECTION
+  --model MODEL
+  --device {cpu,cuda}
+  --batch-size BATCH_SIZE
+  --upsert-batch-size UPSERT_BATCH_SIZE
+  --qdrant-timeout QDRANT_TIMEOUT
+                        Qdrant request timeout in seconds
+  --original-text       Embed original_text rather than contextualized_text
+  --recreate            Delete and rebuild the target collection

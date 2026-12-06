@@ -1,0 +1,97 @@
+[
+  {
+    "path": "banking laws docs\\CBE Law No. 194 of 2020.pdf",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws docs\\CBE Law No. 194 of 2020.pdf",
+    "sha256": "a57db178865f4e02a6a0fe7835a747aea58b060101374e4ccd7a0e2fcd57e797"
+  },
+  {
+    "path": "banking laws docs\\CBEStatuteArabic.pdf",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws docs\\CBEStatuteArabic.pdf",
+    "sha256": "1d5a53494a97d878322131edd40311fc87d2b0d6a3953cb6d0ebd24d595d99ff"
+  },
+  {
+    "path": "banking laws docs\\ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.pdf",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws docs\\ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.pdf",
+    "sha256": "8a626d614db8f222d40a1c40380d17cef8d2cf5efa12366a8aa0c07faabba2cd"
+  },
+  {
+    "path": "banking laws docs\\New Presidential Decree No 609 for  2019 relating to the renewal of.pdf",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws docs\\New Presidential Decree No 609 for  2019 relating to the renewal of.pdf",
+    "sha256": "1e11e73730ce5e989b5f68f9a70db37b0bff27daaf843ad61736ea2b35891bd0"
+  },
+  {
+    "path": "banking laws docs\\New Presidential Decree No 678 for 2019 relating to the formation of  the Board of Director.pdf",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws docs\\New Presidential Decree No 678 for 2019 relating to the formation of  the Board of Director.pdf",
+    "sha256": "adcf9db9c4e02b124af913980e06d0841425cf3a7bfe236d8a8a39330ef6b163"
+  },
+  {
+    "path": "banking laws docs\\New Presidential Decree No17 for 2005 establishing the Coordinating Council.pdf",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws docs\\New Presidential Decree No17 for 2005 establishing the Coordinating Council.pdf",
+    "sha256": "e2156fe22c847bbb51c150555de4627c292af08d98adab23993757235a63ecff"
+  },
+  {
+    "path": "banking laws docs\\New Presidential Decree No458 for  2018 adding the Deputy.pdf",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws docs\\New Presidential Decree No458 for  2018 adding the Deputy.pdf",
+    "sha256": "83e03efe2500649edd1e1d21316291d51fc3e018d64afbfb7a041c89e19c3021"
+  },
+  {
+    "path": "banking laws docs\\New Presidential Decree No677 for  2019 relating to the appointment.pdf",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws docs\\New Presidential Decree No677 for  2019 relating to the appointment.pdf",
+    "sha256": "96138517cd58fdd7ef24453c48434e833e0876a8038f99336bd3091b031214bf"
+  },
+  {
+    "path": "banking laws docs\\New Presidential Decree No89 for  2017 relating to the formation.pdf",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws docs\\New Presidential Decree No89 for  2017 relating to the formation.pdf",
+    "sha256": "6806e4b0982a0df9d12c57423f1fad6ec139904f8cb496ade8de94c59ceef675"
+  },
+  {
+    "path": "banking laws\\CBE Law No. 194 of 2020.json",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws\\CBE Law No. 194 of 2020.json",
+    "sha256": "0ef0e62d104df5d6203541db1ddb96aebe37d382854fa33d569333ba71a30d11"
+  },
+  {
+    "path": "banking laws\\CBEStatuteArabic.json",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws\\CBEStatuteArabic.json",
+    "sha256": "6a08889f4be1607bc7ae3eaa01cb44ab6343d57af5001de15a3607411dbe9067"
+  },
+  {
+    "path": "banking laws\\ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws\\ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json",
+    "sha256": "98618a197eab90d749e18c70baefd5ac420b118e0351ee010760d2449a6d5806"
+  },
+  {
+    "path": "banking laws\\finroute_v4_2_lite.schema.json",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws\\finroute_v4_2_lite.schema.json",
+    "sha256": "c79c4c4f2afdf6f3ae8fee3073254571e5980c31b26e59b10b176fa7644ae284"
+  },
+  {
+    "path": "banking laws\\New Presidential Decree No 609 for  2019 relating to the renewal of.json",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws\\New Presidential Decree No 609 for  2019 relating to the renewal of.json",
+    "sha256": "d8cb01ee0fc33cbf247cb1b1ec240f03a12e2e7a32d534dcc3e3ef1e54e119a8"
+  },
+  {
+    "path": "banking laws\\New Presidential Decree No 678 for 2019 relating to the formation of  the Board of Director.json",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws\\New Presidential Decree No 678 for 2019 relating to the formation of  the Board of Director.json",
+    "sha256": "8919dec55d2f33b0dd2844589ca785dcfdbf0edef3c0af388697adfc1f01e054"
+  },
+  {
+    "path": "banking laws\\New Presidential Decree No17 for 2005 establishing the Coordinating Council.json",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws\\New Presidential Decree No17 for 2005 establishing the Coordinating Council.json",
+    "sha256": "98407fa495077979bc409bc8049a0ce430f69d4ee09b0467783f656cfda93b79"
+  },
+  {
+    "path": "banking laws\\New Presidential Decree No458 for  2018 adding the Deputy.json",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws\\New Presidential Decree No458 for  2018 adding the Deputy.json",
+    "sha256": "6be687a0cc10304c84c52c1aaf620bb2664a5ca343415dd8fa19f5a38665401c"
+  },
+  {
+    "path": "banking laws\\New Presidential Decree No677 for  2019 relating to the appointment.json",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws\\New Presidential Decree No677 for  2019 relating to the appointment.json",
+    "sha256": "11ad1a10d21129164eded21a8ebace8e81d4b101f60ae04efdd470d3dfbb2745"
+  },
+  {
+    "path": "banking laws\\New Presidential Decree No89 for  2017 relating to the formation.json",
+    "backup": "C:\\finroute\\FinRoute\\dataset_backups\\2026-11-28\\banking laws\\New Presidential Decree No89 for  2017 relating to the formation.json",
+    "sha256": "8d8a40ace6cec49fa7d8ae867c6a60d6b8d131930bcb23155eb856442b27d1d5"
+  }
+]

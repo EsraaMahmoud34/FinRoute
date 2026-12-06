@@ -1,0 +1,10 @@
+usage: finroute [-h]
+                {ingest,chunk,index,eval,search,contextualize,compare-chunkers,serve}
+
+FinRoute document processing and retrieval
+
+positional arguments:
+  {ingest,chunk,index,eval,search,contextualize,compare-chunkers,serve}
+
+options:
+  -h, --help            show this help message and exit

@@ -1,0 +1,6 @@
+usage: finroute ingest [-h]
+
+Run the existing ingestion pipeline with finroute.core.config settings.
+
+options:
+  -h, --help  show this help message and exit

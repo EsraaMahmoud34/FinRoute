@@ -11,4 +11,4 @@ Circulars and Regulations Book PDF folders are empty because no corresponding PD
 
 Source files are preserved byte-for-byte, including existing extraction and language metadata problems.
 `source_paths.json` maps the original source names in saved chunks and experiment manifests to their current JSON locations.
-Schema definitions belong in `document ingestion module/schemas/`, not in this raw dataset.
+Schema definitions belong in `src/finroute/ingestion/schemas/`, not in this raw dataset.

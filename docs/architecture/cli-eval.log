@@ -1,0 +1,17 @@
+usage: finroute eval [-h] [--truth-dir TRUTH_DIR] [--pred-dir PRED_DIR]
+                     [--results-dir RESULTS_DIR] [--include-figure-text]
+                     [--xlsx]
+                     [--low-accuracy-threshold LOW_ACCURACY_THRESHOLD]
+
+Compare ground-truth and extracted FinRoute JSON files
+
+options:
+  -h, --help            show this help message and exit
+  --truth-dir TRUTH_DIR
+  --pred-dir PRED_DIR
+  --results-dir RESULTS_DIR
+  --include-figure-text
+                        Evaluate figure descriptions with literal CER/WER
+                        instead of presence-only check
+  --xlsx                Automatically export Excel workbooks after comparison
+  --low-accuracy-threshold LOW_ACCURACY_THRESHOLD
