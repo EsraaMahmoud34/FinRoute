@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finroute"
+version = "0.1.0"
+description = "Budget-Aware Retrieval for Multilingual Financial Documents"
+requires-python = ">=3.11"
+dependencies = [
+  "jsonschema>=4.18,<5",
+  "pydantic>=2.6",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+ingestion = [
+  "docling",
+  "docling-parse",
+  "pypdfium2",
+  "Pillow",
+  "torch>=2.0",
+  "transformers>=5.0.0",
+  "openpyxl",
+  "rapidfuzz>=3.0.0",
+]
+retrieval = [
+  "FlagEmbedding>=1.2.10",
+  "numpy",
+  "qdrant-client>=1.13,<2",
+  "sentencepiece>=0.2.3,<0.3",
+  "langchain-text-splitters==1.2.0",
+]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+finroute = "finroute.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Local datasets & large artifacts (keep directory structure, ignore binaries/JSONs)
+data/documents/
+data/extracted_json/
+data/ground_truth/
+qdrant_storage/
+runs/
+.pytest_cache/

@@ -1,0 +1,27 @@
+paths:
+  data_root: data
+  documents_dir: data/documents
+  output_dir: data/extracted_json
+  ground_truth_dir: data/ground_truth
+  benchmarks_dir: data/benchmarks
+  results_dir: results
+  runs_dir: runs
+  schema_path: schemas/finroute_v4_2_lite.schema (1).json
+
+ingestion:
+  categories: null
+  use_ocr: false
+  use_vlm: true
+  use_vlm_for_low_text_pages: true
+  use_vlm_for_arabic_number_dense_pages: true
+  low_text_char_threshold: 30
+  arabic_number_density_threshold: 4
+  save_figure_crops: true
+  image_scale: 2.0
+  max_pages: 200
+  skip_existing: true
+  include_headers_footers: true
+  fix_split_numbers: true
+  fix_arabic_tables: true
+  vlm_device: auto
+  vlm_max_new_tokens: 1024
