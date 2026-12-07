@@ -1,0 +1,149 @@
+{
+  "document_id": "bfe4948113ac8ce84b41",
+  "chunk_id": "bfe4948113ac8ce84b41:00000424-00000549:8d03504d9a5d",
+  "language": "ar",
+  "original_text": "(المادة الثانية)\n\nيلغى قرار رئيس الجمهورية رقم ٥٩ لسنة ١٩٩٣ المشار إليه، كما يلغى كل حكم يخالف أحكام النظام الأساسي المرفق.\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/CBEStatuteArabic.json",
+    "char_start": 424,
+    "char_end": 549,
+    "page_numbers": [
+      1
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "(المادة الثانية)",
+        "start": 424,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "(المادة الثانية)"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 424,
+        "end": 440,
+        "section": "(المادة الثانية)",
+        "page_no": 1,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "(المادة الثانية)"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "(المادة الثانية)",
+            "start": 424,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 442,
+        "end": 547,
+        "section": "(المادة الثانية)",
+        "page_no": 1,
+        "block_index": 10,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يلغى قرار رئيس الجمهورية رقم ٥٩ لسنة ١٩٩٣ المشار إليه، كما يلغى كل حكم يخالف أحكام النظام الأساسي المرفق."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "(المادة الثانية)",
+            "start": 424,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 38,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تتناول المادة الثانية من قرار رئيس الجمهورية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري إلغاء القرار السابق رقم ٥٩ لسنة ١٩٩٣ والأحكام المخالفة للنظام المرفق.",
+  "contextualized_text": "تتناول المادة الثانية من قرار رئيس الجمهورية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري إلغاء القرار السابق رقم ٥٩ لسنة ١٩٩٣ والأحكام المخالفة للنظام المرفق.\n\n(المادة الثانية)\n\nيلغى قرار رئيس الجمهورية رقم ٥٩ لسنة ١٩٩٣ المشار إليه، كما يلغى كل حكم يخالف أحكام النظام الأساسي المرفق.\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "45511d7d8396adfe6edf292b1ba8e83baf439c7f130c249c36799ecf6dc111cf",
+    "request_hash": "bb1241c12f334284b3b31140a5bd2c5e152c50faa78e04673d5102dfb9839695",
+    "context_chars": 174,
+    "context_tokens_bge": 48,
+    "scope": {
+      "type": "article",
+      "char_start": 424,
+      "char_end": 549
+    }
+  }
+}

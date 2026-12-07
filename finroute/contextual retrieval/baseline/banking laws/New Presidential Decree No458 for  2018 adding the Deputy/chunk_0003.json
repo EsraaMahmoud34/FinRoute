@@ -1,0 +1,150 @@
+{
+  "document_id": "7a3def7a07ca7fa85045",
+  "chunk_id": "7a3def7a07ca7fa85045:00000588-00000841:a2c653df842a",
+  "language": "ar",
+  "original_text": "( المادة الثانية )\n\nيُنشر هذا القرار فى الجريدة الرسمية .\nصدر برئاسة الجمهورية فى ٢٤ المحرم سنة ١٤٤٠هـ\n( الموافق ٤ أكتوبر سنة ٢٠١٨م ) .\n\nعبد الفتاح السيسى\n\nرقم الإيداع بدار الكتب ٢٠١٨/٦٥ الهيئة العامة لشئون المطابع الأميرية ٢٠١٨/٢٥٢٦٢ - ٢٠١٨/١٠/٨ - ١٣٠٩",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٤٥٨ لسنة ٢٠١٨",
+      "language": "ar",
+      "issue_date": "2018-10-04"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٤٥٨ لسنة ٢٠١٨",
+        "language": "ar",
+        "issue_date": "2018-10-04"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/New Presidential Decree No458 for  2018 adding the Deputy.json",
+    "char_start": 588,
+    "char_end": 841,
+    "page_numbers": [
+      1
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة الثانية )",
+        "start": 588,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة الثانية )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 588,
+        "end": 606,
+        "section": "( المادة الثانية )",
+        "page_no": 1,
+        "block_index": 11,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "( المادة الثانية )"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثانية )",
+            "start": 588,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 608,
+        "end": 723,
+        "section": "( المادة الثانية )",
+        "page_no": 1,
+        "block_index": 12,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يُنشر هذا القرار فى الجريدة الرسمية .\nصدر برئاسة الجمهورية فى ٢٤ المحرم سنة ١٤٤٠هـ\n( الموافق ٤ أكتوبر سنة ٢٠١٨م ) ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثانية )",
+            "start": 588,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 725,
+        "end": 742,
+        "section": "( المادة الثانية )",
+        "page_no": 1,
+        "block_index": 13,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "عبد الفتاح السيسى"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثانية )",
+            "start": 588,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 744,
+        "end": 841,
+        "section": "( المادة الثانية )",
+        "page_no": 1,
+        "block_index": 14,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "footer",
+          "lang": "ar",
+          "text": "رقم الإيداع بدار الكتب ٢٠١٨/٦٥ الهيئة العامة لشئون المطابع الأميرية ٢٠١٨/٢٥٢٦٢ - ٢٠١٨/١٠/٨ - ١٣٠٩"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثانية )",
+            "start": 588,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 89,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

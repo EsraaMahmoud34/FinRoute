@@ -1,0 +1,260 @@
+{
+  "document_id": "fa49cced9362144e91a3",
+  "chunk_id": "fa49cced9362144e91a3:00035280-00035651:edc45c8701e6",
+  "language": "ar",
+  "original_text": "مادة ( ٣٩ )\n\nيجب أن يقتصر نشاط الجهة الأخرى التى يُرخص لها محافظ البنك المركزى بالتعامل فى النقد الأجنبى لأغراض السياحة والسفر على نشاط أو أكثر مما يأتى :\n\nأ - شراء وبيع العملات الأجنبية فى صورة نقد أجنبى أو شيكات سياحية مقابل نقد مصرى .\nب - صرف الشيكات السياحية بالعملات الأجنبية مقابل نقد أجنبى .\nج - اصدار شيكات سياحية ، مقابل نقد أجنبى أو أدوات دفع بالنقد الأجنبى .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      },
+      {
+        "page_no": 12
+      },
+      {
+        "page_no": 13
+      },
+      {
+        "page_no": 14
+      },
+      {
+        "page_no": 15
+      },
+      {
+        "page_no": 16
+      },
+      {
+        "page_no": 17
+      },
+      {
+        "page_no": 18
+      },
+      {
+        "page_no": 19
+      },
+      {
+        "page_no": 20
+      },
+      {
+        "page_no": 21
+      },
+      {
+        "page_no": 22
+      },
+      {
+        "page_no": 23
+      },
+      {
+        "page_no": 24
+      },
+      {
+        "page_no": 25
+      },
+      {
+        "page_no": 26
+      },
+      {
+        "page_no": 27
+      },
+      {
+        "page_no": 28
+      },
+      {
+        "page_no": 29
+      },
+      {
+        "page_no": 30
+      },
+      {
+        "page_no": 31
+      },
+      {
+        "page_no": 32
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json",
+    "char_start": 35280,
+    "char_end": 35651,
+    "page_numbers": [
+      30
+    ],
+    "section_hierarchy": [
+      {
+        "level": 0,
+        "title": "الباب الخامس",
+        "start": 34060,
+        "kind": "الباب"
+      },
+      {
+        "level": 3,
+        "title": "مادة ( ٣٩ )",
+        "start": 35280,
+        "kind": "مادة"
+      }
+    ],
+    "article_numbers": [
+      "مادة ( ٣٩ )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 35280,
+        "end": 35291,
+        "section": "مادة ( ٣٩ )",
+        "page_no": 30,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 30
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "مادة ( ٣٩ )"
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ( ٣٩ )",
+            "start": 35280,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 35293,
+        "end": 35434,
+        "section": "مادة ( ٣٩ )",
+        "page_no": 30,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 30
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يجب أن يقتصر نشاط الجهة الأخرى التى يُرخص لها محافظ البنك المركزى بالتعامل فى النقد الأجنبى لأغراض السياحة والسفر على نشاط أو أكثر مما يأتى :"
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ( ٣٩ )",
+            "start": 35280,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 35436,
+        "end": 35649,
+        "section": "مادة ( ٣٩ )",
+        "page_no": 30,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 30
+        },
+        "block": {
+          "type": "list",
+          "lang": "ar",
+          "text": "أ - شراء وبيع العملات الأجنبية فى صورة نقد أجنبى أو شيكات سياحية مقابل نقد مصرى .\nب - صرف الشيكات السياحية بالعملات الأجنبية مقابل نقد أجنبى .\nج - اصدار شيكات سياحية ، مقابل نقد أجنبى أو أدوات دفع بالنقد الأجنبى ."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ( ٣٩ )",
+            "start": 35280,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 109,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تحدد المادة التاسعة والثلاثون أنشطة الجهة المرخصة بالنقد الأجنبي لأغراض السياحة والسفر، في إطار اللائحة التنفيذية لقانون البنك المركزي والجهاز المصرفي والنقد. وتشمل صور التعامل في العملات والشيكات السياحية وأدوات الدفع بالنقد الأجنبي.",
+  "contextualized_text": "تحدد المادة التاسعة والثلاثون أنشطة الجهة المرخصة بالنقد الأجنبي لأغراض السياحة والسفر، في إطار اللائحة التنفيذية لقانون البنك المركزي والجهاز المصرفي والنقد. وتشمل صور التعامل في العملات والشيكات السياحية وأدوات الدفع بالنقد الأجنبي.\n\nمادة ( ٣٩ )\n\nيجب أن يقتصر نشاط الجهة الأخرى التى يُرخص لها محافظ البنك المركزى بالتعامل فى النقد الأجنبى لأغراض السياحة والسفر على نشاط أو أكثر مما يأتى :\n\nأ - شراء وبيع العملات الأجنبية فى صورة نقد أجنبى أو شيكات سياحية مقابل نقد مصرى .\nب - صرف الشيكات السياحية بالعملات الأجنبية مقابل نقد أجنبى .\nج - اصدار شيكات سياحية ، مقابل نقد أجنبى أو أدوات دفع بالنقد الأجنبى .\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "32fbb095be3680e76a048de9a15b496514cf86bab859dc33e68562cbdd5288d4",
+    "request_hash": "c9a74c5676bd20b6ad98a853e4a4eec566160b61af3c8aab4d6c0b5af7d1c1fa",
+    "context_chars": 234,
+    "context_tokens_bge": 62,
+    "scope": {
+      "type": "chapter",
+      "char_start": 34060,
+      "char_end": 38321
+    }
+  }
+}

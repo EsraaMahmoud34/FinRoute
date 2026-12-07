@@ -1,0 +1,150 @@
+{
+  "document_id": "693c9b09a70f650d8ffc",
+  "chunk_id": "693c9b09a70f650d8ffc:00000651-00000843:8606c7d31446",
+  "language": "ar",
+  "original_text": "( المادة الثالثة )\n\nيُنشر هذا القرار فى الجريدة الرسمية ، وعلى الجهات المختصة تنفيذه .\n\nصدر برئاسة الجمهورية فى ٥ جمادى الأولى سنة ١٤٤١ هـ\n( الموافق ٣١ ديسمبر سنة ٢٠١٩ م ) .\n\nعبد الفتاح السيسى",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٦٧٧ لسنة ٢٠١٩",
+      "language": "ar",
+      "issue_date": "2019-12-31"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٦٧٧ لسنة ٢٠١٩",
+        "language": "ar",
+        "issue_date": "2019-12-31"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/New Presidential Decree No677 for  2019 relating to the appointment.json",
+    "char_start": 651,
+    "char_end": 843,
+    "page_numbers": [
+      1
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة الثالثة )",
+        "start": 651,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة الثالثة )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 651,
+        "end": 669,
+        "section": "( المادة الثالثة )",
+        "page_no": 1,
+        "block_index": 13,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "( المادة الثالثة )"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 651,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 671,
+        "end": 737,
+        "section": "( المادة الثالثة )",
+        "page_no": 1,
+        "block_index": 14,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يُنشر هذا القرار فى الجريدة الرسمية ، وعلى الجهات المختصة تنفيذه ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 651,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 739,
+        "end": 824,
+        "section": "( المادة الثالثة )",
+        "page_no": 1,
+        "block_index": 15,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "صدر برئاسة الجمهورية فى ٥ جمادى الأولى سنة ١٤٤١ هـ\n( الموافق ٣١ ديسمبر سنة ٢٠١٩ م ) ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 651,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 826,
+        "end": 843,
+        "section": "( المادة الثالثة )",
+        "page_no": 1,
+        "block_index": 16,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "عبد الفتاح السيسى"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 651,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 57,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

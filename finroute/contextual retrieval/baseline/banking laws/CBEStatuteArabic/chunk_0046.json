@@ -1,0 +1,118 @@
+{
+  "document_id": "bfe4948113ac8ce84b41",
+  "chunk_id": "bfe4948113ac8ce84b41:00012409-00012607:9232eefbeea1",
+  "language": "ar",
+  "original_text": "مادة ٣٨– للحكومة أن تعهد إلى البنك بأن ينوب عنها في إصدار الأذون والسندات الحكومية ويقدم البنك للحكومة المشورة بشأنها، ولا يترتب على هذه الإنابة أن يتحمل البنك بأية التزامات أو تؤول إليه أية حقوق.\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/CBEStatuteArabic.json",
+    "char_start": 12409,
+    "char_end": 12607,
+    "page_numbers": [
+      10
+    ],
+    "section_hierarchy": [
+      {
+        "level": 0,
+        "title": "(الباب الرابع)",
+        "start": 12078,
+        "kind": "الباب"
+      },
+      {
+        "level": 3,
+        "title": "مادة ٣٧– يعمل البنك مستشارًا ووكيلاً ماليًا عن الحكومة، ويقوم بأعمال مصرف الحكومة.",
+        "start": 12123,
+        "kind": "مادة"
+      }
+    ],
+    "article_numbers": [
+      "مادة ٣٧– يعمل البنك مستشارًا ووكيلاً ماليًا عن الحكومة، ويقوم بأعمال مصرف الحكومة."
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 12409,
+        "end": 12605,
+        "section": "(الباب الرابع)\nعلاقة البنك المركزي بالحكومة",
+        "page_no": 10,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 10
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "مادة ٣٨– للحكومة أن تعهد إلى البنك بأن ينوب عنها في إصدار الأذون والسندات الحكومية ويقدم البنك للحكومة المشورة بشأنها، ولا يترتب على هذه الإنابة أن يتحمل البنك بأية التزامات أو تؤول إليه أية حقوق."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "(الباب الرابع)",
+            "start": 12078,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ٣٧– يعمل البنك مستشارًا ووكيلاً ماليًا عن الحكومة، ويقوم بأعمال مصرف الحكومة.",
+            "start": 12123,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 61,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

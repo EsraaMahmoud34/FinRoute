@@ -1,0 +1,148 @@
+{
+  "document_id": "Account_no_306_306_Egypt_support",
+  "chunk_id": "Account_no_306_306_Egypt_support:00001219-00001472:3d99ec070a28",
+  "language": "ar",
+  "original_text": "رقم حساب البنك المركزي المصري لديه : ٤٠٣١٠٠٦٣\n\nوإذ أرجـــو ســـرعة الإفـــادة اليـــوم بفـــت ح الحـــساب المـــشار إليـــه لكافـــة فـــروع مـــصرفكم وإحاطـــة الفـــر وع بالاستجابة لرغبات المتبرعين .\n\nوتتفضلوا بقبول فائق الاحترام والتقدير،،،\n\nجمال نجم",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "Account_no_306_306_Egypt_support",
+      "title": "Account_no_306_306_Egypt_support",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "Account_no_306_306_Egypt_support",
+        "title": "Account_no_306_306_Egypt_support",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Account_no_306_306_Egypt_support_images\\p0001_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/Account_no_306_306_Egypt_support.json",
+    "char_start": 1219,
+    "char_end": 1472,
+    "page_numbers": [
+      1
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 984,
+        "end": 1264,
+        "section": "تحية طيبة وبعد ،،،",
+        "page_no": 1,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Account_no_306_306_Egypt_support_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "كما يتم قبول الإيداعات بالعملات الأجنبية على ذات الرقم ًسلفا باسم / EGYPT SUPPORT لدى / CENTRAL BANK OF EGYPT St ELGomohria, ٤٥ سويفت كود البنك المركزي المصري CBEGEGCXXXX وذلك من خلال سيتي - بنك نيويورك سويفت كود المراسل : XXX٣٣CITIUS رقم حساب البنك المركزي المصري لديه : ٤٠٣١٠٠٦٣",
+          "bbox": [
+            385,
+            584,
+            843,
+            800
+          ],
+          "block_id": "p0001_b008"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1266,
+        "end": 1420,
+        "section": "تحية طيبة وبعد ،،،",
+        "page_no": 1,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Account_no_306_306_Egypt_support_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وإذ أرجـــو ســـرعة الإفـــادة اليـــوم بفـــت ح الحـــساب المـــشار إليـــه لكافـــة فـــروع مـــصرفكم وإحاطـــة الفـــر وع بالاستجابة لرغبات المتبرعين .",
+          "bbox": [
+            97,
+            830,
+            903,
+            874
+          ],
+          "block_id": "p0001_b009"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1422,
+        "end": 1462,
+        "section": "وتتفضلوا بقبول فائق الاحترام والتقدير،،،",
+        "page_no": 1,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Account_no_306_306_Egypt_support_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "وتتفضلوا بقبول فائق الاحترام والتقدير،،،",
+          "bbox": [
+            349,
+            888,
+            661,
+            902
+          ],
+          "block_id": "p0001_b010"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1464,
+        "end": 1472,
+        "section": "جمال نجم",
+        "page_no": 1,
+        "block_index": 10,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Account_no_306_306_Egypt_support_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "جمال نجم",
+          "bbox": [
+            181,
+            916,
+            253,
+            931
+          ],
+          "block_id": "p0001_b011"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 98,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

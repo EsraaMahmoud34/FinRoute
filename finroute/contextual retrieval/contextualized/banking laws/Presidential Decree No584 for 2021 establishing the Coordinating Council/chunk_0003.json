@@ -1,0 +1,126 @@
+{
+  "document_id": "7ab22087ba961ff3500c",
+  "chunk_id": "7ab22087ba961ff3500c:00000953-00001133:9442366a1f20",
+  "language": "ar",
+  "original_text": "( المادة الثانية )\n\nيختص المجلس التنسيقى بوضع آلية للتنسيق بين السياسة النقدية للبنك المركزى والسياسة المالية للحكومة .\nويرفع المجلس تقريرًا سنويًا عن أعماله إلى رئيس الجمهورية .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٥٨٤ لسنة ٢٠٢١ بشأن تشكيل ونظام عمل المجلس التنسيقى المنصوص عليه فى قانون البنك المركزى والجهاز المصرفى الصادر بالقانون رقم ١٩٤ لسنة ٢٠٢٠",
+      "language": "ar",
+      "doc_type": "قرار رئيس جمهورية مصر العربية",
+      "issue_date": "2021-12-06"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٥٨٤ لسنة ٢٠٢١ بشأن تشكيل ونظام عمل المجلس التنسيقى المنصوص عليه فى قانون البنك المركزى والجهاز المصرفى الصادر بالقانون رقم ١٩٤ لسنة ٢٠٢٠",
+        "language": "ar",
+        "doc_type": "قرار رئيس جمهورية مصر العربية",
+        "issue_date": "2021-12-06"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/Presidential Decree No584 for 2021 establishing the Coordinating Council.json",
+    "char_start": 953,
+    "char_end": 1133,
+    "page_numbers": [
+      2
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة الثانية )",
+        "start": 953,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة الثانية )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 953,
+        "end": 971,
+        "section": "( المادة الثانية )",
+        "page_no": 2,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "( المادة الثانية )"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثانية )",
+            "start": 953,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 973,
+        "end": 1131,
+        "section": "( المادة الثانية )",
+        "page_no": 2,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يختص المجلس التنسيقى بوضع آلية للتنسيق بين السياسة النقدية للبنك المركزى والسياسة المالية للحكومة .\nويرفع المجلس تقريرًا سنويًا عن أعماله إلى رئيس الجمهورية ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثانية )",
+            "start": 953,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 50,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تحدد المادة الثانية من القرار الجمهوري رقم ٥٨٤ لسنة ٢٠٢١ اختصاص المجلس التنسيقي بوضع آلية للتنسيق بين السياسة النقدية للبنك المركزي والسياسة المالية للحكومة. وتلزمه برفع تقرير سنوي عن أعماله إلى رئيس الجمهورية، ضمن قواعد تشكيل المجلس ونظام عمله.",
+  "contextualized_text": "تحدد المادة الثانية من القرار الجمهوري رقم ٥٨٤ لسنة ٢٠٢١ اختصاص المجلس التنسيقي بوضع آلية للتنسيق بين السياسة النقدية للبنك المركزي والسياسة المالية للحكومة. وتلزمه برفع تقرير سنوي عن أعماله إلى رئيس الجمهورية، ضمن قواعد تشكيل المجلس ونظام عمله.\n\n( المادة الثانية )\n\nيختص المجلس التنسيقى بوضع آلية للتنسيق بين السياسة النقدية للبنك المركزى والسياسة المالية للحكومة .\nويرفع المجلس تقريرًا سنويًا عن أعماله إلى رئيس الجمهورية .\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "9c6138406eed7268b64c5618e3e441140654b566c2443a1095674bdd3424f161",
+    "request_hash": "c3946ad3009881f4b153b1ed75068e8399f1bec3a96f88ccbce413d9a19ec326",
+    "context_chars": 245,
+    "context_tokens_bge": 68,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 1913
+    }
+  }
+}

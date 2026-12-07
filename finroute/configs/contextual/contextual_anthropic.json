@@ -1,0 +1,33 @@
+{
+  "provider": "anthropic",
+  "model": "claude-haiku-4-5-20251001",
+  "input_dir": "../../banking laws",
+  "output_dir": "../data/contextual_anthropic",
+  "checkpoint": "../data/contextual_anthropic/checkpoint.sqlite3",
+  "prompt_file": "contextual_prompt.txt",
+  "include": [
+    "data/jsons/*.json"
+  ],
+  "chunk_size": 1400,
+  "chunk_overlap": 200,
+  "max_context_words": 80,
+  "max_output_tokens": 512,
+  "context_window": 200000,
+  "concurrency": 3,
+  "retries": 4,
+  "retry_base_seconds": 1.0,
+  "timeout_seconds": 90,
+  "max_documents": 3,
+  "max_chunks_per_document": 2,
+  "dry_run": false,
+  "explicit_cache": true,
+  "cache_min_tokens": 4096,
+  "cache_ttl_seconds": 300,
+  "pricing_per_million": {
+    "input": 1.0,
+    "output": 5.0,
+    "cache_read": 0.1,
+    "cache_write": 1.25,
+    "cache_storage_hour": 0.0
+  }
+}

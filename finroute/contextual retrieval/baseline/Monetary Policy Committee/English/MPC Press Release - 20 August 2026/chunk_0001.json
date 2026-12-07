@@ -1,0 +1,177 @@
+{
+  "document_id": "f4d0dc1b8c5ac91eb968",
+  "chunk_id": "f4d0dc1b8c5ac91eb968:00000000-00002211:1aedc7819952",
+  "language": "en",
+  "original_text": "{\"description\": \"Central Bank of Egypt logo\", \"kind\": \"image\", \"visible_text\": [\"البنك المركزي المصري\", \"CENTRAL BANK OF EGYPT\"]}\n\nPress Release — August 20, 2026\n\nMPC decides to keep key policy rates unchanged\n\nCairo, Egypt — The Monetary Policy Committee (MPC) of the Central Bank of Egypt (CBE) has decided to keep its key policy rates unchanged. The overnight deposit rate, overnight lending rate, and the rate of the main operation remain at 19.00 percent, 20.00 percent, and 19.50 percent, respectively. The discount rate was also maintained at 19.50 percent. This decision reflects the Committee’s assessment of current inflation dynamics and the evolving outlook since the previous MPC meeting.\n\nGlobally, economic activity has moderated, weighed down by geopolitical volatility and subdued demand. Inflation remains broadly elevated, though price pressures are uneven across economies, leading central banks to follow divergent policy stances aligned with respective economic conditions. In commodity markets, energy prices have come under renewed upward pressure and exhibited heightened volatility amid escalating regional tensions. Similarly, agricultural prices have trended higher, reflecting supply concerns driven by geopolitical tensions and adverse weather conditions. Overall, the global outlook remains uncertain and susceptible to risks, particularly prolonged tensions, tighter financial conditions, and renewed supply chain disruptions.\n\nDomestically, a continued moderation in real economic activity is estimated for Q2 2026 according to the CBE nowcast, reflecting the adverse impact of regional tensions on economic activity, following a moderation to 5.0 percent in Q1 2026. Accordingly, the CBE expects real GDP growth to average around 5.0 percent in FY 2025/26, with output remaining below potential, though expected to gradually converge toward potential by H2 2027. As such, the output gap trajectory indicates that demand-pull inflationary pressures will remain limited in the short term, supported by the prevailing tight monetary policy stance.\n\nRegarding inflation outturns, annual headline inflation in July 2026 slightly inched up to 14.9 percent from 14.3 percent in June ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "MPC decides to keep key policy rates unchanged",
+      "language": "en",
+      "source_org": "Central Bank of Egypt",
+      "doc_type": "Press Release",
+      "issue_date": "August 20, 2026"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "MPC decides to keep key policy rates unchanged",
+        "language": "en",
+        "source_org": "Central Bank of Egypt",
+        "doc_type": "Press Release",
+        "issue_date": "August 20, 2026"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Monetary Policy Committee/json/jsons/English/MPC Press Release - 20 August 2026.json",
+    "char_start": 0,
+    "char_end": 2211,
+    "page_numbers": [
+      1
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 0,
+        "end": 129,
+        "section": "",
+        "page_no": 1,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "figure",
+          "figure": {
+            "kind": "image",
+            "description": "Central Bank of Egypt logo",
+            "visible_text": [
+              "البنك المركزي المصري",
+              "CENTRAL BANK OF EGYPT"
+            ]
+          }
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 131,
+        "end": 162,
+        "section": "",
+        "page_no": 1,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "header",
+          "lang": "en",
+          "text": "Press Release — August 20, 2026"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 164,
+        "end": 210,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 1,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "heading",
+          "lang": "en",
+          "text": "MPC decides to keep key policy rates unchanged"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 212,
+        "end": 702,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 1,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "Cairo, Egypt — The Monetary Policy Committee (MPC) of the Central Bank of Egypt (CBE) has decided to keep its key policy rates unchanged. The overnight deposit rate, overnight lending rate, and the rate of the main operation remain at 19.00 percent, 20.00 percent, and 19.50 percent, respectively. The discount rate was also maintained at 19.50 percent. This decision reflects the Committee’s assessment of current inflation dynamics and the evolving outlook since the previous MPC meeting."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 704,
+        "end": 1459,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 1,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "Globally, economic activity has moderated, weighed down by geopolitical volatility and subdued demand. Inflation remains broadly elevated, though price pressures are uneven across economies, leading central banks to follow divergent policy stances aligned with respective economic conditions. In commodity markets, energy prices have come under renewed upward pressure and exhibited heightened volatility amid escalating regional tensions. Similarly, agricultural prices have trended higher, reflecting supply concerns driven by geopolitical tensions and adverse weather conditions. Overall, the global outlook remains uncertain and susceptible to risks, particularly prolonged tensions, tighter financial conditions, and renewed supply chain disruptions."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1461,
+        "end": 2079,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 1,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "Domestically, a continued moderation in real economic activity is estimated for Q2 2026 according to the CBE nowcast, reflecting the adverse impact of regional tensions on economic activity, following a moderation to 5.0 percent in Q1 2026. Accordingly, the CBE expects real GDP growth to average around 5.0 percent in FY 2025/26, with output remaining below potential, though expected to gradually converge toward potential by H2 2027. As such, the output gap trajectory indicates that demand-pull inflationary pressures will remain limited in the short term, supported by the prevailing tight monetary policy stance."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2081,
+        "end": 2550,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 1,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "Regarding inflation outturns, annual headline inflation in July 2026 slightly inched up to 14.9 percent from 14.3 percent in June 2026, with annual core inflation recording 14.7 percent compared to 14.3 percent in June 2026. This annual uptick is mainly due to unfavorable base effects, as both monthly core and headline inflation came below expectations, recording 0.0 percent in July 2026. Monthly price dynamics point to broad stability, with a few items registering"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 511,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "document_id": "7ab22087ba961ff3500c",
+  "chunk_id": "7ab22087ba961ff3500c:00001391-00001607:ea7fc25ac296",
+  "language": "ar",
+  "original_text": "( المادة الرابعة )\n\nيكون للمجلس التنسيقى أمانة فنية يصدر بتشكيلها ونظام عملها قرار من رئيس المجلس ، وتتولى الأمانة الفنية إعداد جدول أعمال المجلس ومحاضر جلساته وتعميم ما يصدر عنه من قرارات وتوصيات ومتابعة تنفيذها .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٥٨٤ لسنة ٢٠٢١ بشأن تشكيل ونظام عمل المجلس التنسيقى المنصوص عليه فى قانون البنك المركزى والجهاز المصرفى الصادر بالقانون رقم ١٩٤ لسنة ٢٠٢٠",
+      "language": "ar",
+      "doc_type": "قرار رئيس جمهورية مصر العربية",
+      "issue_date": "2021-12-06"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٥٨٤ لسنة ٢٠٢١ بشأن تشكيل ونظام عمل المجلس التنسيقى المنصوص عليه فى قانون البنك المركزى والجهاز المصرفى الصادر بالقانون رقم ١٩٤ لسنة ٢٠٢٠",
+        "language": "ar",
+        "doc_type": "قرار رئيس جمهورية مصر العربية",
+        "issue_date": "2021-12-06"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/Presidential Decree No584 for 2021 establishing the Coordinating Council.json",
+    "char_start": 1391,
+    "char_end": 1607,
+    "page_numbers": [
+      2
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة الرابعة )",
+        "start": 1391,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة الرابعة )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 1391,
+        "end": 1409,
+        "section": "( المادة الرابعة )",
+        "page_no": 2,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "( المادة الرابعة )"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الرابعة )",
+            "start": 1391,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 1411,
+        "end": 1605,
+        "section": "( المادة الرابعة )",
+        "page_no": 2,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يكون للمجلس التنسيقى أمانة فنية يصدر بتشكيلها ونظام عملها قرار من رئيس المجلس ، وتتولى الأمانة الفنية إعداد جدول أعمال المجلس ومحاضر جلساته وتعميم ما يصدر عنه من قرارات وتوصيات ومتابعة تنفيذها ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الرابعة )",
+            "start": 1391,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 60,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تقرر المادة الرابعة من القرار الجمهوري رقم ٥٨٤ لسنة ٢٠٢١ إنشاء أمانة فنية للمجلس التنسيقي، يحدد رئيسه تشكيلها ونظام عملها. وتشمل مهامها إعداد جدول الأعمال والمحاضر وتعميم القرارات والتوصيات ومتابعة تنفيذها دعما للتنسيق بين السياستين النقدية والمالية.",
+  "contextualized_text": "تقرر المادة الرابعة من القرار الجمهوري رقم ٥٨٤ لسنة ٢٠٢١ إنشاء أمانة فنية للمجلس التنسيقي، يحدد رئيسه تشكيلها ونظام عملها. وتشمل مهامها إعداد جدول الأعمال والمحاضر وتعميم القرارات والتوصيات ومتابعة تنفيذها دعما للتنسيق بين السياستين النقدية والمالية.\n\n( المادة الرابعة )\n\nيكون للمجلس التنسيقى أمانة فنية يصدر بتشكيلها ونظام عملها قرار من رئيس المجلس ، وتتولى الأمانة الفنية إعداد جدول أعمال المجلس ومحاضر جلساته وتعميم ما يصدر عنه من قرارات وتوصيات ومتابعة تنفيذها .\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "9c6138406eed7268b64c5618e3e441140654b566c2443a1095674bdd3424f161",
+    "request_hash": "742d0f17a3f9238830b94b91caa2a8b0dfa979b2906e6723922ba00609655b3f",
+    "context_chars": 250,
+    "context_tokens_bge": 75,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 1913
+    }
+  }
+}

@@ -1,0 +1,611 @@
+{
+  "document_id": "test_01",
+  "chunk_id": "test_01:00001790-00003467:2a72fa570af6",
+  "language": "en",
+  "original_text": "1\n\nt+ + a) a) a) a) wo wo wo\n\noo > 2 > oo > 2 > oo\n\na e) oO © a e) oO © a\n\n2 2 ir Ss 2 2 ir Ss 2\n\nSource: Calculated by the Central Agency for Public Mobilization and Statistics Source: CAPMAS and CBE calculations.\n\n(CAPMAS) and Central Bank of Egypt (CBE).\n\n1Headline inflation is published by the Central Agency for Public Mobilization and Statistics (CAPMAS), while core inflation is computed by the Central\n\nBank of Egypt (CBE). CAPMAS publishes three CPI series: (1) CPl-urban areas, which includes Cairo, Alexandria, urban Lower Egypt, urban Upper Egypt,\n\nCanal cities and Frontier governorates, (2) CPl-rural areas, and (3) CPl-all areas. Numbers quoted in this note refer to CPl-urban.\n\n{\"description\": \"Description unavailable\", \"image_path\": \"E:\\\\GP documents\\\\the document ingestion module(lastttt)\\\\data\\\\extracted_json\\\\Circulars\\\\test_01_images\\\\p0001_fig_001.png\", \"kind\": \"image\"}\n\n{\"description\": \"Description unavailable\", \"image_path\": \"E:\\\\GP documents\\\\the document ingestion module(lastttt)\\\\data\\\\extracted_json\\\\Circulars\\\\test_01_images\\\\p0001_fig_002.png\", \"kind\": \"image\"}\n\n{\"description\": \"Description unavailable\", \"image_path\": \"E:\\\\GP documents\\\\the document ingestion module(lastttt)\\\\data\\\\extracted_json\\\\Circulars\\\\test_01_images\\\\p0001_fig_003.png\", \"kind\": \"image\"}\n\nMonthly Inflation Developments\n\nCENTRAL BANK OF EGYPT\n\nKey Drivers of Monthly Inflation in August 2026:\n\nMonthly food inflation declined for the third consecutive month,\n\nregistering negative 1.1 percent, and contributing negative 0.38\n\npercentage points (p.p.) to monthly headline inflation. This was\n\nprimarily driven by the following:\n\n> Volatile food prices registered ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "test_01",
+      "title": "test_01",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "test_01",
+        "title": "test_01",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+      },
+      {
+        "page_no": 7,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+      },
+      {
+        "page_no": 8,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0010_page.png"
+      },
+      {
+        "page_no": 11,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0011_page.png"
+      },
+      {
+        "page_no": 12,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0012_page.png"
+      },
+      {
+        "page_no": 13,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0013_page.png"
+      },
+      {
+        "page_no": 14,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/test_01.json",
+    "char_start": 1790,
+    "char_end": 3467,
+    "page_numbers": [
+      1,
+      2
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 1790,
+        "end": 1791,
+        "section": "",
+        "page_no": 1,
+        "block_index": 26,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1",
+          "bbox": [
+            2,
+            33,
+            3,
+            34
+          ],
+          "block_id": "p0001_b027"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1793,
+        "end": 1818,
+        "section": "",
+        "page_no": 1,
+        "block_index": 27,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "t+ + a) a) a) a) wo wo wo",
+          "bbox": [
+            2,
+            34,
+            14,
+            35
+          ],
+          "block_id": "p0001_b028"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1820,
+        "end": 1840,
+        "section": "",
+        "page_no": 1,
+        "block_index": 28,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "oo > 2 > oo > 2 > oo",
+          "bbox": [
+            2,
+            35,
+            12,
+            36
+          ],
+          "block_id": "p0001_b029"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1842,
+        "end": 1863,
+        "section": "",
+        "page_no": 1,
+        "block_index": 29,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "a e) oO © a e) oO © a",
+          "bbox": [
+            2,
+            36,
+            12,
+            37
+          ],
+          "block_id": "p0001_b030"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1865,
+        "end": 1886,
+        "section": "",
+        "page_no": 1,
+        "block_index": 30,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2 2 ir Ss 2 2 ir Ss 2",
+          "bbox": [
+            2,
+            37,
+            11,
+            38
+          ],
+          "block_id": "p0001_b031"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1888,
+        "end": 2004,
+        "section": "",
+        "page_no": 1,
+        "block_index": 31,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Source: Calculated by the Central Agency for Public Mobilization and Statistics Source: CAPMAS and CBE calculations.",
+          "bbox": [
+            2,
+            38,
+            55,
+            39
+          ],
+          "block_id": "p0001_b032"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2006,
+        "end": 2047,
+        "section": "",
+        "page_no": 1,
+        "block_index": 32,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "(CAPMAS) and Central Bank of Egypt (CBE).",
+          "bbox": [
+            2,
+            39,
+            22,
+            40
+          ],
+          "block_id": "p0001_b033"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2049,
+        "end": 2200,
+        "section": "",
+        "page_no": 1,
+        "block_index": 33,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1Headline inflation is published by the Central Agency for Public Mobilization and Statistics (CAPMAS), while core inflation is computed by the Central",
+          "bbox": [
+            2,
+            41,
+            70,
+            42
+          ],
+          "block_id": "p0001_b034"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2202,
+        "end": 2350,
+        "section": "",
+        "page_no": 1,
+        "block_index": 34,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Bank of Egypt (CBE). CAPMAS publishes three CPI series: (1) CPl-urban areas, which includes Cairo, Alexandria, urban Lower Egypt, urban Upper Egypt,",
+          "bbox": [
+            2,
+            42,
+            71,
+            43
+          ],
+          "block_id": "p0001_b035"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2352,
+        "end": 2483,
+        "section": "",
+        "page_no": 1,
+        "block_index": 35,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Canal cities and Frontier governorates, (2) CPl-rural areas, and (3) CPl-all areas. Numbers quoted in this note refer to CPl-urban.",
+          "bbox": [
+            2,
+            43,
+            60,
+            44
+          ],
+          "block_id": "p0001_b036"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2485,
+        "end": 2686,
+        "section": "",
+        "page_no": 1,
+        "block_index": 36,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0001_fig_001.png"
+          },
+          "bbox": [
+            160,
+            22,
+            231,
+            76
+          ],
+          "block_id": "p0001_b037"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2688,
+        "end": 2889,
+        "section": "",
+        "page_no": 1,
+        "block_index": 37,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0001_fig_002.png"
+          },
+          "bbox": [
+            162,
+            496,
+            517,
+            734
+          ],
+          "block_id": "p0001_b038"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2891,
+        "end": 3092,
+        "section": "",
+        "page_no": 1,
+        "block_index": 38,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0001_fig_003.png"
+          },
+          "bbox": [
+            555,
+            490,
+            905,
+            729
+          ],
+          "block_id": "p0001_b039"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3094,
+        "end": 3124,
+        "section": "",
+        "page_no": 2,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Monthly Inflation Developments",
+          "bbox": [
+            2,
+            1,
+            17,
+            2
+          ],
+          "block_id": "p0002_b001"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3126,
+        "end": 3147,
+        "section": "",
+        "page_no": 2,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "CENTRAL BANK OF EGYPT",
+          "bbox": [
+            2,
+            3,
+            14,
+            4
+          ],
+          "block_id": "p0002_b002"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3149,
+        "end": 3197,
+        "section": "",
+        "page_no": 2,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Key Drivers of Monthly Inflation in August 2026:",
+          "bbox": [
+            2,
+            4,
+            24,
+            5
+          ],
+          "block_id": "p0002_b003"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3199,
+        "end": 3263,
+        "section": "",
+        "page_no": 2,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Monthly food inflation declined for the third consecutive month,",
+          "bbox": [
+            2,
+            6,
+            31,
+            7
+          ],
+          "block_id": "p0002_b004"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3265,
+        "end": 3329,
+        "section": "",
+        "page_no": 2,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "registering negative 1.1 percent, and contributing negative 0.38",
+          "bbox": [
+            2,
+            7,
+            31,
+            8
+          ],
+          "block_id": "p0002_b005"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3331,
+        "end": 3395,
+        "section": "",
+        "page_no": 2,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "percentage points (p.p.) to monthly headline inflation. This was",
+          "bbox": [
+            2,
+            8,
+            31,
+            9
+          ],
+          "block_id": "p0002_b006"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3397,
+        "end": 3431,
+        "section": "",
+        "page_no": 2,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "primarily driven by the following:",
+          "bbox": [
+            2,
+            9,
+            17,
+            10
+          ],
+          "block_id": "p0002_b007"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3433,
+        "end": 3488,
+        "section": "",
+        "page_no": 2,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> Volatile food prices registered negative 5.5 percent,",
+          "bbox": [
+            2,
+            10,
+            27,
+            11
+          ],
+          "block_id": "p0002_b008"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 512,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

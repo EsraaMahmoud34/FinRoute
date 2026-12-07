@@ -1,0 +1,186 @@
+{
+  "document_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+  "chunk_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives:00001351-00002637:5d32a895d6b9",
+  "language": "ar",
+  "original_text": "الإيرادات / المبيعات ) الأعمال حجم</th><th dir=\"rtl\">* العمالة حجم</th><th dir=\"rtl\">* * المدفوع المال رأس</th><th dir=\"rtl\">العمالة ∗ حجم</th></tr><tr><td dir=\"rtl\">الصغر متناهية</td><td dir=\"rtl\">. جنيه مليون من أقل</td><td dir=\"rtl\">أفراد ٠١ من أقل</td><td dir=\"rtl\">. جنيه ألف ٠٥ من أقل</td><td dir=\"rtl\">أفراد ٠١ من أقل</td></tr><tr><td dir=\"rtl\">الصغيرة</td><td dir=\"rtl\">. جنيه مليون ٠٥ من أقل إلى جنيه مليون من</td><td rowspan=\"2\" dir=\"rtl\">فرد ٠٠٢ من أقل</td><td dir=\"rtl\">. الصناعية لغير جنيه مليون ٣ من وأقل الصناعية للمنشآت جنيه مليون ٥ من أقل إلى جنيه ألف ٠٥ من</td><td rowspan=\"2\" dir=\"rtl\">فرد ٠٠٢ من أقل</td></tr><tr><td dir=\"rtl\">المتوسطة</td><td dir=\"rtl\">. جنيه مليون ٠٠٢ حتى مليون ٠٥ من</td><td dir=\"rtl\">. الصناعية لغير جنيه مليون ٥ إلى جنيه مليون ٣ ومن الصناعية، للمنشآت جنيه مليون ٥١ إلى جنيه مليون ٥ من</td></tr></tbody></table>\n\n* حجم العمالة استرشادي وغير ُم حدد لتعريف الشركة أو المنشأة .\n\n* * يتم استخدام \" رأس المال المدفوع \" في حالة الشركات والمنشآت الجديدة بدلا من حجم الأعمال، وذلك لمدة عام واحد من بـدء مزاولـة النشاط حتى يتوفر لديها البيانات الخاصة بحجم الأعمال، وعليه يكون هذا التصـنيف مؤقـت وبعـد ذلـك يـتم تطبيـق التعريـف الأصـلي القـائم على حجم الأعمال .\n\n٢ . تعديل البند ( ٥ - أ ) ليصبح على النحو التالي :\n\nتعديل البنـد \" أولاً / ١ / هــ \" الخـاص ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+      "title": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+        "title": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0001_page.png"
+      },
+      {
+        "page_no": 2,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0002_page.png"
+      },
+      {
+        "page_no": 3,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0003_page.png"
+      },
+      {
+        "page_no": 4
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives.json",
+    "char_start": 1351,
+    "char_end": 2637,
+    "page_numbers": [
+      2
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 1137,
+        "end": 2203,
+        "section": "١ . تعديل تعريف الشركات والمنشآت الصغيرة والمتوسطة ليصبح كما يلي :",
+        "page_no": 2,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "table",
+          "lang": "mixed",
+          "table": {
+            "html": "<table><tbody><tr><th rowspan=\"2\" dir=\"rtl\">الشركات</th><th colspan=\"2\" dir=\"rtl\">القـائـمـة</th><th colspan=\"2\" dir=\"rtl\">( التأسيس حديثة ) الجديـدة</th></tr><tr><td dir=\"rtl\">والمنشآت</td><th dir=\"rtl\">( السنوية الإيرادات / المبيعات ) الأعمال حجم</th><th dir=\"rtl\">* العمالة حجم</th><th dir=\"rtl\">* * المدفوع المال رأس</th><th dir=\"rtl\">العمالة ∗ حجم</th></tr><tr><td dir=\"rtl\">الصغر متناهية</td><td dir=\"rtl\">. جنيه مليون من أقل</td><td dir=\"rtl\">أفراد ٠١ من أقل</td><td dir=\"rtl\">. جنيه ألف ٠٥ من أقل</td><td dir=\"rtl\">أفراد ٠١ من أقل</td></tr><tr><td dir=\"rtl\">الصغيرة</td><td dir=\"rtl\">. جنيه مليون ٠٥ من أقل إلى جنيه مليون من</td><td rowspan=\"2\" dir=\"rtl\">فرد ٠٠٢ من أقل</td><td dir=\"rtl\">. الصناعية لغير جنيه مليون ٣ من وأقل الصناعية للمنشآت جنيه مليون ٥ من أقل إلى جنيه ألف ٠٥ من</td><td rowspan=\"2\" dir=\"rtl\">فرد ٠٠٢ من أقل</td></tr><tr><td dir=\"rtl\">المتوسطة</td><td dir=\"rtl\">. جنيه مليون ٠٠٢ حتى مليون ٠٥ من</td><td dir=\"rtl\">. الصناعية لغير جنيه مليون ٥ إلى جنيه مليون ٣ ومن الصناعية، للمنشآت جنيه مليون ٥١ إلى جنيه مليون ٥ من</td></tr></tbody></table>"
+          },
+          "bbox": [
+            122,
+            234,
+            878,
+            494
+          ],
+          "block_id": "p0002_b003"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2205,
+        "end": 2266,
+        "section": "١ . تعديل تعريف الشركات والمنشآت الصغيرة والمتوسطة ليصبح كما يلي :",
+        "page_no": 2,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "footnote",
+          "lang": "unknown",
+          "text": "* حجم العمالة استرشادي وغير ُم حدد لتعريف الشركة أو المنشأة .",
+          "bbox": [
+            510,
+            511,
+            853,
+            522
+          ],
+          "block_id": "p0002_b004"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2268,
+        "end": 2543,
+        "section": "١ . تعديل تعريف الشركات والمنشآت الصغيرة والمتوسطة ليصبح كما يلي :",
+        "page_no": 2,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "footnote",
+          "lang": "unknown",
+          "text": "* * يتم استخدام \" رأس المال المدفوع \" في حالة الشركات والمنشآت الجديدة بدلا من حجم الأعمال، وذلك لمدة عام واحد من بـدء مزاولـة النشاط حتى يتوفر لديها البيانات الخاصة بحجم الأعمال، وعليه يكون هذا التصـنيف مؤقـت وبعـد ذلـك يـتم تطبيـق التعريـف الأصـلي القـائم على حجم الأعمال .",
+          "bbox": [
+            147,
+            531,
+            853,
+            581
+          ],
+          "block_id": "p0002_b005"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2545,
+        "end": 2595,
+        "section": "٢ . تعديل البند ( ٥ - أ ) ليصبح على النحو التالي :",
+        "page_no": 2,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "٢ . تعديل البند ( ٥ - أ ) ليصبح على النحو التالي :",
+          "bbox": [
+            486,
+            625,
+            824,
+            639
+          ],
+          "block_id": "p0002_b006"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2597,
+        "end": 3285,
+        "section": "٢ . تعديل البند ( ٥ - أ ) ليصبح على النحو التالي :",
+        "page_no": 2,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "تعديل البنـد \" أولاً / ١ / هــ \" الخـاص بنتـائج \" تحليـل المركـز المـالي للعميـل وفقـاً لمـا تعكسـه قوائمـه المالية لمدة ثلاث سنوات على الأقل . . . \" ، بحيث يتم السماح للبنـوك بتمويـل الشـركات والمنشـآت متناهية الصغر والصغيرة ( بحد أقصى حجم مبيعات أقل من ٠١ مليون جنيـه مصـري ) ، وبحـد أقصى عامين من تاريخ المنح دون الحصول علـى قـوائم ماليـة معتمـدة مـن مراقـب الحسـابات وذلـك فــي ظـل عمــل معظمهـا فـي القطــاع غيـر الرسـمي ولإتاحـة فتــرة كافيـة لتأهيلهــا تــدريجياً لإعــداد بيانــات وقــوائم ماليــة معتمــدة . ذلــك مــع مراعــاة أن تتضــمن السياســة الائتمانيــة للبنــك الضوابط المناسبة التي تتماشى مع تمويل هذه النوعية من الشركات بما يكفل التحقق من سلامة الموقف المالي للعملاء .",
+          "bbox": [
+            146,
+            650,
+            795,
+            854
+          ],
+          "block_id": "p0002_b007"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 509,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "document_id": "Acquisition_Finance_and_Good_will",
+  "chunk_id": "Acquisition_Finance_and_Good_will:00008700-00009953:cd7bf0fb4c6e",
+  "language": "ar",
+  "original_text": "( المادة الثالثة )\n\nيتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :\n\nأ . ٠٥١% بالنــــسبة لعمليــــات الاســــتحواذ مــــن خــــلال مــــستثمر اســــتراتيجي، ويقــــصد بــــذلك أن تكــــون الــشركة الراغبــة فــي الاســتحواذ تعمــل فــي نفــس مجــال نــشاط الــشركة محــل الاســتحواذ أو تتكامــل\n\nمعها رأسيا .\n\nب . ٠٠٢% بالنـــسبة لعمليـــات الاســـتحواذ التـــي تـــتم مـــن خـــلال شـــركات أو صـــناديق الاســـتثمار المباشـــر أو الــــشركات المؤســــسة بغــــرض إتمــــام الاســــتحواذ أو الــــشركات العاملــــة فــــي مجــــال رأس المــــال المخاطر .\n\n٠/٠٠\n\nــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ\n\nالمركز الرئيسى : ١٣ ش قصر النيل - القاهرة - الرقم البريدى : ١١٥١١ - ت . مكتب : ٥٢٦٢٥٩٣ - داخلى : ٦٨٥ - فاكس : ٥٢٦٢٥٩٣ : ٢٨٦٧١٩٣ : ٢٧٦ : ٢٦٦٨٣٩٣\n\nEmail: Secretary_board@cbe.org.eg ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ\n\n٢ ٣ / ق . م ١/٩٠٠٢\n\n٦/١/٩٠٠٢\n\n:\n\nرقم الصادر\n\nالتاريـــــــخ :\n\n-٣-\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "Acquisition_Finance_and_Good_will",
+      "title": "Acquisition_Finance_and_Good_will",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "Acquisition_Finance_and_Good_will",
+        "title": "Acquisition_Finance_and_Good_will",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0001_page.png"
+      },
+      {
+        "page_no": 2,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+      },
+      {
+        "page_no": 3,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0003_page.png"
+      },
+      {
+        "page_no": 4,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0004_page.png"
+      },
+      {
+        "page_no": 5,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0005_page.png"
+      },
+      {
+        "page_no": 6,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0006_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/Acquisition_Finance_and_Good_will.json",
+    "char_start": 8700,
+    "char_end": 9953,
+    "page_numbers": [
+      5,
+      6
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة الثالثة )",
+        "start": 8700,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة الثالثة )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 8700,
+        "end": 8718,
+        "section": "( المادة الثالثة )",
+        "page_no": 5,
+        "block_index": 11,
+        "page_metadata": {
+          "page_no": 5,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0005_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "( المادة الثالثة )",
+          "bbox": [
+            446,
+            598,
+            554,
+            612
+          ],
+          "block_id": "p0005_b012"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 8720,
+        "end": 8805,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 5,
+        "block_index": 12,
+        "page_metadata": {
+          "page_no": 5,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0005_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+          "bbox": [
+            130,
+            628,
+            807,
+            642
+          ],
+          "block_id": "p0005_b013"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 8807,
+        "end": 9033,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 5,
+        "block_index": 13,
+        "page_metadata": {
+          "page_no": 5,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0005_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "أ . ٠٥١% بالنــــسبة لعمليــــات الاســــتحواذ مــــن خــــلال مــــستثمر اســــتراتيجي، ويقــــصد بــــذلك أن تكــــون الــشركة الراغبــة فــي الاســتحواذ تعمــل فــي نفــس مجــال نــشاط الــشركة محــل الاســتحواذ أو تتكامــل",
+          "bbox": [
+            97,
+            666,
+            873,
+            700
+          ],
+          "block_id": "p0005_b014"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 9035,
+        "end": 9047,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 5,
+        "block_index": 14,
+        "page_metadata": {
+          "page_no": 5,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0005_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "معها رأسيا .",
+          "bbox": [
+            757,
+            704,
+            843,
+            719
+          ],
+          "block_id": "p0005_b015"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 9049,
+        "end": 9294,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 5,
+        "block_index": 15,
+        "page_metadata": {
+          "page_no": 5,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0005_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "ب . ٠٠٢% بالنـــسبة لعمليـــات الاســـتحواذ التـــي تـــتم مـــن خـــلال شـــركات أو صـــناديق الاســـتثمار المباشـــر أو الــــشركات المؤســــسة بغــــرض إتمــــام الاســــتحواذ أو الــــشركات العاملــــة فــــي مجــــال رأس المــــال المخاطر .",
+          "bbox": [
+            97,
+            723,
+            873,
+            776
+          ],
+          "block_id": "p0005_b016"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 9296,
+        "end": 9300,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 5,
+        "block_index": 16,
+        "page_metadata": {
+          "page_no": 5,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0005_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "٠/٠٠",
+          "bbox": [
+            108,
+            819,
+            151,
+            834
+          ],
+          "block_id": "p0005_b017"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 9302,
+        "end": 9502,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 5,
+        "block_index": 17,
+        "page_metadata": {
+          "page_no": 5,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0005_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ",
+          "bbox": [
+            68,
+            889,
+            903,
+            902
+          ],
+          "block_id": "p0005_b018"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 9504,
+        "end": 9647,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 5,
+        "block_index": 18,
+        "page_metadata": {
+          "page_no": 5,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0005_page.png"
+        },
+        "block": {
+          "type": "footer",
+          "lang": "unknown",
+          "text": "المركز الرئيسى : ١٣ ش قصر النيل - القاهرة - الرقم البريدى : ١١٥١١ - ت . مكتب : ٥٢٦٢٥٩٣ - داخلى : ٦٨٥ - فاكس : ٥٢٦٢٥٩٣ : ٢٨٦٧١٩٣ : ٢٧٦ : ٢٦٦٨٣٩٣",
+          "bbox": [
+            95,
+            905,
+            901,
+            932
+          ],
+          "block_id": "p0005_b019"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 9649,
+        "end": 9883,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 6,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "header",
+          "lang": "unknown",
+          "text": "Email: Secretary_board@cbe.org.eg ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ",
+          "bbox": [
+            68,
+            123,
+            903,
+            153
+          ],
+          "block_id": "p0006_b001"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 9885,
+        "end": 9903,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 6,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "٢ ٣ / ق . م ١/٩٠٠٢",
+          "bbox": [
+            128,
+            165,
+            262,
+            179
+          ],
+          "block_id": "p0006_b002"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 9905,
+        "end": 9913,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 6,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "٦/١/٩٠٠٢",
+          "bbox": [
+            169,
+            184,
+            256,
+            198
+          ],
+          "block_id": "p0006_b003"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 9915,
+        "end": 9916,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 6,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": ":",
+          "bbox": [
+            269,
+            165,
+            275,
+            179
+          ],
+          "block_id": "p0006_b004"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 9918,
+        "end": 9928,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 6,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "رقم الصادر",
+          "bbox": [
+            282,
+            165,
+            368,
+            179
+          ],
+          "block_id": "p0006_b005"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 9930,
+        "end": 9946,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 6,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "التاريـــــــخ :",
+          "bbox": [
+            263,
+            184,
+            361,
+            198
+          ],
+          "block_id": "p0006_b006"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 9948,
+        "end": 9951,
+        "section": "يتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :",
+        "page_no": 6,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "-٣-",
+          "bbox": [
+            486,
+            241,
+            514,
+            256
+          ],
+          "block_id": "p0006_b007"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الثالثة )",
+            "start": 8700,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 383,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "المادة الثالثة من منشور البنك المركزي المصري بشأن تمويل الاستحواذ والشهرة تتناول رفع أوزان المخاطر عند حساب كفاية رأس المال، وتفرق بين الاستحواذ بواسطة مستثمر استراتيجي والاستحواذ عبر شركات وصناديق الاستثمار المباشر ورأس المال المخاطر.",
+  "contextualized_text": "المادة الثالثة من منشور البنك المركزي المصري بشأن تمويل الاستحواذ والشهرة تتناول رفع أوزان المخاطر عند حساب كفاية رأس المال، وتفرق بين الاستحواذ بواسطة مستثمر استراتيجي والاستحواذ عبر شركات وصناديق الاستثمار المباشر ورأس المال المخاطر.\n\n( المادة الثالثة )\n\nيتم رفع وزن المخاطر الترجيحي عند حساب معيار كفاية رأسـمال البنـك علـى النحـو الآتـي :\n\nأ . ٠٥١% بالنــــسبة لعمليــــات الاســــتحواذ مــــن خــــلال مــــستثمر اســــتراتيجي، ويقــــصد بــــذلك أن تكــــون الــشركة الراغبــة فــي الاســتحواذ تعمــل فــي نفــس مجــال نــشاط الــشركة محــل الاســتحواذ أو تتكامــل\n\nمعها رأسيا .\n\nب . ٠٠٢% بالنـــسبة لعمليـــات الاســـتحواذ التـــي تـــتم مـــن خـــلال شـــركات أو صـــناديق الاســـتثمار المباشـــر أو الــــشركات المؤســــسة بغــــرض إتمــــام الاســــتحواذ أو الــــشركات العاملــــة فــــي مجــــال رأس المــــال المخاطر .\n\n٠/٠٠\n\nــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ\n\nالمركز الرئيسى : ١٣ ش قصر النيل - القاهرة - الرقم البريدى : ١١٥١١ - ت . مكتب : ٥٢٦٢٥٩٣ - داخلى : ٦٨٥ - فاكس : ٥٢٦٢٥٩٣ : ٢٨٦٧١٩٣ : ٢٧٦ : ٢٦٦٨٣٩٣\n\nEmail: Secretary_board@cbe.org.eg ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ\n\n٢ ٣ / ق . م ١/٩٠٠٢\n\n٦/١/٩٠٠٢\n\n:\n\nرقم الصادر\n\nالتاريـــــــخ :\n\n-٣-\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "4235219ab8a7cac8c7f7b3eaac9f36e8cb1b90d8952907deb065de9e42dcde8e",
+    "request_hash": "e9ea803aa8b5835ff5775d7289df11bf7dd2012e8c6fac7e78de75cea70611e7",
+    "context_chars": 235,
+    "context_tokens_bge": 55,
+    "scope": {
+      "type": "article",
+      "char_start": 8700,
+      "char_end": 9953
+    }
+  }
+}

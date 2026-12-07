@@ -1,0 +1,193 @@
+{
+  "document_id": "fa49cced9362144e91a3",
+  "chunk_id": "fa49cced9362144e91a3:00001174-00001500:c0a2691ce3f5",
+  "language": "ar",
+  "original_text": "(المادة الثالثة)\n\nيلغى قرار رئيس الجمهورية رقم ١٨٧ لسنة ١٩٩٣ بإصدار اللائحة التنفيذية لقانون البنوك والائتمان رقم ١٦٣ لسنة ١٩٥٧ ، وقرار وزير الاقتصاد والتجارة الخارجية رقم ٣٣١ لسنة ١٩٩٤ بإصدار اللائحة التنفيذية للقانون رقم ٣٨ لسنة ١٩٩٤ بتنظيم التعامل فى النقد الأجنبى ، كما يلغى كل نص يخالف أحكام اللائحة التنفيذية المرفقة .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      },
+      {
+        "page_no": 12
+      },
+      {
+        "page_no": 13
+      },
+      {
+        "page_no": 14
+      },
+      {
+        "page_no": 15
+      },
+      {
+        "page_no": 16
+      },
+      {
+        "page_no": 17
+      },
+      {
+        "page_no": 18
+      },
+      {
+        "page_no": 19
+      },
+      {
+        "page_no": 20
+      },
+      {
+        "page_no": 21
+      },
+      {
+        "page_no": 22
+      },
+      {
+        "page_no": 23
+      },
+      {
+        "page_no": 24
+      },
+      {
+        "page_no": 25
+      },
+      {
+        "page_no": 26
+      },
+      {
+        "page_no": 27
+      },
+      {
+        "page_no": 28
+      },
+      {
+        "page_no": 29
+      },
+      {
+        "page_no": 30
+      },
+      {
+        "page_no": 31
+      },
+      {
+        "page_no": 32
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json",
+    "char_start": 1174,
+    "char_end": 1500,
+    "page_numbers": [
+      2
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "(المادة الثالثة)",
+        "start": 1174,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "(المادة الثالثة)"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 1174,
+        "end": 1190,
+        "section": "(المادة الثالثة)",
+        "page_no": 2,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "(المادة الثالثة)"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "(المادة الثالثة)",
+            "start": 1174,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 1192,
+        "end": 1498,
+        "section": "(المادة الثالثة)",
+        "page_no": 2,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يلغى قرار رئيس الجمهورية رقم ١٨٧ لسنة ١٩٩٣ بإصدار اللائحة التنفيذية لقانون البنوك والائتمان رقم ١٦٣ لسنة ١٩٥٧ ، وقرار وزير الاقتصاد والتجارة الخارجية رقم ٣٣١ لسنة ١٩٩٤ بإصدار اللائحة التنفيذية للقانون رقم ٣٨ لسنة ١٩٩٤ بتنظيم التعامل فى النقد الأجنبى ، كما يلغى كل نص يخالف أحكام اللائحة التنفيذية المرفقة ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "(المادة الثالثة)",
+            "start": 1174,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 104,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

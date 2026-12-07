@@ -1,0 +1,272 @@
+{
+  "document_id": "fa49cced9362144e91a3",
+  "chunk_id": "fa49cced9362144e91a3:00034895-00035280:5858528bd0b1",
+  "language": "ar",
+  "original_text": "مادة (٣٨)\n\nيكون تعامل شركة الصرافة نقدا داخل مقارها ومع عملاء موجودين فيها ، ويجوز نقل الأموال فيما بين الشركة وفروعها ، كما يجوز تعامل شركة الصرافة بالبيع والشراء فيما بينها ومع البنوك .\n\n-٣٠ -\n\nوفى جميع الأحوال يجب أن يكون التعامل بموجب ايصالات تصدرها الشركة ، وأن تقيد كافة العمليات فى سجلات أو نظم آلية تعد لهذا الغرض وفقا للقواعد والضوابط التى يضعها البنك المركزى فى هذا الشأن .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      },
+      {
+        "page_no": 12
+      },
+      {
+        "page_no": 13
+      },
+      {
+        "page_no": 14
+      },
+      {
+        "page_no": 15
+      },
+      {
+        "page_no": 16
+      },
+      {
+        "page_no": 17
+      },
+      {
+        "page_no": 18
+      },
+      {
+        "page_no": 19
+      },
+      {
+        "page_no": 20
+      },
+      {
+        "page_no": 21
+      },
+      {
+        "page_no": 22
+      },
+      {
+        "page_no": 23
+      },
+      {
+        "page_no": 24
+      },
+      {
+        "page_no": 25
+      },
+      {
+        "page_no": 26
+      },
+      {
+        "page_no": 27
+      },
+      {
+        "page_no": 28
+      },
+      {
+        "page_no": 29
+      },
+      {
+        "page_no": 30
+      },
+      {
+        "page_no": 31
+      },
+      {
+        "page_no": 32
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json",
+    "char_start": 34895,
+    "char_end": 35280,
+    "page_numbers": [
+      29,
+      30
+    ],
+    "section_hierarchy": [
+      {
+        "level": 0,
+        "title": "الباب الخامس",
+        "start": 34060,
+        "kind": "الباب"
+      },
+      {
+        "level": 3,
+        "title": "مادة (٣٨)",
+        "start": 34895,
+        "kind": "مادة"
+      }
+    ],
+    "article_numbers": [
+      "مادة (٣٨)"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 34895,
+        "end": 34904,
+        "section": "مادة (٣٨)",
+        "page_no": 29,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 29
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "مادة (٣٨)"
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٨)",
+            "start": 34895,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 34906,
+        "end": 35082,
+        "section": "مادة (٣٨)",
+        "page_no": 29,
+        "block_index": 10,
+        "page_metadata": {
+          "page_no": 29
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يكون تعامل شركة الصرافة نقدا داخل مقارها ومع عملاء موجودين فيها ، ويجوز نقل الأموال فيما بين الشركة وفروعها ، كما يجوز تعامل شركة الصرافة بالبيع والشراء فيما بينها ومع البنوك ."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٨)",
+            "start": 34895,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 35084,
+        "end": 35089,
+        "section": "مادة (٣٨)",
+        "page_no": 30,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 30
+        },
+        "block": {
+          "type": "header",
+          "lang": "ar",
+          "text": "-٣٠ -"
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٨)",
+            "start": 34895,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 35091,
+        "end": 35278,
+        "section": "مادة (٣٨)",
+        "page_no": 30,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 30
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "وفى جميع الأحوال يجب أن يكون التعامل بموجب ايصالات تصدرها الشركة ، وأن تقيد كافة العمليات فى سجلات أو نظم آلية تعد لهذا الغرض وفقا للقواعد والضوابط التى يضعها البنك المركزى فى هذا الشأن ."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٨)",
+            "start": 34895,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 109,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "document_id": "Acquisition_Finance_and_Good_will",
+  "chunk_id": "Acquisition_Finance_and_Good_will:00001193-00002572:70904f8528a7",
+  "language": "ar",
+  "original_text": "،\n\nوعلــى اللائحــة الت نفيذيــة لقــانون البنــك المركــزي والجهــاز المــصرفي والنقــد الــصادرة بقــرار رئــيس الجمهورية رقم ١٠١ لسنة ٤٠٠٢ ،\n\nوبـنـــاء علـــى مـوافـقـــة مجـلـــس إدارة البنـــك المـــركزي المــصري بجلــسته المنعقــدة بتــاريخ ٦ ينــاير ٩٠٠٢ ،\n\nقـــرر ( المادة الأولى )\n\nفي تحديد صافي صأول الشركات بغرض منح الائتمان :\n\n١ - لا يعتد بقيمة الشهرة المتولدة داخليا الناتجة عن إعادة هيكلة الشركات التابعة لمجموعة واحدة .\n\n٢ - إذا كانــت قيمــة الــشهرة ناتجــة عــن عمليــة اســتحواذ بــين شــركتين غيــر مــرتبطتين، يــتم الاعتــداد بقيمــة الشهرة ًوفقا لما يلى :\n\nأ - إذا كانـت عمليـة الاسـتحواذ مـن خـلال مـستث مر اسـتراتيجي - ويقـصد بـذلك أن تعمـل الـشركة المــستحوذة فــي نفــس مجــال نــشاط الــشركة المــستحوذ عليهــا أو تتكامــل معهــا رأســيا - جــاز الاعتداد بكامل قيمة الشهرة .\n\nب - إذا كانــت عمليــة الاســتحواذ - تـــتم مــن خــلال شـــركات أو صــناديق الاســتثمار المباشـــر أو الــشركات المؤســسة بغــرض إتمــام الاســتحواذ أ و الــشركات العاملــة فــي مجــال رأس المــال المخاطر - يتم الاعتداد بما لا يتجاوز نسبة ٠٥ % من قيمة الشهرة .\n\nــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ\n\nالمركز الرئيسى : ١٣ ش قصر النيل - القاهرة - الرقم البريدى : ١١٥١١ - ت . مكتب : ٥٢٦٢٥٩٣ - داخلى : ٦٨٥ - فاكس : ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "Acquisition_Finance_and_Good_will",
+      "title": "Acquisition_Finance_and_Good_will",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "Acquisition_Finance_and_Good_will",
+        "title": "Acquisition_Finance_and_Good_will",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0001_page.png"
+      },
+      {
+        "page_no": 2,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+      },
+      {
+        "page_no": 3,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0003_page.png"
+      },
+      {
+        "page_no": 4,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0004_page.png"
+      },
+      {
+        "page_no": 5,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0005_page.png"
+      },
+      {
+        "page_no": 6,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0006_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/Acquisition_Finance_and_Good_will.json",
+    "char_start": 1193,
+    "char_end": 2572,
+    "page_numbers": [
+      2
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 1087,
+        "end": 1194,
+        "section": "قرار مجلس إدارة البنك المركزي المصري رقم ٤٠١ / ٩٠٠٢ بجلسته المنعقدة في ٦ يناير ٩٠٠٢ بشأن ضوابط تقييم الشهرة",
+        "page_no": 2,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بعـد الاطـلاع علي قـانون البنـك المـركـزي والجـهـاز المـصـرفي والنقـد الصـادر بالقـانـون رقم ٨٨ لسنة ٣٠٠٢ ،",
+          "bbox": [
+            106,
+            348,
+            890,
+            381
+          ],
+          "block_id": "p0002_b009"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1196,
+        "end": 1336,
+        "section": "قرار مجلس إدارة البنك المركزي المصري رقم ٤٠١ / ٩٠٠٢ بجلسته المنعقدة في ٦ يناير ٩٠٠٢ بشأن ضوابط تقييم الشهرة",
+        "page_no": 2,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وعلــى اللائحــة الت نفيذيــة لقــانون البنــك المركــزي والجهــاز المــصرفي والنقــد الــصادرة بقــرار رئــيس الجمهورية رقم ١٠١ لسنة ٤٠٠٢ ،",
+          "bbox": [
+            97,
+            399,
+            903,
+            433
+          ],
+          "block_id": "p0002_b010"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1338,
+        "end": 1456,
+        "section": "قرار مجلس إدارة البنك المركزي المصري رقم ٤٠١ / ٩٠٠٢ بجلسته المنعقدة في ٦ يناير ٩٠٠٢ بشأن ضوابط تقييم الشهرة",
+        "page_no": 2,
+        "block_index": 10,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وبـنـــاء علـــى مـوافـقـــة مجـلـــس إدارة البنـــك المـــركزي المــصري بجلــسته المنعقــدة بتــاريخ ٦ ينــاير ٩٠٠٢ ،",
+          "bbox": [
+            97,
+            451,
+            903,
+            485
+          ],
+          "block_id": "p0002_b011"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1458,
+        "end": 1482,
+        "section": "قـــرر ( المادة الأولى )",
+        "page_no": 2,
+        "block_index": 11,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "قـــرر ( المادة الأولى )",
+          "bbox": [
+            445,
+            509,
+            555,
+            542
+          ],
+          "block_id": "p0002_b012"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1484,
+        "end": 1530,
+        "section": "قـــرر ( المادة الأولى )",
+        "page_no": 2,
+        "block_index": 12,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "في تحديد صافي صأول الشركات بغرض منح الائتمان :",
+          "bbox": [
+            498,
+            558,
+            903,
+            573
+          ],
+          "block_id": "p0002_b013"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1532,
+        "end": 1627,
+        "section": "قـــرر ( المادة الأولى )",
+        "page_no": 2,
+        "block_index": 13,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "١ - لا يعتد بقيمة الشهرة المتولدة داخليا الناتجة عن إعادة هيكلة الشركات التابعة لمجموعة واحدة .",
+          "bbox": [
+            159,
+            596,
+            873,
+            611
+          ],
+          "block_id": "p0002_b014"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1629,
+        "end": 1771,
+        "section": "قـــرر ( المادة الأولى )",
+        "page_no": 2,
+        "block_index": 14,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "٢ - إذا كانــت قيمــة الــشهرة ناتجــة عــن عمليــة اســتحواذ بــين شــركتين غيــر مــرتبطتين، يــتم الاعتــداد بقيمــة الشهرة ًوفقا لما يلى :",
+          "bbox": [
+            97,
+            634,
+            873,
+            668
+          ],
+          "block_id": "p0002_b015"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1773,
+        "end": 1995,
+        "section": "قـــرر ( المادة الأولى )",
+        "page_no": 2,
+        "block_index": 15,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "أ - إذا كانـت عمليـة الاسـتحواذ مـن خـلال مـستث مر اسـتراتيجي - ويقـصد بـذلك أن تعمـل الـشركة المــستحوذة فــي نفــس مجــال نــشاط الــشركة المــستحوذ عليهــا أو تتكامــل معهــا رأســيا - جــاز الاعتداد بكامل قيمة الشهرة .",
+          "bbox": [
+            97,
+            692,
+            823,
+            745
+          ],
+          "block_id": "p0002_b016"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1997,
+        "end": 2258,
+        "section": "قـــرر ( المادة الأولى )",
+        "page_no": 2,
+        "block_index": 16,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "ب - إذا كانــت عمليــة الاســتحواذ - تـــتم مــن خــلال شـــركات أو صــناديق الاســتثمار المباشـــر أو الــشركات المؤســسة بغــرض إتمــام الاســتحواذ أ و الــشركات العاملــة فــي مجــال رأس المــال المخاطر - يتم الاعتداد بما لا يتجاوز نسبة ٠٥ % من قيمة الشهرة .",
+          "bbox": [
+            97,
+            749,
+            823,
+            802
+          ],
+          "block_id": "p0002_b017"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2260,
+        "end": 2460,
+        "section": "قـــرر ( المادة الأولى )",
+        "page_no": 2,
+        "block_index": 17,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ",
+          "bbox": [
+            68,
+            896,
+            903,
+            909
+          ],
+          "block_id": "p0002_b018"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2462,
+        "end": 2605,
+        "section": "قـــرر ( المادة الأولى )",
+        "page_no": 2,
+        "block_index": 18,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Acquisition_Finance_and_Good_will_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "footer",
+          "lang": "unknown",
+          "text": "المركز الرئيسى : ١٣ ش قصر النيل - القاهرة - الرقم البريدى : ١١٥١١ - ت . مكتب : ٥٢٦٢٥٩٣ - داخلى : ٦٨٥ - فاكس : ٥٢٦٢٥٩٣ : ٢٨٦٧١٩٣ : ٢٧٦ : ٢٦٦٨٣٩٣",
+          "bbox": [
+            95,
+            912,
+            899,
+            939
+          ],
+          "block_id": "p0002_b019"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 507,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "يتناول المقطع قرار البنك المركزي المصري بشأن تقييم الشهرة عند تحديد صافي أصول الشركات لغرض منح الائتمان. ويميز بين الشهرة الداخلية الناتجة عن إعادة هيكلة مجموعة واحدة والشهرة الناتجة عن استحواذ بين شركتين غير مرتبطتين، مع التفريق بحسب نوع المستثمر.",
+  "contextualized_text": "يتناول المقطع قرار البنك المركزي المصري بشأن تقييم الشهرة عند تحديد صافي أصول الشركات لغرض منح الائتمان. ويميز بين الشهرة الداخلية الناتجة عن إعادة هيكلة مجموعة واحدة والشهرة الناتجة عن استحواذ بين شركتين غير مرتبطتين، مع التفريق بحسب نوع المستثمر.\n\n،\n\nوعلــى اللائحــة الت نفيذيــة لقــانون البنــك المركــزي والجهــاز المــصرفي والنقــد الــصادرة بقــرار رئــيس الجمهورية رقم ١٠١ لسنة ٤٠٠٢ ،\n\nوبـنـــاء علـــى مـوافـقـــة مجـلـــس إدارة البنـــك المـــركزي المــصري بجلــسته المنعقــدة بتــاريخ ٦ ينــاير ٩٠٠٢ ،\n\nقـــرر ( المادة الأولى )\n\nفي تحديد صافي صأول الشركات بغرض منح الائتمان :\n\n١ - لا يعتد بقيمة الشهرة المتولدة داخليا الناتجة عن إعادة هيكلة الشركات التابعة لمجموعة واحدة .\n\n٢ - إذا كانــت قيمــة الــشهرة ناتجــة عــن عمليــة اســتحواذ بــين شــركتين غيــر مــرتبطتين، يــتم الاعتــداد بقيمــة الشهرة ًوفقا لما يلى :\n\nأ - إذا كانـت عمليـة الاسـتحواذ مـن خـلال مـستث مر اسـتراتيجي - ويقـصد بـذلك أن تعمـل الـشركة المــستحوذة فــي نفــس مجــال نــشاط الــشركة المــستحوذ عليهــا أو تتكامــل معهــا رأســيا - جــاز الاعتداد بكامل قيمة الشهرة .\n\nب - إذا كانــت عمليــة الاســتحواذ - تـــتم مــن خــلال شـــركات أو صــناديق الاســتثمار المباشـــر أو الــشركات المؤســسة بغــرض إتمــام الاســتحواذ أ و الــشركات العاملــة فــي مجــال رأس المــال المخاطر - يتم الاعتداد بما لا يتجاوز نسبة ٠٥ % من قيمة الشهرة .\n\nــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ\n\nالمركز الرئيسى : ١٣ ش قصر النيل - القاهرة - الرقم البريدى : ١١٥١١ - ت . مكتب : ٥٢٦٢٥٩٣ - داخلى : ٦٨٥ - فاكس : ",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "b78152fa838a546f016481a4ff7f816d476b70fdcd434d772bb4d214644988d1",
+    "request_hash": "83ab0453e5c80bf221d067e764a61d380cefa11dfbef4729d9955156c5ba2707",
+    "context_chars": 248,
+    "context_tokens_bge": 66,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 11596
+    }
+  }
+}

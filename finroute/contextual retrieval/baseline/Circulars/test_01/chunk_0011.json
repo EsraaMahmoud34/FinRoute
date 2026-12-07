@@ -1,0 +1,557 @@
+{
+  "document_id": "test_01",
+  "chunk_id": "test_01:00015763-00017207:698710ca8345",
+  "language": "ar",
+  "original_text": "؟) معدل التضخم لأسعار المستهلكين لكل المناطق. وي\n\nهو الخاص بمعدل التضخم لأسعار المستهلكين للحضر.\n\n1\n\nُعر\n\nي\n\n{\"description\": \"Description unavailable\", \"image_path\": \"E:\\\\GP documents\\\\the document ingestion module(lastttt)\\\\data\\\\extracted_json\\\\Circulars\\\\test_01_images\\\\p0006_fig_012.png\", \"kind\": \"image\"}\n\n{\"description\": \"Description unavailable\", \"image_path\": \"E:\\\\GP documents\\\\the document ingestion module(lastttt)\\\\data\\\\extracted_json\\\\Circulars\\\\test_01_images\\\\p0006_fig_013.png\", \"kind\": \"image\"}\n\n{\"description\": \"Description unavailable\", \"image_path\": \"E:\\\\GP documents\\\\the document ingestion module(lastttt)\\\\data\\\\extracted_json\\\\Circulars\\\\test_01_images\\\\p0006_fig_014.png\", \"kind\": \"image\"}\n\nال\n\nأبرز التطورات الشهرية - أغسطس :7١77 خكل 1 المساهمة النسبية في المعدل الشهري التضكم العام\n\nانخفض المعدل الشهري لتضخم السلع الغذائية للشهر الثالث على التوالي مسجلا السلع الغذائية الأساسية ك.\n\nسالب ١,١/زء ليسهم بنحو سالب ١87, نقطة مئوية في المعدل الشهري للتضخم ١ الله السحية لماه ري 0\n\n8 8 مجموعة السلع الأستهلاكية 1 8\n\nالعام. وجاء ذلك مدفوعا بشكل أسامي بالتطورات الآتية: 0 1\n\n> سجلت أسعار مجموعة الخضروات والفواكه الطازجة سالب 5,02 لتسهم ١ | / ١ 1 إجاا 0\n\nبنحو سالب ٠0, نقطة مئوية في المعدل الشهري للتضخم العام. ويعكس ذلك ل يد بارال اليا 7\n\nبصورة رئيسية تراجع أسعار الخضروات الطازجة بنسبة 8,7غ» وكذا تراجع أسعار د ذو 4ه 5ه 2 أي بو ده د 3\n\nالفواكه الطازجة بنسبة ١7, /زء وذلك خلافا لأنماطهما الموسمية المعتادة. 1 5 370 53 1 م ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "test_01",
+      "title": "test_01",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "test_01",
+        "title": "test_01",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+      },
+      {
+        "page_no": 7,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+      },
+      {
+        "page_no": 8,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0010_page.png"
+      },
+      {
+        "page_no": 11,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0011_page.png"
+      },
+      {
+        "page_no": 12,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0012_page.png"
+      },
+      {
+        "page_no": 13,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0013_page.png"
+      },
+      {
+        "page_no": 14,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/test_01.json",
+    "char_start": 15763,
+    "char_end": 17207,
+    "page_numbers": [
+      6,
+      7
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 15663,
+        "end": 15811,
+        "section": "",
+        "page_no": 6,
+        "block_index": 34,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الوجه البحري والوجه القبلي ومدن القناة والمحافظات الحدودية؛ ؟) معدل التضخم لأسعار المستهلكين للريف؛ ؟) معدل التضخم لأسعار المستهلكين لكل المناطق. وي",
+          "bbox": [
+            19,
+            30,
+            97,
+            31
+          ],
+          "block_id": "p0006_b035"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15813,
+        "end": 15859,
+        "section": "",
+        "page_no": 6,
+        "block_index": 35,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "هو الخاص بمعدل التضخم لأسعار المستهلكين للحضر.",
+          "bbox": [
+            2,
+            31,
+            28,
+            32
+          ],
+          "block_id": "p0006_b036"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15861,
+        "end": 15862,
+        "section": "",
+        "page_no": 6,
+        "block_index": 36,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1",
+          "bbox": [
+            2,
+            32,
+            3,
+            33
+          ],
+          "block_id": "p0006_b037"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15864,
+        "end": 15867,
+        "section": "",
+        "page_no": 6,
+        "block_index": 37,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ُعر",
+          "bbox": [
+            64,
+            6,
+            65,
+            7
+          ],
+          "block_id": "p0006_b038"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15869,
+        "end": 15870,
+        "section": "",
+        "page_no": 6,
+        "block_index": 38,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ي",
+          "bbox": [
+            65,
+            6,
+            66,
+            7
+          ],
+          "block_id": "p0006_b039"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 15872,
+        "end": 16073,
+        "section": "",
+        "page_no": 6,
+        "block_index": 39,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_fig_012.png"
+          },
+          "bbox": [
+            89,
+            532,
+            474,
+            768
+          ],
+          "block_id": "p0006_b040"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 16075,
+        "end": 16276,
+        "section": "",
+        "page_no": 6,
+        "block_index": 40,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_fig_013.png"
+          },
+          "bbox": [
+            815,
+            21,
+            891,
+            78
+          ],
+          "block_id": "p0006_b041"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 16278,
+        "end": 16479,
+        "section": "",
+        "page_no": 6,
+        "block_index": 41,
+        "page_metadata": {
+          "page_no": 6,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+        },
+        "block": {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_fig_014.png"
+          },
+          "bbox": [
+            507,
+            530,
+            906,
+            746
+          ],
+          "block_id": "p0006_b042"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 16481,
+        "end": 16483,
+        "section": "",
+        "page_no": 7,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ال",
+          "bbox": [
+            2,
+            1,
+            3,
+            2
+          ],
+          "block_id": "p0007_b001"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 16485,
+        "end": 16573,
+        "section": "",
+        "page_no": 7,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أبرز التطورات الشهرية - أغسطس :7١77 خكل 1 المساهمة النسبية في المعدل الشهري التضكم العام",
+          "bbox": [
+            2,
+            3,
+            50,
+            4
+          ],
+          "block_id": "p0007_b002"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 16575,
+        "end": 16673,
+        "section": "",
+        "page_no": 7,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "انخفض المعدل الشهري لتضخم السلع الغذائية للشهر الثالث على التوالي مسجلا السلع الغذائية الأساسية ك.",
+          "bbox": [
+            2,
+            4,
+            56,
+            5
+          ],
+          "block_id": "p0007_b003"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 16675,
+        "end": 16766,
+        "section": "",
+        "page_no": 7,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "سالب ١,١/زء ليسهم بنحو سالب ١87, نقطة مئوية في المعدل الشهري للتضخم ١ الله السحية لماه ري 0",
+          "bbox": [
+            2,
+            6,
+            51,
+            7
+          ],
+          "block_id": "p0007_b004"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 16768,
+        "end": 16800,
+        "section": "",
+        "page_no": 7,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "8 8 مجموعة السلع الأستهلاكية 1 8",
+          "bbox": [
+            2,
+            8,
+            19,
+            8
+          ],
+          "block_id": "p0007_b005"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 16802,
+        "end": 16857,
+        "section": "",
+        "page_no": 7,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "العام. وجاء ذلك مدفوعا بشكل أسامي بالتطورات الآتية: 0 1",
+          "bbox": [
+            2,
+            9,
+            30,
+            10
+          ],
+          "block_id": "p0007_b006"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 16859,
+        "end": 16937,
+        "section": "",
+        "page_no": 7,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> سجلت أسعار مجموعة الخضروات والفواكه الطازجة سالب 5,02 لتسهم ١ | / ١ 1 إجاا 0",
+          "bbox": [
+            2,
+            11,
+            41,
+            12
+          ],
+          "block_id": "p0007_b007"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 16939,
+        "end": 17022,
+        "section": "",
+        "page_no": 7,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بنحو سالب ٠0, نقطة مئوية في المعدل الشهري للتضخم العام. ويعكس ذلك ل يد بارال اليا 7",
+          "bbox": [
+            2,
+            12,
+            46,
+            13
+          ],
+          "block_id": "p0007_b008"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17024,
+        "end": 17120,
+        "section": "",
+        "page_no": 7,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بصورة رئيسية تراجع أسعار الخضروات الطازجة بنسبة 8,7غ» وكذا تراجع أسعار د ذو 4ه 5ه 2 أي بو ده د 3",
+          "bbox": [
+            2,
+            13,
+            50,
+            13
+          ],
+          "block_id": "p0007_b009"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17122,
+        "end": 17212,
+        "section": "",
+        "page_no": 7,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الفواكه الطازجة بنسبة ١7, /زء وذلك خلافا لأنماطهما الموسمية المعتادة. 1 5 370 53 1 م 1 3 3",
+          "bbox": [
+            2,
+            14,
+            46,
+            14
+          ],
+          "block_id": "p0007_b010"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 512,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}
