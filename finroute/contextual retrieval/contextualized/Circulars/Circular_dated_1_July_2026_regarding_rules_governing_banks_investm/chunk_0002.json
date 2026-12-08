@@ -1,0 +1,253 @@
+{
+  "document_id": "Circular_dated_1_July_2026_regarding_rules_governing_banks_investm",
+  "chunk_id": "Circular_dated_1_July_2026_regarding_rules_governing_banks_investm:00001556-00003059:b2c4aa76757a",
+  "language": "ar",
+  "original_text": "dir=\"rtl\">الأجل طويلة للسندات الائتماني التصنيف</th><th>AAA</th><th dir=\"rtl\">AA+ إلى AA-</th><th dir=\"rtl\">A- إلى A+</th><th dir=\"rtl\">BBB+ إلى BBB-</th></tr><tr><td dir=\"rtl\">المخاطر وزن</td><td>100 %</td><td>150 %</td><td>200 %</td><td>300 %</td></tr></tbody></table>\n\n<table><tbody><tr><th dir=\"rtl\">الأجل قصيرة للسندات الائتماني التصنيف</th><th>A-1/P-1</th><th>A-2/P-2</th><th>A-3/P-3</th></tr><tr><td dir=\"rtl\">المخاطر وزن</td><td>150 %</td><td>200 %</td><td>300 %</td></tr></tbody></table>\n\n4 - إعداد دراسة شاملة عن كافة السندات المزمع الاستثمار بها وتحديد كافة المخاطر التي قد تؤثر على التدفقات النقدية المتوقعة، على أن يشمل ذلك تقييم مستوى الجدارة الائتمانية للشركة المنشئة / المصدرة من خلال دراسة البيانات المالية وغير المالية المتاحة عنها .\n\n5 - وضع إجراءات وضوابط لمتابعة مؤشرات أداء كافة السندات بشكل مستمر، مع إعداد تقارير ربع سنوية بالنتائج وعرضها على لجنة المخاطر بالبنك التي تقوم بدورها برفع التوصيات إلى مجلس الإدارة .\n\n6 - الحصول على شهادة من مراقب الحسابات تفيد التزام الشركات المنشئة / المصدرة بتطبيق الحد الأقصى لنسبة قيمة الأقساط المستحقة إلى الدخل الشهري للفرد ) المقررة من قبل البنك المركزي بموجب الكتاب الدوري المؤرخ ٩1 ديسمبر ٩201 ( ، وذلك بالنسبة للشركات المطالبة بتطبيق هذا الحد .\n\n7 - مراعاة أن تكون سندات التوريق الخاصة بشركات التنمية العقارية أو شركات التمويل العقاري تخص وحدات تم تسليمها فعلياً إلى مشتريها .\n\n8 - التأكيد على الالتزام بما ورد بالخطاب الدوري المؤرخ 24 سبتمبر 2025 بضرورة الحصول على خطاب من الهيئة العامة للرقابة المالية قبل التوظيف ) منح / تجديد تسهيلات ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "Circular_dated_1_July_2026_regarding_rules_governing_banks_investm",
+      "title": "Circular_dated_1_July_2026_regarding_rules_governing_banks_investm",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "Circular_dated_1_July_2026_regarding_rules_governing_banks_investm",
+        "title": "Circular_dated_1_July_2026_regarding_rules_governing_banks_investm",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_July_2026_regarding_rules_governing_banks_investm_images\\p0001_page.png"
+      },
+      {
+        "page_no": 2,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_July_2026_regarding_rules_governing_banks_investm_images\\p0002_page.png"
+      },
+      {
+        "page_no": 3
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/Circular_dated_1_July_2026_regarding_rules_governing_banks_investm.json",
+    "char_start": 1556,
+    "char_end": 3059,
+    "page_numbers": [
+      2
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 1534,
+        "end": 1826,
+        "section": "3 - استخدام الجداول التالية لتحديد أوزان المخاطر الخاصة بالاستثمارات في سندات الشركات وسندات التوريق :",
+        "page_no": 2,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_July_2026_regarding_rules_governing_banks_investm_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "table",
+          "lang": "mixed",
+          "table": {
+            "html": "<table><tbody><tr><th dir=\"rtl\">الأجل طويلة للسندات الائتماني التصنيف</th><th>AAA</th><th dir=\"rtl\">AA+ إلى AA-</th><th dir=\"rtl\">A- إلى A+</th><th dir=\"rtl\">BBB+ إلى BBB-</th></tr><tr><td dir=\"rtl\">المخاطر وزن</td><td>100 %</td><td>150 %</td><td>200 %</td><td>300 %</td></tr></tbody></table>"
+          },
+          "bbox": [
+            119,
+            189,
+            856,
+            277
+          ],
+          "block_id": "p0002_b002"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1828,
+        "end": 2052,
+        "section": "3 - استخدام الجداول التالية لتحديد أوزان المخاطر الخاصة بالاستثمارات في سندات الشركات وسندات التوريق :",
+        "page_no": 2,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_July_2026_regarding_rules_governing_banks_investm_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "table",
+          "lang": "mixed",
+          "table": {
+            "html": "<table><tbody><tr><th dir=\"rtl\">الأجل قصيرة للسندات الائتماني التصنيف</th><th>A-1/P-1</th><th>A-2/P-2</th><th>A-3/P-3</th></tr><tr><td dir=\"rtl\">المخاطر وزن</td><td>150 %</td><td>200 %</td><td>300 %</td></tr></tbody></table>"
+          },
+          "bbox": [
+            120,
+            302,
+            855,
+            389
+          ],
+          "block_id": "p0002_b003"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2054,
+        "end": 2307,
+        "section": "3 - استخدام الجداول التالية لتحديد أوزان المخاطر الخاصة بالاستثمارات في سندات الشركات وسندات التوريق :",
+        "page_no": 2,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_July_2026_regarding_rules_governing_banks_investm_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "4 - إعداد دراسة شاملة عن كافة السندات المزمع الاستثمار بها وتحديد كافة المخاطر التي قد تؤثر على التدفقات النقدية المتوقعة، على أن يشمل ذلك تقييم مستوى الجدارة الائتمانية للشركة المنشئة / المصدرة من خلال دراسة البيانات المالية وغير المالية المتاحة عنها .",
+          "bbox": [
+            121,
+            427,
+            892,
+            494
+          ],
+          "block_id": "p0002_b004"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2309,
+        "end": 2492,
+        "section": "3 - استخدام الجداول التالية لتحديد أوزان المخاطر الخاصة بالاستثمارات في سندات الشركات وسندات التوريق :",
+        "page_no": 2,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_July_2026_regarding_rules_governing_banks_investm_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "5 - وضع إجراءات وضوابط لمتابعة مؤشرات أداء كافة السندات بشكل مستمر، مع إعداد تقارير ربع سنوية بالنتائج وعرضها على لجنة المخاطر بالبنك التي تقوم بدورها برفع التوصيات إلى مجلس الإدارة .",
+          "bbox": [
+            121,
+            514,
+            892,
+            554
+          ],
+          "block_id": "p0002_b005"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2494,
+        "end": 2765,
+        "section": "3 - استخدام الجداول التالية لتحديد أوزان المخاطر الخاصة بالاستثمارات في سندات الشركات وسندات التوريق :",
+        "page_no": 2,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_July_2026_regarding_rules_governing_banks_investm_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "6 - الحصول على شهادة من مراقب الحسابات تفيد التزام الشركات المنشئة / المصدرة بتطبيق الحد الأقصى لنسبة قيمة الأقساط المستحقة إلى الدخل الشهري للفرد ) المقررة من قبل البنك المركزي بموجب الكتاب الدوري المؤرخ ٩1 ديسمبر ٩201 ( ، وذلك بالنسبة للشركات المطالبة بتطبيق هذا الحد .",
+          "bbox": [
+            121,
+            574,
+            892,
+            641
+          ],
+          "block_id": "p0002_b006"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2767,
+        "end": 2897,
+        "section": "3 - استخدام الجداول التالية لتحديد أوزان المخاطر الخاصة بالاستثمارات في سندات الشركات وسندات التوريق :",
+        "page_no": 2,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_July_2026_regarding_rules_governing_banks_investm_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "7 - مراعاة أن تكون سندات التوريق الخاصة بشركات التنمية العقارية أو شركات التمويل العقاري تخص وحدات تم تسليمها فعلياً إلى مشتريها .",
+          "bbox": [
+            121,
+            661,
+            892,
+            702
+          ],
+          "block_id": "p0002_b007"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2899,
+        "end": 3290,
+        "section": "3 - استخدام الجداول التالية لتحديد أوزان المخاطر الخاصة بالاستثمارات في سندات الشركات وسندات التوريق :",
+        "page_no": 2,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_July_2026_regarding_rules_governing_banks_investm_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "8 - التأكيد على الالتزام بما ورد بالخطاب الدوري المؤرخ 24 سبتمبر 2025 بضرورة الحصول على خطاب من الهيئة العامة للرقابة المالية قبل التوظيف ) منح / تجديد تسهيلات ائتمانية، عمليات التوريق، . . . . . . ( لدى كافة الشركات الخاضعة لرقابة الهيئة بما يفيد سلامة أداء تلك الشركات والتزامها بالمعايير والقواعد لممارسة النشاط المحدد من الهيئة، وعدم وجود أي مخالفات قائمة أو أي تدابير أو جزاءات إدارية .",
+          "bbox": [
+            121,
+            722,
+            892,
+            815
+          ],
+          "block_id": "p0002_b008"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 512,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "يعرض هذا الجزء من كتاب ١ يوليو ٢٠٢٦ جداول أوزان مخاطر السندات بحسب التصنيف الائتماني والأجل، ثم متطلبات دراسة الاستثمار ومتابعة الأداء وتقارير لجنة المخاطر. ويشمل شهادة مراقب الحسابات المتعلقة بنسبة الأقساط إلى الدخل وضوابط سندات التوريق المرتبطة بوحدات عقارية تم تسليمها فعليا.",
+  "contextualized_text": "يعرض هذا الجزء من كتاب ١ يوليو ٢٠٢٦ جداول أوزان مخاطر السندات بحسب التصنيف الائتماني والأجل، ثم متطلبات دراسة الاستثمار ومتابعة الأداء وتقارير لجنة المخاطر. ويشمل شهادة مراقب الحسابات المتعلقة بنسبة الأقساط إلى الدخل وضوابط سندات التوريق المرتبطة بوحدات عقارية تم تسليمها فعليا.\n\ndir=\"rtl\">الأجل طويلة للسندات الائتماني التصنيف</th><th>AAA</th><th dir=\"rtl\">AA+ إلى AA-</th><th dir=\"rtl\">A- إلى A+</th><th dir=\"rtl\">BBB+ إلى BBB-</th></tr><tr><td dir=\"rtl\">المخاطر وزن</td><td>100 %</td><td>150 %</td><td>200 %</td><td>300 %</td></tr></tbody></table>\n\n<table><tbody><tr><th dir=\"rtl\">الأجل قصيرة للسندات الائتماني التصنيف</th><th>A-1/P-1</th><th>A-2/P-2</th><th>A-3/P-3</th></tr><tr><td dir=\"rtl\">المخاطر وزن</td><td>150 %</td><td>200 %</td><td>300 %</td></tr></tbody></table>\n\n4 - إعداد دراسة شاملة عن كافة السندات المزمع الاستثمار بها وتحديد كافة المخاطر التي قد تؤثر على التدفقات النقدية المتوقعة، على أن يشمل ذلك تقييم مستوى الجدارة الائتمانية للشركة المنشئة / المصدرة من خلال دراسة البيانات المالية وغير المالية المتاحة عنها .\n\n5 - وضع إجراءات وضوابط لمتابعة مؤشرات أداء كافة السندات بشكل مستمر، مع إعداد تقارير ربع سنوية بالنتائج وعرضها على لجنة المخاطر بالبنك التي تقوم بدورها برفع التوصيات إلى مجلس الإدارة .\n\n6 - الحصول على شهادة من مراقب الحسابات تفيد التزام الشركات المنشئة / المصدرة بتطبيق الحد الأقصى لنسبة قيمة الأقساط المستحقة إلى الدخل الشهري للفرد ) المقررة من قبل البنك المركزي بموجب الكتاب الدوري المؤرخ ٩1 ديسمبر ٩201 ( ، وذلك بالنسبة للشركات المطالبة بتطبيق هذا الحد .\n\n7 - مراعاة أن تكون سندات التوريق الخاصة بشركات التنمية العقارية أو شركات التمويل العقاري تخص وحدات تم تسليمها فعلياً إلى مشتريها .\n\n8 - التأكيد على الالتزام بما ورد بالخطاب الدوري المؤرخ 24 سبتمبر 2025 بضرورة الحصول على خطاب من الهيئة العامة للرقابة المالية قبل التوظيف ) منح / تجديد تسهيلات ",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "8fa4b51f35a7b609301271368e168142252346936142f95dd24358a7eadab98e",
+    "request_hash": "942a9115b422ecfd99f676324894ca24773132b8422f57f843e268a7f649aee6",
+    "context_chars": 278,
+    "context_tokens_bge": 81,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 3864
+    }
+  }
+}

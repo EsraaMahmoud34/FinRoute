@@ -1,0 +1,964 @@
+{
+  "document_id": "cbe_license_revocation_ch3",
+  "chunk_id": "cbe_license_revocation_ch3:00000000-00001709:9d307380f521",
+  "language": "ar",
+  "original_text": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل\n\n١- لا يجوز لأي بنك وقف عملياته جزئياً أو كلياً إلا بموافقة مسبقة من مجلس إدارة البنك المركزي، وتُصدر الموافقة في حالات الوقف الكلي بعد التثبت من أن البنك قد قدم ضمانات كافية أو أبرأ ذمته نهائياً من التزاماته القانونية؛ وعلى الأخص التزاماته قبل أصحاب الودائع وغيرهم من الدائنين وحقوق العاملين.\n\n٢- يجوز إلغاء الترخيص وشطب تسجيل البنك بقرار من مجلس إدارة البنك المركزي وفقاً للحالات الآتية:\n\n٢-١ إذا ارتكب مخالفة جسيمة أو متكررة لأحكام قانون البنك المركزي والجهاز المصرفي المشار إليه أو القرارات الصادرة تنفيذاً له، ولم يقم بإزالة المخالفة خلال المدة وبالشروط التي يحددها مجلس إدارة البنك المركزي.\n\n٢-٢ إذا اتبع سياسة من شأنها الإضرار بالمصلحة الاقتصادية العامة أو بالسياسة النقدية أو بالنظام المصرفي أو بمصالح المودعين.\n\n٢-٣ إذا توقف عن مزاولة نشاطه أو تقدم بطلب لإيقاف نشاطه وتصفيته اختياريًا.\n\n٢-٤ إذا تحققت أي من حالات اعتبار البنك متعثراً وارتأى البنك المركزى عدم ملائمه تسوية أوضاع البنك المتعثر وقرر تصفيته.\n\n٢-٥ إذا تبين أن الترخيص للبنك تم بناءً على بيانات خاطئة قدمها للبنك المركزي.\n\n٢-٦ إذا فقد شرطا من شروط الترخيص.\n\n٢-٧ إذا حدث تغيير جوهري في البيانات التي منح الترخيص بناءً عليها.\n\n٢-٨ إذا لم يبدأ البنك بممارسة أعماله خلال إثني عشر شهر بالنسبة للبنك المتخذ شكل شركة مساهمة مصرية وستة أشهر بالنسبة لفرع البنك الأجنبي، وذلك من تاريخ الحصول على الترخيص أو التوقف عن قبول الودائع بعد البدء بممارسة أعماله المصرفية.\n\n٢-٩ إذا تم دمج البنك في بنك آخر أو تم بيع كل موجوداته أو معظمها.\n\n٢ - ١٠ إذا توقف المركز الرئيسي للمؤسسة المالية الأجنبية التابع لها الشركة المساهمة المصرية أو فرع البنك الأجنبي عن ممارسة أعمال قبول الودائع.\n\n٢-١١ بالإضافة إلى ما سبق، يتم إلغاء ترخيص فرع البنك الأجنبي في الحالات التالية:\n\nکتاب نائب محافظ البنك ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "doc_id": "cbe_license_revocation_ch3",
+      "source_org": "CBE",
+      "source_url": null,
+      "category": "Banking Regulation",
+      "doc_type": "regulation",
+      "file_format": "pdf",
+      "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+      "title_alt": null,
+      "language": "ar",
+      "parallel_doc_id": null,
+      "document_number": null,
+      "issue_date": "2021-11-14",
+      "period": null,
+      "issuing_authority": "Central Bank of Egypt",
+      "version_status": "current",
+      "page_count": 5,
+      "warnings": []
+    },
+    "links": [
+      {
+        "from": "p0001_b004",
+        "to": null,
+        "type": "references",
+        "how": "explicit",
+        "anchor_text": "قانون البنك المركزي والجهاز المصرفي المشار إليه",
+        "resolved": false
+      }
+    ],
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "doc_id": "cbe_license_revocation_ch3",
+        "source_org": "CBE",
+        "source_url": null,
+        "category": "Banking Regulation",
+        "doc_type": "regulation",
+        "file_format": "pdf",
+        "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "title_alt": null,
+        "language": "ar",
+        "parallel_doc_id": null,
+        "document_number": null,
+        "issue_date": "2021-11-14",
+        "period": null,
+        "issuing_authority": "Central Bank of Egypt",
+        "version_status": "current",
+        "page_count": 5,
+        "warnings": []
+      },
+      "links": [
+        {
+          "from": "p0001_b004",
+          "to": null,
+          "type": "references",
+          "how": "explicit",
+          "anchor_text": "قانون البنك المركزي والجهاز المصرفي المشار إليه",
+          "resolved": false
+        }
+      ]
+    },
+    "ingestion_pages": [
+      {
+        "page_id": "cbe_license_revocation_ch3_p0001",
+        "page_no": 1,
+        "printed_label": "١",
+        "sheet_name": null,
+        "image_path": null,
+        "page_size": {
+          "width": 595,
+          "height": 842,
+          "unit": "pt"
+        },
+        "bbox_format": null,
+        "direction": "rtl",
+        "layout": "single_column",
+        "page_type": "text",
+        "ocr_used": false
+      },
+      {
+        "page_id": "cbe_license_revocation_ch3_p0002",
+        "page_no": 2,
+        "printed_label": "۲",
+        "sheet_name": null,
+        "image_path": null,
+        "page_size": {
+          "width": 595,
+          "height": 842,
+          "unit": "pt"
+        },
+        "bbox_format": null,
+        "direction": "rtl",
+        "layout": "single_column",
+        "page_type": "text",
+        "ocr_used": false
+      },
+      {
+        "page_id": "cbe_license_revocation_ch3_p0003",
+        "page_no": 3,
+        "printed_label": "۳",
+        "sheet_name": null,
+        "image_path": null,
+        "page_size": {
+          "width": 595,
+          "height": 842,
+          "unit": "pt"
+        },
+        "bbox_format": null,
+        "direction": "rtl",
+        "layout": "single_column",
+        "page_type": "text",
+        "ocr_used": false
+      },
+      {
+        "page_id": "cbe_license_revocation_ch3_p0004",
+        "page_no": 4,
+        "printed_label": "٤",
+        "sheet_name": null,
+        "image_path": null,
+        "page_size": {
+          "width": 595,
+          "height": 842,
+          "unit": "pt"
+        },
+        "bbox_format": null,
+        "direction": "rtl",
+        "layout": "single_column",
+        "page_type": "text",
+        "ocr_used": false
+      },
+      {
+        "page_id": "cbe_license_revocation_ch3_p0005",
+        "page_no": 5,
+        "printed_label": null,
+        "sheet_name": null,
+        "image_path": null,
+        "page_size": {
+          "width": 595,
+          "height": 842,
+          "unit": "pt"
+        },
+        "bbox_format": null,
+        "direction": "rtl",
+        "layout": "single_column",
+        "page_type": "text",
+        "ocr_used": false
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Regulations Book/cbe_bank_licensing_ch1_3.json",
+    "char_start": 0,
+    "char_end": 1709,
+    "page_numbers": [
+      1
+    ],
+    "section_hierarchy": [
+      {
+        "level": 1,
+        "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "start": 0,
+        "kind": "الفصل"
+      }
+    ],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 0,
+        "end": 70,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 0,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b001",
+          "type": "heading",
+          "reading_order": 1,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل"
+          ],
+          "section_no": "الفصل الثالث",
+          "lang": "ar",
+          "text": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 1,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 0,
+            "kind": "الفصل"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 72,
+        "end": 364,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 1,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b002",
+          "type": "list_item",
+          "reading_order": 2,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل"
+          ],
+          "section_no": "١",
+          "lang": "ar",
+          "text": "١- لا يجوز لأي بنك وقف عملياته جزئياً أو كلياً إلا بموافقة مسبقة من مجلس إدارة البنك المركزي، وتُصدر الموافقة في حالات الوقف الكلي بعد التثبت من أن البنك قد قدم ضمانات كافية أو أبرأ ذمته نهائياً من التزاماته القانونية؛ وعلى الأخص التزاماته قبل أصحاب الودائع وغيرهم من الدائنين وحقوق العاملين.",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 72,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 366,
+        "end": 460,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 2,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b003",
+          "type": "list_item",
+          "reading_order": 3,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل"
+          ],
+          "section_no": "٢",
+          "lang": "ar",
+          "text": "٢- يجوز إلغاء الترخيص وشطب تسجيل البنك بقرار من مجلس إدارة البنك المركزي وفقاً للحالات الآتية:",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 366,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 462,
+        "end": 667,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 3,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b004",
+          "type": "list_item",
+          "reading_order": 4,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "٢"
+          ],
+          "section_no": "٢-١",
+          "lang": "ar",
+          "text": "٢-١ إذا ارتكب مخالفة جسيمة أو متكررة لأحكام قانون البنك المركزي والجهاز المصرفي المشار إليه أو القرارات الصادرة تنفيذاً له، ولم يقم بإزالة المخالفة خلال المدة وبالشروط التي يحددها مجلس إدارة البنك المركزي.",
+          "source": "text_layer",
+          "confidence": 0.97
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 462,
+            "kind": "section"
+          },
+          {
+            "level": 1,
+            "title": "٢",
+            "start": 462,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 669,
+        "end": 790,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 4,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b005",
+          "type": "list_item",
+          "reading_order": 5,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "٢"
+          ],
+          "section_no": "٢-٢",
+          "lang": "ar",
+          "text": "٢-٢ إذا اتبع سياسة من شأنها الإضرار بالمصلحة الاقتصادية العامة أو بالسياسة النقدية أو بالنظام المصرفي أو بمصالح المودعين.",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 669,
+            "kind": "section"
+          },
+          {
+            "level": 1,
+            "title": "٢",
+            "start": 669,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 792,
+        "end": 865,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 5,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b006",
+          "type": "list_item",
+          "reading_order": 6,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "٢"
+          ],
+          "section_no": "٢-٣",
+          "lang": "ar",
+          "text": "٢-٣ إذا توقف عن مزاولة نشاطه أو تقدم بطلب لإيقاف نشاطه وتصفيته اختياريًا.",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 792,
+            "kind": "section"
+          },
+          {
+            "level": 1,
+            "title": "٢",
+            "start": 792,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 867,
+        "end": 984,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 6,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b007",
+          "type": "list_item",
+          "reading_order": 7,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "٢"
+          ],
+          "section_no": "٢-٤",
+          "lang": "ar",
+          "text": "٢-٤ إذا تحققت أي من حالات اعتبار البنك متعثراً وارتأى البنك المركزى عدم ملائمه تسوية أوضاع البنك المتعثر وقرر تصفيته.",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 867,
+            "kind": "section"
+          },
+          {
+            "level": 1,
+            "title": "٢",
+            "start": 867,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 986,
+        "end": 1062,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 7,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b008",
+          "type": "list_item",
+          "reading_order": 8,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "٢"
+          ],
+          "section_no": "٢-٥",
+          "lang": "ar",
+          "text": "٢-٥ إذا تبين أن الترخيص للبنك تم بناءً على بيانات خاطئة قدمها للبنك المركزي.",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 986,
+            "kind": "section"
+          },
+          {
+            "level": 1,
+            "title": "٢",
+            "start": 986,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 1064,
+        "end": 1097,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 8,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b009",
+          "type": "list_item",
+          "reading_order": 9,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "٢"
+          ],
+          "section_no": "٢-٦",
+          "lang": "ar",
+          "text": "٢-٦ إذا فقد شرطا من شروط الترخيص.",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 1064,
+            "kind": "section"
+          },
+          {
+            "level": 1,
+            "title": "٢",
+            "start": 1064,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 1099,
+        "end": 1164,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 9,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b010",
+          "type": "list_item",
+          "reading_order": 10,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "٢"
+          ],
+          "section_no": "٢-٧",
+          "lang": "ar",
+          "text": "٢-٧ إذا حدث تغيير جوهري في البيانات التي منح الترخيص بناءً عليها.",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 1099,
+            "kind": "section"
+          },
+          {
+            "level": 1,
+            "title": "٢",
+            "start": 1099,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 1166,
+        "end": 1395,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 10,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b011",
+          "type": "list_item",
+          "reading_order": 11,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "٢"
+          ],
+          "section_no": "٢-٨",
+          "lang": "ar",
+          "text": "٢-٨ إذا لم يبدأ البنك بممارسة أعماله خلال إثني عشر شهر بالنسبة للبنك المتخذ شكل شركة مساهمة مصرية وستة أشهر بالنسبة لفرع البنك الأجنبي، وذلك من تاريخ الحصول على الترخيص أو التوقف عن قبول الودائع بعد البدء بممارسة أعماله المصرفية.",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 1166,
+            "kind": "section"
+          },
+          {
+            "level": 1,
+            "title": "٢",
+            "start": 1166,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 1397,
+        "end": 1461,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 11,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b012",
+          "type": "list_item",
+          "reading_order": 12,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "٢"
+          ],
+          "section_no": "٢-٩",
+          "lang": "ar",
+          "text": "٢-٩ إذا تم دمج البنك في بنك آخر أو تم بيع كل موجوداته أو معظمها.",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 1397,
+            "kind": "section"
+          },
+          {
+            "level": 1,
+            "title": "٢",
+            "start": 1397,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 1463,
+        "end": 1604,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 12,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b013",
+          "type": "list_item",
+          "reading_order": 13,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "٢"
+          ],
+          "section_no": "٢-١٠",
+          "lang": "ar",
+          "text": "٢ - ١٠ إذا توقف المركز الرئيسي للمؤسسة المالية الأجنبية التابع لها الشركة المساهمة المصرية أو فرع البنك الأجنبي عن ممارسة أعمال قبول الودائع.",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 1463,
+            "kind": "section"
+          },
+          {
+            "level": 1,
+            "title": "٢",
+            "start": 1463,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 1606,
+        "end": 1685,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 13,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b014",
+          "type": "list_item",
+          "reading_order": 14,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "٢"
+          ],
+          "section_no": "٢-١١",
+          "lang": "ar",
+          "text": "٢-١١ بالإضافة إلى ما سبق، يتم إلغاء ترخيص فرع البنك الأجنبي في الحالات التالية:",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 1606,
+            "kind": "section"
+          },
+          {
+            "level": 1,
+            "title": "٢",
+            "start": 1606,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 1687,
+        "end": 1745,
+        "section": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+        "page_no": 1,
+        "block_index": 14,
+        "page_metadata": {
+          "page_id": "cbe_license_revocation_ch3_p0001",
+          "page_no": 1,
+          "printed_label": "١",
+          "sheet_name": null,
+          "image_path": null,
+          "page_size": {
+            "width": 595,
+            "height": 842,
+            "unit": "pt"
+          },
+          "bbox_format": null,
+          "direction": "rtl",
+          "layout": "single_column",
+          "page_type": "text",
+          "ocr_used": false
+        },
+        "block": {
+          "block_id": "p0001_b015",
+          "type": "footer",
+          "reading_order": 15,
+          "bbox": [],
+          "section_path": [
+            "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل"
+          ],
+          "section_no": null,
+          "lang": "ar",
+          "text": "کتاب نائب محافظ البنك المركزي المصري بتاريخ ١٤ نوفمبر ۲۰۲۱",
+          "source": "text_layer",
+          "confidence": 0.98
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الفصل الثالث: إلغاء الترخيص ووقف العمليات جزئياً أو كلياً وشطب التسجيل",
+            "start": 1687,
+            "kind": "section"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 512,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

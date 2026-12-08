@@ -1,0 +1,301 @@
+{
+  "document_id": "fa49cced9362144e91a3",
+  "chunk_id": "fa49cced9362144e91a3:00034329-00034895:47a73cb1914b",
+  "language": "ar",
+  "original_text": "مادة (٣٧)\n\nيجب أن يقتصر نشاط شركة الصرافة التى يُرخص لها بالتعامل فى النقد الأجنبى على نشاط أو أكثر مما يأتى -:\n\nأ - شراء النقد الأجنبى وبيعه لحساب الشركة .\nب - شراء وتحصيل وبيع الشيكات السياحية الصادرة عن البنوك العاملة فى مصر أو فى الخارج لحساب الشركة ، على أن يتم التحصيل فى حالة الشراء والتغطية فى حالة البيع عن طريق حسابات الشركة لدى أحد البنوك المعتمدة فى مصر .\n\nكما يقتصر تمويل نشاط الشركة على مواردها الذاتية من حقوق المساهمين دون الاستعانة بأية موارد أخرى .\n\nويُحظر على الشركة القيام بأى عمل آخر من أعمال البنوك بما فى ذلك إجراء التحويلات من وإلى الخارج .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      },
+      {
+        "page_no": 12
+      },
+      {
+        "page_no": 13
+      },
+      {
+        "page_no": 14
+      },
+      {
+        "page_no": 15
+      },
+      {
+        "page_no": 16
+      },
+      {
+        "page_no": 17
+      },
+      {
+        "page_no": 18
+      },
+      {
+        "page_no": 19
+      },
+      {
+        "page_no": 20
+      },
+      {
+        "page_no": 21
+      },
+      {
+        "page_no": 22
+      },
+      {
+        "page_no": 23
+      },
+      {
+        "page_no": 24
+      },
+      {
+        "page_no": 25
+      },
+      {
+        "page_no": 26
+      },
+      {
+        "page_no": 27
+      },
+      {
+        "page_no": 28
+      },
+      {
+        "page_no": 29
+      },
+      {
+        "page_no": 30
+      },
+      {
+        "page_no": 31
+      },
+      {
+        "page_no": 32
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json",
+    "char_start": 34329,
+    "char_end": 34895,
+    "page_numbers": [
+      29
+    ],
+    "section_hierarchy": [
+      {
+        "level": 0,
+        "title": "الباب الخامس",
+        "start": 34060,
+        "kind": "الباب"
+      },
+      {
+        "level": 3,
+        "title": "مادة (٣٧)",
+        "start": 34329,
+        "kind": "مادة"
+      }
+    ],
+    "article_numbers": [
+      "مادة (٣٧)"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 34329,
+        "end": 34338,
+        "section": "مادة (٣٧)",
+        "page_no": 29,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 29
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "مادة (٣٧)"
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٧)",
+            "start": 34329,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 34340,
+        "end": 34440,
+        "section": "مادة (٣٧)",
+        "page_no": 29,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 29
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يجب أن يقتصر نشاط شركة الصرافة التى يُرخص لها بالتعامل فى النقد الأجنبى على نشاط أو أكثر مما يأتى -:"
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٧)",
+            "start": 34329,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 34442,
+        "end": 34696,
+        "section": "مادة (٣٧)",
+        "page_no": 29,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 29
+        },
+        "block": {
+          "type": "list",
+          "lang": "ar",
+          "text": "أ - شراء النقد الأجنبى وبيعه لحساب الشركة .\nب - شراء وتحصيل وبيع الشيكات السياحية الصادرة عن البنوك العاملة فى مصر أو فى الخارج لحساب الشركة ، على أن يتم التحصيل فى حالة الشراء والتغطية فى حالة البيع عن طريق حسابات الشركة لدى أحد البنوك المعتمدة فى مصر ."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٧)",
+            "start": 34329,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 34698,
+        "end": 34795,
+        "section": "مادة (٣٧)",
+        "page_no": 29,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 29
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "كما يقتصر تمويل نشاط الشركة على مواردها الذاتية من حقوق المساهمين دون الاستعانة بأية موارد أخرى ."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٧)",
+            "start": 34329,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 34797,
+        "end": 34893,
+        "section": "مادة (٣٧)",
+        "page_no": 29,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 29
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "ويُحظر على الشركة القيام بأى عمل آخر من أعمال البنوك بما فى ذلك إجراء التحويلات من وإلى الخارج ."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٧)",
+            "start": 34329,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 158,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

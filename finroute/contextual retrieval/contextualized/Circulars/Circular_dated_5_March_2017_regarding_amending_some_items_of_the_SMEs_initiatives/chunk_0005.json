@@ -1,0 +1,198 @@
+{
+  "document_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+  "chunk_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives:00005050-00005376:f75001347e2e",
+  "language": "ar",
+  "original_text": "أعلاه لتتضمن بيانات أكثر عن نوع النشاط، وحجم الأعمال، وعدد حسابات تلك الشركات والمنشآت ُم قسمة بحسب القطاع ( صناعي / زراعي / خدمي / تجاري / . . . . . ) ، وفقاً للنماذج التي سيتم إعدادها من قبل قطاع الرقابة والإشراف .\n\nبرجاء التفضل بالتنبيه نحو اتخاذ اللازم للعمل بالق رار المذكور .\n\nوتفضلوا بقبول فائق الاحترام\n\nجمـال نجــم\n\n٤",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+      "title": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+        "title": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0001_page.png"
+      },
+      {
+        "page_no": 2,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0002_page.png"
+      },
+      {
+        "page_no": 3,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0003_page.png"
+      },
+      {
+        "page_no": 4
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives.json",
+    "char_start": 5050,
+    "char_end": 5376,
+    "page_numbers": [
+      4
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 4932,
+        "end": 5266,
+        "section": "رابعاً : التقارير ُالم عدة عن محفظة الشركات والمنشآت الصغيرة والمتوسطة :",
+        "page_no": 4,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "قيام البنوك بمراجعة قاعدة البيانات الخاصة بالشركات والمنشآت الصغيرة والمتوسطة وفقاً للفئات المذكورة في التعريف الجديد أعلاه لتتضمن بيانات أكثر عن نوع النشاط، وحجم الأعمال، وعدد حسابات تلك الشركات والمنشآت ُم قسمة بحسب القطاع ( صناعي / زراعي / خدمي / تجاري / . . . . . ) ، وفقاً للنماذج التي سيتم إعدادها من قبل قطاع الرقابة والإشراف .",
+          "bbox": [
+            147,
+            205,
+            824,
+            300
+          ],
+          "block_id": "p0004_b002"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5268,
+        "end": 5331,
+        "section": "رابعاً : التقارير ُالم عدة عن محفظة الشركات والمنشآت الصغيرة والمتوسطة :",
+        "page_no": 4,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "برجاء التفضل بالتنبيه نحو اتخاذ اللازم للعمل بالق رار المذكور .",
+          "bbox": [
+            375,
+            348,
+            794,
+            361
+          ],
+          "block_id": "p0004_b003"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5333,
+        "end": 5360,
+        "section": "رابعاً : التقارير ُالم عدة عن محفظة الشركات والمنشآت الصغيرة والمتوسطة :",
+        "page_no": 4,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وتفضلوا بقبول فائق الاحترام",
+          "bbox": [
+            385,
+            408,
+            581,
+            421
+          ],
+          "block_id": "p0004_b004"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5362,
+        "end": 5373,
+        "section": "رابعاً : التقارير ُالم عدة عن محفظة الشركات والمنشآت الصغيرة والمتوسطة :",
+        "page_no": 4,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "جمـال نجــم",
+          "bbox": [
+            194,
+            462,
+            277,
+            476
+          ],
+          "block_id": "p0004_b005"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5375,
+        "end": 5376,
+        "section": "رابعاً : التقارير ُالم عدة عن محفظة الشركات والمنشآت الصغيرة والمتوسطة :",
+        "page_no": 4,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "footer",
+          "lang": "unknown",
+          "text": "٤",
+          "bbox": [
+            495,
+            888,
+            505,
+            899
+          ],
+          "block_id": "p0004_b006"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 114,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "يمثل هذا المقطع ختام التعليمات الخاصة بتعديل مبادرات تمويل المنشآت الصغيرة والمتوسطة، مركزاً على تحديث بيانات المحافظ وفق النشاط وحجم الأعمال والقطاع. ويطلب من البنوك اتخاذ اللازم لتطبيق القرار وفق النماذج التي يعدها قطاع الرقابة والإشراف.",
+  "contextualized_text": "يمثل هذا المقطع ختام التعليمات الخاصة بتعديل مبادرات تمويل المنشآت الصغيرة والمتوسطة، مركزاً على تحديث بيانات المحافظ وفق النشاط وحجم الأعمال والقطاع. ويطلب من البنوك اتخاذ اللازم لتطبيق القرار وفق النماذج التي يعدها قطاع الرقابة والإشراف.\n\nأعلاه لتتضمن بيانات أكثر عن نوع النشاط، وحجم الأعمال، وعدد حسابات تلك الشركات والمنشآت ُم قسمة بحسب القطاع ( صناعي / زراعي / خدمي / تجاري / . . . . . ) ، وفقاً للنماذج التي سيتم إعدادها من قبل قطاع الرقابة والإشراف .\n\nبرجاء التفضل بالتنبيه نحو اتخاذ اللازم للعمل بالق رار المذكور .\n\nوتفضلوا بقبول فائق الاحترام\n\nجمـال نجــم\n\n٤",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "3ee91c13c32ff2909d93680fa3cfaaa26c903aaa51d91628b240c024c29b22d6",
+    "request_hash": "1707b62febf88b60d23f3d5d2d401798b4372345a0b4ddb49b16521d16cfb42c",
+    "context_chars": 239,
+    "context_tokens_bge": 67,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 5376
+    }
+  }
+}

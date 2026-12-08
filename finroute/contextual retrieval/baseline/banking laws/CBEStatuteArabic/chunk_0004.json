@@ -1,0 +1,227 @@
+{
+  "document_id": "bfe4948113ac8ce84b41",
+  "chunk_id": "bfe4948113ac8ce84b41:00000549-00000819:cca83c5a04dd",
+  "language": "ar",
+  "original_text": "(المادة الثالثة)\n\nينشر هذا القرار في الجريدة الرسمية، ويعمل به من اليوم التالي لتاريخ نشره.\n\nصدر برئاسة الجمهورية في ٢ المحرم سنة ١٤٢٥ هـ.\n\n(الموافق ٢٢ فبراير سنة ٢٠٠٤م)\n\nحسني مبارك\n\nالنظام الأساسي للبنك المركزي المصري\n(الباب الأول)\nالشكل القانوني للبنك ومقره ورأسماله\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/CBEStatuteArabic.json",
+    "char_start": 549,
+    "char_end": 819,
+    "page_numbers": [
+      1,
+      2
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "(المادة الثالثة)",
+        "start": 549,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "(المادة الثالثة)"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 549,
+        "end": 565,
+        "section": "(المادة الثالثة)",
+        "page_no": 1,
+        "block_index": 11,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "(المادة الثالثة)"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "(المادة الثالثة)",
+            "start": 549,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 567,
+        "end": 640,
+        "section": "(المادة الثالثة)",
+        "page_no": 1,
+        "block_index": 12,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "ينشر هذا القرار في الجريدة الرسمية، ويعمل به من اليوم التالي لتاريخ نشره."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "(المادة الثالثة)",
+            "start": 549,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 642,
+        "end": 687,
+        "section": "(المادة الثالثة)",
+        "page_no": 1,
+        "block_index": 13,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "صدر برئاسة الجمهورية في ٢ المحرم سنة ١٤٢٥ هـ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "(المادة الثالثة)",
+            "start": 549,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 689,
+        "end": 718,
+        "section": "(المادة الثالثة)",
+        "page_no": 1,
+        "block_index": 14,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "(الموافق ٢٢ فبراير سنة ٢٠٠٤م)"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "(المادة الثالثة)",
+            "start": 549,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 720,
+        "end": 730,
+        "section": "(المادة الثالثة)",
+        "page_no": 1,
+        "block_index": 15,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "حسني مبارك"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "(المادة الثالثة)",
+            "start": 549,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 732,
+        "end": 817,
+        "section": "النظام الأساسي للبنك المركزي المصري\n(الباب الأول)\nالشكل القانوني للبنك ومقره ورأسماله",
+        "page_no": 2,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "النظام الأساسي للبنك المركزي المصري\n(الباب الأول)\nالشكل القانوني للبنك ومقره ورأسماله"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "(المادة الثالثة)",
+            "start": 549,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 78,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

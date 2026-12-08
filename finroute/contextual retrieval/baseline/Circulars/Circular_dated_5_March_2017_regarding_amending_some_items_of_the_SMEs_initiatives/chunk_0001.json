@@ -1,0 +1,312 @@
+{
+  "document_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+  "chunk_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives:00000000-00001507:a3f9a58e78b1",
+  "language": "ar",
+  "original_text": "القاهرة في : ٥ مارس ٧١٠٢\n\nالسيد الأستاذ / رئيس مجلس الإدارة\n\nبنك\n\nتحية طيبة وبعد،،\n\nبالإشارة إلى مبادرات البنك المركزي المصري التي صدرت خلال عامي ٥١٠٢ و ٦١٠٢ بهدف تشجيع البنوك على تمويل الشركات والمنشأت الصغيرة والمتوسطة، حيث بدأت باصدار تعريف موحد لها على مستوى القطاع المصرفي في ٧ ديسمبر ٥١٠٢ ، ثم تبعتها المبادرة التي صدرت في ١١ يناير ٦١٠٢ بشأن منح الشركات والمنشآت الصغيرة والصغيرة جداً تسهيلات ائتمانية بسعر عائد منخفض ٥ % ، وأخيراً المبادرة الصادرة في ٢٢ فبراير ٦١٠٢ التي تضمنت منح الشركات والمنشآت المتوسطة التي تعمل في مجالي الصناعة والزراعة تمويل متوسط وطويل الأجل بسعر عائد منخفض ٧ % .\n\nهذا ًوبناء على الاجتماعات التي ُع قدت مع البنوك بغرض التشاور معها لتذليل الصعوبات التي تواجهها خلال عملية منح القروض والتسهيلات الائتمانية التي نتج عنها الحاجة الى اعادة النظر في التعريف الصادر بالإضافة إلى توفير تسهيلات ائتمانية لتمويل رأس المال العامل للشركات والمنشآت المتوسطة، فقد صدر قرار مجلس إدارة البنك المركزي المصري بجلسته المنعقدة في ٨٢ فبراير ٧١٠٢ الذي ينص على ما يلي :\n\n١\n\nأولاً : تعديل بعض بنود الكتاب الدوري الصادر في ٧ ديسمبر ٥١٠٢ وذلك على النحو التالي :\n\n١ . تعديل تعريف الشركات والمنشآت الصغيرة والمتوسطة ليصبح كما يلي :\n\n<table><tbody><tr><th rowspan=\"2\" dir=\"rtl\">الشركات</th><th colspan=\"2\" dir=\"rtl\">القـائـمـة</th><th colspan=\"2\" dir=\"rtl\">( التأسيس حديثة ) الجديـدة</th></tr><tr><td dir=\"rtl\">والمنشآت</td><th dir=\"rtl\">( السنوية الإيرادات / المبيعات ) الأعمال حجم</th><th dir=\"rtl\">* العمالة حجم</th><th dir=\"rtl\">* * المدفوع المال رأس</th><th dir=\"rtl\">العمالة ∗ حجم</th></tr><tr><td ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+      "title": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+        "title": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0001_page.png"
+      },
+      {
+        "page_no": 2,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0002_page.png"
+      },
+      {
+        "page_no": 3,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0003_page.png"
+      },
+      {
+        "page_no": 4
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives.json",
+    "char_start": 0,
+    "char_end": 1507,
+    "page_numbers": [
+      1,
+      2
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 0,
+        "end": 24,
+        "section": "",
+        "page_no": 1,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "header",
+          "lang": "unknown",
+          "text": "القاهرة في : ٥ مارس ٧١٠٢",
+          "bbox": [
+            181,
+            172,
+            349,
+            183
+          ],
+          "block_id": "p0001_b001"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 26,
+        "end": 59,
+        "section": "السيد الأستاذ / رئيس مجلس الإدارة",
+        "page_no": 1,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "السيد الأستاذ / رئيس مجلس الإدارة",
+          "bbox": [
+            572,
+            251,
+            853,
+            266
+          ],
+          "block_id": "p0001_b002"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 61,
+        "end": 64,
+        "section": "السيد الأستاذ / رئيس مجلس الإدارة",
+        "page_no": 1,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بنك",
+          "bbox": [
+            779,
+            295,
+            805,
+            310
+          ],
+          "block_id": "p0001_b003"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 66,
+        "end": 82,
+        "section": "تحية طيبة وبعد،،",
+        "page_no": 1,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "تحية طيبة وبعد،،",
+          "bbox": [
+            690,
+            356,
+            809,
+            369
+          ],
+          "block_id": "p0001_b004"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 84,
+        "end": 595,
+        "section": "تحية طيبة وبعد،،",
+        "page_no": 1,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بالإشارة إلى مبادرات البنك المركزي المصري التي صدرت خلال عامي ٥١٠٢ و ٦١٠٢ بهدف تشجيع البنوك على تمويل الشركات والمنشأت الصغيرة والمتوسطة، حيث بدأت باصدار تعريف موحد لها على مستوى القطاع المصرفي في ٧ ديسمبر ٥١٠٢ ، ثم تبعتها المبادرة التي صدرت في ١١ يناير ٦١٠٢ بشأن منح الشركات والمنشآت الصغيرة والصغيرة جداً تسهيلات ائتمانية بسعر عائد منخفض ٥ % ، وأخيراً المبادرة الصادرة في ٢٢ فبراير ٦١٠٢ التي تضمنت منح الشركات والمنشآت المتوسطة التي تعمل في مجالي الصناعة والزراعة تمويل متوسط وطويل الأجل بسعر عائد منخفض ٧ % .",
+          "bbox": [
+            147,
+            400,
+            846,
+            578
+          ],
+          "block_id": "p0001_b005"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 597,
+        "end": 978,
+        "section": "تحية طيبة وبعد،،",
+        "page_no": 1,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "هذا ًوبناء على الاجتماعات التي ُع قدت مع البنوك بغرض التشاور معها لتذليل الصعوبات التي تواجهها خلال عملية منح القروض والتسهيلات الائتمانية التي نتج عنها الحاجة الى اعادة النظر في التعريف الصادر بالإضافة إلى توفير تسهيلات ائتمانية لتمويل رأس المال العامل للشركات والمنشآت المتوسطة، فقد صدر قرار مجلس إدارة البنك المركزي المصري بجلسته المنعقدة في ٨٢ فبراير ٧١٠٢ الذي ينص على ما يلي :",
+          "bbox": [
+            147,
+            602,
+            847,
+            723
+          ],
+          "block_id": "p0001_b006"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 980,
+        "end": 981,
+        "section": "تحية طيبة وبعد،،",
+        "page_no": 1,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "footer",
+          "lang": "unknown",
+          "text": "١",
+          "bbox": [
+            495,
+            888,
+            505,
+            899
+          ],
+          "block_id": "p0001_b007"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 983,
+        "end": 1067,
+        "section": "أولاً : تعديل بعض بنود الكتاب الدوري الصادر في ٧ ديسمبر ٥١٠٢ وذلك على النحو التالي :",
+        "page_no": 2,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "أولاً : تعديل بعض بنود الكتاب الدوري الصادر في ٧ ديسمبر ٥١٠٢ وذلك على النحو التالي :",
+          "bbox": [
+            206,
+            169,
+            853,
+            185
+          ],
+          "block_id": "p0002_b001"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1069,
+        "end": 1135,
+        "section": "١ . تعديل تعريف الشركات والمنشآت الصغيرة والمتوسطة ليصبح كما يلي :",
+        "page_no": 2,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "١ . تعديل تعريف الشركات والمنشآت الصغيرة والمتوسطة ليصبح كما يلي :",
+          "bbox": [
+            296,
+            211,
+            824,
+            225
+          ],
+          "block_id": "p0002_b002"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1137,
+        "end": 2203,
+        "section": "١ . تعديل تعريف الشركات والمنشآت الصغيرة والمتوسطة ليصبح كما يلي :",
+        "page_no": 2,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "table",
+          "lang": "mixed",
+          "table": {
+            "html": "<table><tbody><tr><th rowspan=\"2\" dir=\"rtl\">الشركات</th><th colspan=\"2\" dir=\"rtl\">القـائـمـة</th><th colspan=\"2\" dir=\"rtl\">( التأسيس حديثة ) الجديـدة</th></tr><tr><td dir=\"rtl\">والمنشآت</td><th dir=\"rtl\">( السنوية الإيرادات / المبيعات ) الأعمال حجم</th><th dir=\"rtl\">* العمالة حجم</th><th dir=\"rtl\">* * المدفوع المال رأس</th><th dir=\"rtl\">العمالة ∗ حجم</th></tr><tr><td dir=\"rtl\">الصغر متناهية</td><td dir=\"rtl\">. جنيه مليون من أقل</td><td dir=\"rtl\">أفراد ٠١ من أقل</td><td dir=\"rtl\">. جنيه ألف ٠٥ من أقل</td><td dir=\"rtl\">أفراد ٠١ من أقل</td></tr><tr><td dir=\"rtl\">الصغيرة</td><td dir=\"rtl\">. جنيه مليون ٠٥ من أقل إلى جنيه مليون من</td><td rowspan=\"2\" dir=\"rtl\">فرد ٠٠٢ من أقل</td><td dir=\"rtl\">. الصناعية لغير جنيه مليون ٣ من وأقل الصناعية للمنشآت جنيه مليون ٥ من أقل إلى جنيه ألف ٠٥ من</td><td rowspan=\"2\" dir=\"rtl\">فرد ٠٠٢ من أقل</td></tr><tr><td dir=\"rtl\">المتوسطة</td><td dir=\"rtl\">. جنيه مليون ٠٠٢ حتى مليون ٠٥ من</td><td dir=\"rtl\">. الصناعية لغير جنيه مليون ٥ إلى جنيه مليون ٣ ومن الصناعية، للمنشآت جنيه مليون ٥١ إلى جنيه مليون ٥ من</td></tr></tbody></table>"
+          },
+          "bbox": [
+            122,
+            234,
+            878,
+            494
+          ],
+          "block_id": "p0002_b003"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 510,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

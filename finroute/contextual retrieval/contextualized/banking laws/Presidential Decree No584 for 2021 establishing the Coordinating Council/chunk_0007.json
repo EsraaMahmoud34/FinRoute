@@ -1,0 +1,150 @@
+{
+  "document_id": "7ab22087ba961ff3500c",
+  "chunk_id": "7ab22087ba961ff3500c:00001725-00001913:206cff868e34",
+  "language": "ar",
+  "original_text": "( المادة السادسة )\n\nيُنشر هذا القرار فى الجريدة الرسمية ، وعلى الجهات المختصة تنفيذه .\nصدر برئاسة الجمهورية فى ٢ جمادى الأولى سنة ١٤٤٣هـ\n( الموافق ٦ ديسمبر سنة ٢٠٢١م ) .\n\nعبد الفتاح السيسى",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٥٨٤ لسنة ٢٠٢١ بشأن تشكيل ونظام عمل المجلس التنسيقى المنصوص عليه فى قانون البنك المركزى والجهاز المصرفى الصادر بالقانون رقم ١٩٤ لسنة ٢٠٢٠",
+      "language": "ar",
+      "doc_type": "قرار رئيس جمهورية مصر العربية",
+      "issue_date": "2021-12-06"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٥٨٤ لسنة ٢٠٢١ بشأن تشكيل ونظام عمل المجلس التنسيقى المنصوص عليه فى قانون البنك المركزى والجهاز المصرفى الصادر بالقانون رقم ١٩٤ لسنة ٢٠٢٠",
+        "language": "ar",
+        "doc_type": "قرار رئيس جمهورية مصر العربية",
+        "issue_date": "2021-12-06"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/Presidential Decree No584 for 2021 establishing the Coordinating Council.json",
+    "char_start": 1725,
+    "char_end": 1913,
+    "page_numbers": [
+      2
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة السادسة )",
+        "start": 1725,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة السادسة )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 1725,
+        "end": 1743,
+        "section": "( المادة السادسة )",
+        "page_no": 2,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "( المادة السادسة )"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة السادسة )",
+            "start": 1725,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 1745,
+        "end": 1894,
+        "section": "( المادة السادسة )",
+        "page_no": 2,
+        "block_index": 10,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يُنشر هذا القرار فى الجريدة الرسمية ، وعلى الجهات المختصة تنفيذه .\nصدر برئاسة الجمهورية فى ٢ جمادى الأولى سنة ١٤٤٣هـ\n( الموافق ٦ ديسمبر سنة ٢٠٢١م ) ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة السادسة )",
+            "start": 1725,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 1896,
+        "end": 1913,
+        "section": "( المادة السادسة )",
+        "page_no": 2,
+        "block_index": 11,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "عبد الفتاح السيسى"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة السادسة )",
+            "start": 1725,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 58,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "يختتم هذا المقطع القرار الجمهوري رقم ٥٨٤ لسنة ٢٠٢١ بشأن المجلس التنسيقي بالمادة السادسة الخاصة بالنشر في الجريدة الرسمية وتنفيذ الجهات المختصة. ويثبت صدور القرار في ٦ ديسمبر ٢٠٢١ وتوقيع رئيس الجمهورية، مكملا الأحكام المنظمة للتنسيق النقدي والمالي.",
+  "contextualized_text": "يختتم هذا المقطع القرار الجمهوري رقم ٥٨٤ لسنة ٢٠٢١ بشأن المجلس التنسيقي بالمادة السادسة الخاصة بالنشر في الجريدة الرسمية وتنفيذ الجهات المختصة. ويثبت صدور القرار في ٦ ديسمبر ٢٠٢١ وتوقيع رئيس الجمهورية، مكملا الأحكام المنظمة للتنسيق النقدي والمالي.\n\n( المادة السادسة )\n\nيُنشر هذا القرار فى الجريدة الرسمية ، وعلى الجهات المختصة تنفيذه .\nصدر برئاسة الجمهورية فى ٢ جمادى الأولى سنة ١٤٤٣هـ\n( الموافق ٦ ديسمبر سنة ٢٠٢١م ) .\n\nعبد الفتاح السيسى",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "9c6138406eed7268b64c5618e3e441140654b566c2443a1095674bdd3424f161",
+    "request_hash": "05b3873fe03f34b9a6906c95ecad6a9ec184737177f558828627dae94cf48525",
+    "context_chars": 247,
+    "context_tokens_bge": 74,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 1913
+    }
+  }
+}

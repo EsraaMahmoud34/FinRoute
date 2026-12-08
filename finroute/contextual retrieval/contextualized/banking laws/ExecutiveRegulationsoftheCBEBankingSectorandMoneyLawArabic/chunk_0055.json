@@ -1,0 +1,230 @@
+{
+  "document_id": "fa49cced9362144e91a3",
+  "chunk_id": "fa49cced9362144e91a3:00034101-00034329:b8122675d41f",
+  "language": "ar",
+  "original_text": "مادة (٣٦)\n\nيتم التعامل فى النقد الأجنبى عن طريق البنوك المعتمدة بقرار من محافظ البنك المركزى . وللمحافظ أن يرخص بالتعامل فى النقد الأجنبى لشركات الصرافة ولجهات أخرى وفقا للقواعد والإجراءات التى يحددها مجلس ادارة البنك المركزى.\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      },
+      {
+        "page_no": 12
+      },
+      {
+        "page_no": 13
+      },
+      {
+        "page_no": 14
+      },
+      {
+        "page_no": 15
+      },
+      {
+        "page_no": 16
+      },
+      {
+        "page_no": 17
+      },
+      {
+        "page_no": 18
+      },
+      {
+        "page_no": 19
+      },
+      {
+        "page_no": 20
+      },
+      {
+        "page_no": 21
+      },
+      {
+        "page_no": 22
+      },
+      {
+        "page_no": 23
+      },
+      {
+        "page_no": 24
+      },
+      {
+        "page_no": 25
+      },
+      {
+        "page_no": 26
+      },
+      {
+        "page_no": 27
+      },
+      {
+        "page_no": 28
+      },
+      {
+        "page_no": 29
+      },
+      {
+        "page_no": 30
+      },
+      {
+        "page_no": 31
+      },
+      {
+        "page_no": 32
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json",
+    "char_start": 34101,
+    "char_end": 34329,
+    "page_numbers": [
+      29
+    ],
+    "section_hierarchy": [
+      {
+        "level": 0,
+        "title": "الباب الخامس",
+        "start": 34060,
+        "kind": "الباب"
+      },
+      {
+        "level": 3,
+        "title": "مادة (٣٦)",
+        "start": 34101,
+        "kind": "مادة"
+      }
+    ],
+    "article_numbers": [
+      "مادة (٣٦)"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 34101,
+        "end": 34110,
+        "section": "مادة (٣٦)",
+        "page_no": 29,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 29
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "مادة (٣٦)"
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٦)",
+            "start": 34101,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 34112,
+        "end": 34327,
+        "section": "مادة (٣٦)",
+        "page_no": 29,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 29
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يتم التعامل فى النقد الأجنبى عن طريق البنوك المعتمدة بقرار من محافظ البنك المركزى . وللمحافظ أن يرخص بالتعامل فى النقد الأجنبى لشركات الصرافة ولجهات أخرى وفقا للقواعد والإجراءات التى يحددها مجلس ادارة البنك المركزى."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الخامس",
+            "start": 34060,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة (٣٦)",
+            "start": 34101,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 67,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تحدد المادة السادسة والثلاثون من اللائحة التنفيذية الجهات التي يتم التعامل في النقد الأجنبي من خلالها، وهي البنوك المعتمدة بقرار المحافظ والجهات الأخرى المرخصة. ويرتبط ترخيص شركات الصرافة وغيرها بالقواعد والإجراءات التي يضعها مجلس إدارة البنك المركزي.",
+  "contextualized_text": "تحدد المادة السادسة والثلاثون من اللائحة التنفيذية الجهات التي يتم التعامل في النقد الأجنبي من خلالها، وهي البنوك المعتمدة بقرار المحافظ والجهات الأخرى المرخصة. ويرتبط ترخيص شركات الصرافة وغيرها بالقواعد والإجراءات التي يضعها مجلس إدارة البنك المركزي.\n\nمادة (٣٦)\n\nيتم التعامل فى النقد الأجنبى عن طريق البنوك المعتمدة بقرار من محافظ البنك المركزى . وللمحافظ أن يرخص بالتعامل فى النقد الأجنبى لشركات الصرافة ولجهات أخرى وفقا للقواعد والإجراءات التى يحددها مجلس ادارة البنك المركزى.\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "32fbb095be3680e76a048de9a15b496514cf86bab859dc33e68562cbdd5288d4",
+    "request_hash": "50aeca5b717a4c58234f2b54affb00b6c8d3c104a6d9450060cc7c3160bf852c",
+    "context_chars": 251,
+    "context_tokens_bge": 66,
+    "scope": {
+      "type": "chapter",
+      "char_start": 34060,
+      "char_end": 38321
+    }
+  }
+}

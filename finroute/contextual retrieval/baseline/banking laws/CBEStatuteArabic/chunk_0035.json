@@ -1,0 +1,116 @@
+{
+  "document_id": "bfe4948113ac8ce84b41",
+  "chunk_id": "bfe4948113ac8ce84b41:00010237-00010288:736e27d1c42e",
+  "language": "ar",
+  "original_text": "الفصل الثاني\nالنظام المالي للبنك ومراقبا الحسابات\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/CBEStatuteArabic.json",
+    "char_start": 10237,
+    "char_end": 10288,
+    "page_numbers": [
+      9
+    ],
+    "section_hierarchy": [
+      {
+        "level": 0,
+        "title": "(الباب الثالث)",
+        "start": 5441,
+        "kind": "الباب"
+      },
+      {
+        "level": 1,
+        "title": "الفصل الثاني",
+        "start": 10237,
+        "kind": "الفصل"
+      }
+    ],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 10237,
+        "end": 10286,
+        "section": "الفصل الثاني\nالنظام المالي للبنك ومراقبا الحسابات",
+        "page_no": 9,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 9
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "الفصل الثاني\nالنظام المالي للبنك ومراقبا الحسابات"
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "(الباب الثالث)",
+            "start": 5441,
+            "kind": "الباب"
+          },
+          {
+            "level": 1,
+            "title": "الفصل الثاني",
+            "start": 10237,
+            "kind": "الفصل"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 11,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

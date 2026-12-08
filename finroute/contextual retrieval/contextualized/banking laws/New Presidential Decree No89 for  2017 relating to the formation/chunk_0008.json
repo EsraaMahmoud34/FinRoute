@@ -1,0 +1,156 @@
+{
+  "document_id": "fac2a3edbe945883d31e",
+  "chunk_id": "fac2a3edbe945883d31e:00003560-00003977:10e30ea9026d",
+  "language": "ar",
+  "original_text": "( المادة السابعة )\n\nيكون للمجلس أمانة فنية دائمة برئاسة محافظ البنك المركزى المصرى أو من ينوب عنه تتولى إعداد جدول أعماله ومحاضر جلساته وتعميم ما يصدر عنه من قرارات وتوصيات على الوزارات والجهات المعنية ومتابعة تنفيذها وعرض تقرير بنتائج المتابعة فى كل جلسة ويصدر بتشكيل الأمانة الفنية ونظام عملها قرار من محافظ البنك المركزى المصرى .\n\nوللأمانة الفنية أن تقوم بتشكيل لجان عمل منبثقة عنها سواء بشكل دائم أو بشكل مؤقت .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٨٩ لسنة ٢٠١٧ بإنشاء المجلس القومى للمدفوعات",
+      "language": "ar",
+      "doc_type": "قرار رئيس جمهورية مصر العربية",
+      "issue_date": "2017-02-13"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٨٩ لسنة ٢٠١٧ بإنشاء المجلس القومى للمدفوعات",
+        "language": "ar",
+        "doc_type": "قرار رئيس جمهورية مصر العربية",
+        "issue_date": "2017-02-13"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/New Presidential Decree No89 for  2017 relating to the formation.json",
+    "char_start": 3560,
+    "char_end": 3977,
+    "page_numbers": [
+      4
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة السابعة )",
+        "start": 3560,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة السابعة )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 3560,
+        "end": 3578,
+        "section": "( المادة السابعة )",
+        "page_no": 4,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "( المادة السابعة )"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة السابعة )",
+            "start": 3560,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 3580,
+        "end": 3892,
+        "section": "( المادة السابعة )",
+        "page_no": 4,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يكون للمجلس أمانة فنية دائمة برئاسة محافظ البنك المركزى المصرى أو من ينوب عنه تتولى إعداد جدول أعماله ومحاضر جلساته وتعميم ما يصدر عنه من قرارات وتوصيات على الوزارات والجهات المعنية ومتابعة تنفيذها وعرض تقرير بنتائج المتابعة فى كل جلسة ويصدر بتشكيل الأمانة الفنية ونظام عملها قرار من محافظ البنك المركزى المصرى ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة السابعة )",
+            "start": 3560,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 3894,
+        "end": 3975,
+        "section": "( المادة السابعة )",
+        "page_no": 4,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "وللأمانة الفنية أن تقوم بتشكيل لجان عمل منبثقة عنها سواء بشكل دائم أو بشكل مؤقت ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة السابعة )",
+            "start": 3560,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 114,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "المادة السابعة من القرار الجمهوري رقم ٨٩ لسنة ٢٠١٧ تنظم الأمانة الفنية الدائمة للمجلس القومي للمدفوعات برئاسة محافظ البنك المركزي أو نائبه، ومهام إعداد الاجتماعات وتعميم القرارات ومتابعتها وتشكيل لجان العمل.",
+  "contextualized_text": "المادة السابعة من القرار الجمهوري رقم ٨٩ لسنة ٢٠١٧ تنظم الأمانة الفنية الدائمة للمجلس القومي للمدفوعات برئاسة محافظ البنك المركزي أو نائبه، ومهام إعداد الاجتماعات وتعميم القرارات ومتابعتها وتشكيل لجان العمل.\n\n( المادة السابعة )\n\nيكون للمجلس أمانة فنية دائمة برئاسة محافظ البنك المركزى المصرى أو من ينوب عنه تتولى إعداد جدول أعماله ومحاضر جلساته وتعميم ما يصدر عنه من قرارات وتوصيات على الوزارات والجهات المعنية ومتابعة تنفيذها وعرض تقرير بنتائج المتابعة فى كل جلسة ويصدر بتشكيل الأمانة الفنية ونظام عملها قرار من محافظ البنك المركزى المصرى .\n\nوللأمانة الفنية أن تقوم بتشكيل لجان عمل منبثقة عنها سواء بشكل دائم أو بشكل مؤقت .\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "a15d15df941fd84b300e46930fc59c54270c45a40e7aa01fa11a91262420a357",
+    "request_hash": "08a647157a5d1151abdd7336c84bdfd8a1a1a51f4255db952910d6a9c2b61784",
+    "context_chars": 207,
+    "context_tokens_bge": 56,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 4331
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "document_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+  "chunk_id": "2nd_Amendment_to_the_mortgage_finance_regulation:00001095-00002439:74e3a75ad4fb",
+  "language": "ar",
+  "original_text": "التأكيــد علــى توعيــة المــوظفين بفــروع البنــوك - خاصــة مــوظفي خدمــة العمــلاء - وحــثهم علــى التوجيه الصحيح للعملاء حتى في حالة عدم مشاركة البنـك بالمبـادرة، وذلـك لـضمان أن تـصل المعلومـة كاملة إلى العملاء واستفادة اكبر قدر ممكن .\n\nوتفضلوا بقبول وافر الاحترام،،،\n\nهشام رامز عبد الحافظ\n\nقواعد التعامل على أذون الخزانة في إطار مبادرة البنك المركزي المصري لتنشيط قطاع التمويـــــــل العقارى لمحدودي و متوسطي الدخل\n\nأولا : ـــ يقــــوم البنــك فــي أول يــوم عمــل مــن كــل شــهر بتقــديم رســالة ســويفت 599 MT بــالمبلغ المطلــوب لكـــــل نـــــوع علـــــى حـــــده ( محـــــدود - متوســـــط ) علـــــى الــــــ CBEGEGCXBKO) BIC ) علـــــى أن تكـــــون درجـــــة الأهميـــــة \" URGENT\"\n\nفـــي 21 Field البدء بكتابة CMMS فـــي أول السطر ثم يتم تحديد ما يلي :\n\nأ - ( MG ) بالنسبة لعملاء مبادرة متوسطي الدخل .\n\nب - ( ML ) بالنسبة لعملاء مبادرة محدودي الدخل\n\nوتمثــل قيمــة المبلــغ المطلــوب بالرســالة مجمــوع القــروض الممنوحــة لعملائــه خــلال الــشهر الــسابق للمطالبــة حتى تاريخ إغلاق نظام CMMS ( ٥ أيام عمل قبل نهاية الشهر )\n\nثانيــا : ـــ يحـــــــدد البنــك أذون خزانـــة فـــــي كــــل رسالــــة ( محــدود ـ متوســط ) بالقيمــة الاســمية وتــاريخ الاســتحقاق بــنفس الأســـلوب المتبـــع فـــــــــي عمليـــات REPO ًوفقـــا للقواعـــد المنظمـــة لاتفاقيـــات عمليـــات إعـــادة الـــشراء ( Repo ) المؤرخــة فــي ٦١/٣/١١٠٢ حيــث ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+      "title": "2nd_Amendment_to_the_mortgage_finance_regulation",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+        "title": "2nd_Amendment_to_the_mortgage_finance_regulation",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+      },
+      {
+        "page_no": 2,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+      },
+      {
+        "page_no": 3,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/2nd_Amendment_to_the_mortgage_finance_regulation.json",
+    "char_start": 1095,
+    "char_end": 2439,
+    "page_numbers": [
+      1,
+      2
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 904,
+        "end": 1335,
+        "section": "تحية طيبة وبعد،،،",
+        "page_no": 1,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "هذا وفي ضوء الشكاوى العديدة التي وردت من العملاء الذين يتم توجيههم من قبل موظفي البنـوك إلى البنك المركزي للاستفسار عن شروط المبادرة، والتي تعكس عدم وعيهم ببنودهـا، أود التنبيـه علـى ضــرورة التأكيــد علــى توعيــة المــوظفين بفــروع البنــوك - خاصــة مــوظفي خدمــة العمــلاء - وحــثهم علــى التوجيه الصحيح للعملاء حتى في حالة عدم مشاركة البنـك بالمبـادرة، وذلـك لـضمان أن تـصل المعلومـة كاملة إلى العملاء واستفادة اكبر قدر ممكن .",
+          "bbox": [
+            121,
+            649,
+            862,
+            774
+          ],
+          "block_id": "p0001_b008"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1337,
+        "end": 1367,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 1,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "وتفضلوا بقبول وافر الاحترام،،،",
+          "bbox": [
+            398,
+            808,
+            637,
+            823
+          ],
+          "block_id": "p0001_b009"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1369,
+        "end": 1389,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 1,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "هشام رامز عبد الحافظ",
+          "bbox": [
+            141,
+            873,
+            335,
+            890
+          ],
+          "block_id": "p0001_b010"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1391,
+        "end": 1515,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "قواعد التعامل على أذون الخزانة في إطار مبادرة البنك المركزي المصري لتنشيط قطاع التمويـــــــل العقارى لمحدودي و متوسطي الدخل",
+          "bbox": [
+            121,
+            105,
+            879,
+            134
+          ],
+          "block_id": "p0002_b001"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1517,
+        "end": 1789,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أولا : ـــ يقــــوم البنــك فــي أول يــوم عمــل مــن كــل شــهر بتقــديم رســالة ســويفت 599 MT بــالمبلغ المطلــوب لكـــــل نـــــوع علـــــى حـــــده ( محـــــدود - متوســـــط ) علـــــى الــــــ CBEGEGCXBKO) BIC ) علـــــى أن تكـــــون درجـــــة الأهميـــــة \" URGENT\"",
+          "bbox": [
+            121,
+            154,
+            907,
+            199
+          ],
+          "block_id": "p0002_b002"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1791,
+        "end": 1861,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "فـــي 21 Field البدء بكتابة CMMS فـــي أول السطر ثم يتم تحديد ما يلي :",
+          "bbox": [
+            324,
+            216,
+            849,
+            234
+          ],
+          "block_id": "p0002_b003"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1863,
+        "end": 1910,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أ - ( MG ) بالنسبة لعملاء مبادرة متوسطي الدخل .",
+          "bbox": [
+            477,
+            253,
+            792,
+            266
+          ],
+          "block_id": "p0002_b004"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1912,
+        "end": 1957,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "ب - ( ML ) بالنسبة لعملاء مبادرة محدودي الدخل",
+          "bbox": [
+            490,
+            270,
+            797,
+            282
+          ],
+          "block_id": "p0002_b005"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 1959,
+        "end": 2133,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "وتمثــل قيمــة المبلــغ المطلــوب بالرســالة مجمــوع القــروض الممنوحــة لعملائــه خــلال الــشهر الــسابق للمطالبــة حتى تاريخ إغلاق نظام CMMS ( ٥ أيام عمل قبل نهاية الشهر )",
+          "bbox": [
+            121,
+            299,
+            849,
+            332
+          ],
+          "block_id": "p0002_b006"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2135,
+        "end": 2600,
+        "section": "وتفضلوا بقبول وافر الاحترام،،،",
+        "page_no": 2,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 2,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ثانيــا : ـــ يحـــــــدد البنــك أذون خزانـــة فـــــي كــــل رسالــــة ( محــدود ـ متوســط ) بالقيمــة الاســمية وتــاريخ الاســتحقاق بــنفس الأســـلوب المتبـــع فـــــــــي عمليـــات REPO ًوفقـــا للقواعـــد المنظمـــة لاتفاقيـــات عمليـــات إعـــادة الـــشراء ( Repo ) المؤرخــة فــي ٦١/٣/١١٠٢ حيــث يمثــل مجمــــــوع القيمـــة الحاليــــة لــلأذون المقدمــة كمــا هـــــو موضــح بالبنــد أو ًلا . ويكون مضمون الرسالة ( حقل ٩٧ ) كما هو وارد بالمرفق رقم ( ١ ) .",
+          "bbox": [
+            121,
+            353,
+            909,
+            414
+          ],
+          "block_id": "p0002_b007"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 510,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

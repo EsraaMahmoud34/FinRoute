@@ -1,0 +1,121 @@
+{
+  "document_id": "f94a010020a57549e521",
+  "chunk_id": "f94a010020a57549e521:00000379-00000585:e9d833fcdb8c",
+  "language": "ar",
+  "original_text": "( المادة الأولى )\n\nيُجدد تعيين السيد/ طارق حسن على عامر – محافظًا للبنك المركزى المصرى لمدة أربع سنوات اعتبارًا من ٢٧ / ١١ / ٢٠١٩ ، ويعامل ماليًا من حيث المرتب وبدل التمثيل معاملة نائب رئيس مجلس الوزراء .\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٦٠٩ لسنة ٢٠١٩",
+      "language": "ar",
+      "issue_date": "2019-12-01"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٦٠٩ لسنة ٢٠١٩",
+        "language": "ar",
+        "issue_date": "2019-12-01"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/New Presidential Decree No 609 for  2019 relating to the renewal of.json",
+    "char_start": 379,
+    "char_end": 585,
+    "page_numbers": [
+      1
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة الأولى )",
+        "start": 379,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة الأولى )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 379,
+        "end": 396,
+        "section": "( المادة الأولى )",
+        "page_no": 1,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "( المادة الأولى )"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الأولى )",
+            "start": 379,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 398,
+        "end": 583,
+        "section": "( المادة الأولى )",
+        "page_no": 1,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يُجدد تعيين السيد/ طارق حسن على عامر – محافظًا للبنك المركزى المصرى لمدة أربع سنوات اعتبارًا من ٢٧ / ١١ / ٢٠١٩ ، ويعامل ماليًا من حيث المرتب وبدل التمثيل معاملة نائب رئيس مجلس الوزراء ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة الأولى )",
+            "start": 379,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 62,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تقرر المادة الأولى من قرار رئيس الجمهورية رقم ٦٠٩ لسنة ٢٠١٩ تجديد تعيين طارق حسن علي عامر محافظاً للبنك المركزي المصري لمدة أربع سنوات، وتحدد تاريخ بدء المدة والمعاملة المالية المقررة له.",
+  "contextualized_text": "تقرر المادة الأولى من قرار رئيس الجمهورية رقم ٦٠٩ لسنة ٢٠١٩ تجديد تعيين طارق حسن علي عامر محافظاً للبنك المركزي المصري لمدة أربع سنوات، وتحدد تاريخ بدء المدة والمعاملة المالية المقررة له.\n\n( المادة الأولى )\n\nيُجدد تعيين السيد/ طارق حسن على عامر – محافظًا للبنك المركزى المصرى لمدة أربع سنوات اعتبارًا من ٢٧ / ١١ / ٢٠١٩ ، ويعامل ماليًا من حيث المرتب وبدل التمثيل معاملة نائب رئيس مجلس الوزراء .\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "7676546f70831d5b7a80b0cc4c65c84bf661301928a5be315fcec9dcc33c34a1",
+    "request_hash": "e9e8aa08f46657b7c7e04127f32da3adf879537a84c0be6bcdb99afbcee7ab3c",
+    "context_chars": 187,
+    "context_tokens_bge": 50,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 846
+    }
+  }
+}

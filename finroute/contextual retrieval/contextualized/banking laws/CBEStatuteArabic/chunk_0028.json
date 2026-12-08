@@ -1,0 +1,137 @@
+{
+  "document_id": "bfe4948113ac8ce84b41",
+  "chunk_id": "bfe4948113ac8ce84b41:00008816-00008970:9324836d1173",
+  "language": "ar",
+  "original_text": "مادة ٢٢– لا يكون اجتماع مجلس الإدارة صحيحًا إلا بحضور المحافظ أو أحد نائبيه بالإضافة إلى أغلبية الأعضاء، وتصدر القرارات بالأغلبية المطلقة لأعضاء المجلس.\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/CBEStatuteArabic.json",
+    "char_start": 8816,
+    "char_end": 8970,
+    "page_numbers": [
+      8
+    ],
+    "section_hierarchy": [
+      {
+        "level": 0,
+        "title": "(الباب الثالث)",
+        "start": 5441,
+        "kind": "الباب"
+      },
+      {
+        "level": 3,
+        "title": "مادة ٢٢– لا يكون اجتماع مجلس الإدارة صحيحًا إلا بحضور المحافظ أو أحد نائبيه بالإضافة إلى أغلبية الأعضاء، وتصدر القرارات بالأغلبية المطلقة لأعضاء المجلس.",
+        "start": 8816,
+        "kind": "مادة"
+      }
+    ],
+    "article_numbers": [
+      "مادة ٢٢– لا يكون اجتماع مجلس الإدارة صحيحًا إلا بحضور المحافظ أو أحد نائبيه بالإضافة إلى أغلبية الأعضاء، وتصدر القرارات بالأغلبية المطلقة لأعضاء المجلس."
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 8816,
+        "end": 8968,
+        "section": "(الباب الثالث)\nإدارة البنك ونظامه المالي\nالفصل الأول\nإدارة البنك",
+        "page_no": 8,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 8
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "مادة ٢٢– لا يكون اجتماع مجلس الإدارة صحيحًا إلا بحضور المحافظ أو أحد نائبيه بالإضافة إلى أغلبية الأعضاء، وتصدر القرارات بالأغلبية المطلقة لأعضاء المجلس."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "(الباب الثالث)",
+            "start": 5441,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ٢٢– لا يكون اجتماع مجلس الإدارة صحيحًا إلا بحضور المحافظ أو أحد نائبيه بالإضافة إلى أغلبية الأعضاء، وتصدر القرارات بالأغلبية المطلقة لأعضاء المجلس.",
+            "start": 8816,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 40,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تحدد المادة الثانية والعشرون من النظام الأساسي للبنك المركزي المصري الصادر سنة ٢٠٠٤ نصاب صحة اجتماعات مجلس الإدارة، وحضور المحافظ أو أحد نائبيه، والأغلبية المطلوبة لاتخاذ القرارات.",
+  "contextualized_text": "تحدد المادة الثانية والعشرون من النظام الأساسي للبنك المركزي المصري الصادر سنة ٢٠٠٤ نصاب صحة اجتماعات مجلس الإدارة، وحضور المحافظ أو أحد نائبيه، والأغلبية المطلوبة لاتخاذ القرارات.\n\nمادة ٢٢– لا يكون اجتماع مجلس الإدارة صحيحًا إلا بحضور المحافظ أو أحد نائبيه بالإضافة إلى أغلبية الأعضاء، وتصدر القرارات بالأغلبية المطلقة لأعضاء المجلس.\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "0070f4815e7bbb84c0183a8d8f28b52af11cd6ef8d3b40e68d5af8c011d776b0",
+    "request_hash": "eafb7dd318f5d661efd18590cf0e439b48ef47f51743646f6ee4073a40040a31",
+    "context_chars": 180,
+    "context_tokens_bge": 44,
+    "scope": {
+      "type": "article",
+      "char_start": 8816,
+      "char_end": 9177
+    }
+  }
+}

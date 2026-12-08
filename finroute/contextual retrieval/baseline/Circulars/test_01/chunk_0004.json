@@ -1,0 +1,1139 @@
+{
+  "document_id": "test_01",
+  "chunk_id": "test_01:00005191-00006678:7e2a056e60f8",
+  "language": "en",
+  "original_text": "contributed 0.22 p.p. and 0.11 p.p. to\n\nmonthly core inflation, respectively, while core food items\n\ncontributed negative 0.04 p.p.\n\nFigure 2. Contribution to Monthly Headline\n\nInflation\n\n(in p.p.)\n\n30 - = Core Food = Services\n\n= Volatile Food Items Regulated Items\n\n2.5 + mRetail Items\n\n2.0 5\n\n15 1\n\n1.0 - | | l | |\n\n0.5 4 » | .\n\n0.0 + =\n\nAug-24\n\nNov-24\n\nFeb-25\n\nMay-25\n\nAug-25\n\nNov-25\n\nFeb-26\n\nMay-26\n\nAug-26\n\nSource: CBE calculations.\n\nFigure 3. Contribution to Monthly Core\n\nInflation\n\n(in p.p.)\n\n3. = Services Retail Items = Core Food\n\n24\n\nww ww ww w w w w w w [<o} o o o\n\nNVQ yg gy gd YY YY YY\n\nDoD [2) a 4 Cc DoD [2) a 4 Cc oO\n\n5 6 © © 2 5 5 6 © © 2 5 5\n\n<x qgaurtootog qgaurtootog\n\nSource: CBE calculations.\n\n{\"description\": \"Description unavailable\", \"image_path\": \"E:\\\\GP documents\\\\the document ingestion module(lastttt)\\\\data\\\\extracted_json\\\\Circulars\\\\test_01_images\\\\p0002_fig_004.png\", \"kind\": \"image\"}\n\n{\"description\": \"Description unavailable\", \"image_path\": \"E:\\\\GP documents\\\\the document ingestion module(lastttt)\\\\data\\\\extracted_json\\\\Circulars\\\\test_01_images\\\\p0002_fig_005.png\", \"kind\": \"image\"}\n\n{\"description\": \"Description unavailable\", \"image_path\": \"E:\\\\GP documents\\\\the document ingestion module(lastttt)\\\\data\\\\extracted_json\\\\Circulars\\\\test_01_images\\\\p0002_fig_006.png\", \"kind\": \"image\"}\n\nees al\n\nCENTRAL BANK OF EGYPT\n\nMonthly Inflation Developments\n\nKey Drivers of Annual Inflation in August 2026:\n\nAnnual food inflation decelerated to 6.3 percent ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "test_01",
+      "title": "test_01",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "test_01",
+        "title": "test_01",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+      },
+      {
+        "page_no": 7,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+      },
+      {
+        "page_no": 8,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0010_page.png"
+      },
+      {
+        "page_no": 11,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0011_page.png"
+      },
+      {
+        "page_no": 12,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0012_page.png"
+      },
+      {
+        "page_no": 13,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0013_page.png"
+      },
+      {
+        "page_no": 14,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/test_01.json",
+    "char_start": 5191,
+    "char_end": 6678,
+    "page_numbers": [
+      2,
+      3
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 5165,
+        "end": 5229,
+        "section": "",
+        "page_no": 2,
+        "block_index": 36,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "services and retail items contributed 0.22 p.p. and 0.11 p.p. to",
+          "bbox": [
+            2,
+            41,
+            31,
+            42
+          ],
+          "block_id": "p0002_b037"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5231,
+        "end": 5290,
+        "section": "",
+        "page_no": 2,
+        "block_index": 37,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "monthly core inflation, respectively, while core food items",
+          "bbox": [
+            2,
+            42,
+            29,
+            43
+          ],
+          "block_id": "p0002_b038"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5292,
+        "end": 5322,
+        "section": "",
+        "page_no": 2,
+        "block_index": 38,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "contributed negative 0.04 p.p.",
+          "bbox": [
+            2,
+            43,
+            16,
+            44
+          ],
+          "block_id": "p0002_b039"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5324,
+        "end": 5366,
+        "section": "",
+        "page_no": 2,
+        "block_index": 39,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Figure 2. Contribution to Monthly Headline",
+          "bbox": [
+            2,
+            44,
+            22,
+            45
+          ],
+          "block_id": "p0002_b040"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5368,
+        "end": 5377,
+        "section": "",
+        "page_no": 2,
+        "block_index": 40,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Inflation",
+          "bbox": [
+            2,
+            45,
+            6,
+            46
+          ],
+          "block_id": "p0002_b041"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5379,
+        "end": 5388,
+        "section": "",
+        "page_no": 2,
+        "block_index": 41,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "(in p.p.)",
+          "bbox": [
+            2,
+            46,
+            6,
+            47
+          ],
+          "block_id": "p0002_b042"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5390,
+        "end": 5417,
+        "section": "",
+        "page_no": 2,
+        "block_index": 42,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "30 - = Core Food = Services",
+          "bbox": [
+            2,
+            48,
+            15,
+            49
+          ],
+          "block_id": "p0002_b043"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5419,
+        "end": 5456,
+        "section": "",
+        "page_no": 2,
+        "block_index": 43,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "= Volatile Food Items Regulated Items",
+          "bbox": [
+            2,
+            49,
+            20,
+            50
+          ],
+          "block_id": "p0002_b044"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5458,
+        "end": 5477,
+        "section": "",
+        "page_no": 2,
+        "block_index": 44,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2.5 + mRetail Items",
+          "bbox": [
+            2,
+            50,
+            11,
+            51
+          ],
+          "block_id": "p0002_b045"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5479,
+        "end": 5484,
+        "section": "",
+        "page_no": 2,
+        "block_index": 45,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2.0 5",
+          "bbox": [
+            2,
+            51,
+            5,
+            52
+          ],
+          "block_id": "p0002_b046"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5486,
+        "end": 5490,
+        "section": "",
+        "page_no": 2,
+        "block_index": 46,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "15 1",
+          "bbox": [
+            2,
+            52,
+            4,
+            53
+          ],
+          "block_id": "p0002_b047"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5492,
+        "end": 5507,
+        "section": "",
+        "page_no": 2,
+        "block_index": 47,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1.0 - | | l | |",
+          "bbox": [
+            2,
+            53,
+            7,
+            54
+          ],
+          "block_id": "p0002_b048"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5509,
+        "end": 5520,
+        "section": "",
+        "page_no": 2,
+        "block_index": 48,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0.5 4 » | .",
+          "bbox": [
+            2,
+            54,
+            7,
+            55
+          ],
+          "block_id": "p0002_b049"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5522,
+        "end": 5529,
+        "section": "",
+        "page_no": 2,
+        "block_index": 49,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0.0 + =",
+          "bbox": [
+            2,
+            55,
+            6,
+            56
+          ],
+          "block_id": "p0002_b050"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5531,
+        "end": 5537,
+        "section": "",
+        "page_no": 2,
+        "block_index": 50,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Aug-24",
+          "bbox": [
+            2,
+            56,
+            6,
+            57
+          ],
+          "block_id": "p0002_b051"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5539,
+        "end": 5545,
+        "section": "",
+        "page_no": 2,
+        "block_index": 51,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Nov-24",
+          "bbox": [
+            2,
+            57,
+            6,
+            58
+          ],
+          "block_id": "p0002_b052"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5547,
+        "end": 5553,
+        "section": "",
+        "page_no": 2,
+        "block_index": 52,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Feb-25",
+          "bbox": [
+            2,
+            58,
+            6,
+            59
+          ],
+          "block_id": "p0002_b053"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5555,
+        "end": 5561,
+        "section": "",
+        "page_no": 2,
+        "block_index": 53,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "May-25",
+          "bbox": [
+            2,
+            59,
+            6,
+            60
+          ],
+          "block_id": "p0002_b054"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5563,
+        "end": 5569,
+        "section": "",
+        "page_no": 2,
+        "block_index": 54,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Aug-25",
+          "bbox": [
+            2,
+            60,
+            6,
+            61
+          ],
+          "block_id": "p0002_b055"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5571,
+        "end": 5577,
+        "section": "",
+        "page_no": 2,
+        "block_index": 55,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Nov-25",
+          "bbox": [
+            2,
+            61,
+            6,
+            62
+          ],
+          "block_id": "p0002_b056"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5579,
+        "end": 5585,
+        "section": "",
+        "page_no": 2,
+        "block_index": 56,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Feb-26",
+          "bbox": [
+            2,
+            62,
+            6,
+            63
+          ],
+          "block_id": "p0002_b057"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5587,
+        "end": 5593,
+        "section": "",
+        "page_no": 2,
+        "block_index": 57,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "May-26",
+          "bbox": [
+            2,
+            63,
+            6,
+            64
+          ],
+          "block_id": "p0002_b058"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5595,
+        "end": 5601,
+        "section": "",
+        "page_no": 2,
+        "block_index": 58,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Aug-26",
+          "bbox": [
+            2,
+            64,
+            6,
+            65
+          ],
+          "block_id": "p0002_b059"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5603,
+        "end": 5628,
+        "section": "",
+        "page_no": 2,
+        "block_index": 59,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Source: CBE calculations.",
+          "bbox": [
+            2,
+            65,
+            14,
+            66
+          ],
+          "block_id": "p0002_b060"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5630,
+        "end": 5668,
+        "section": "",
+        "page_no": 2,
+        "block_index": 60,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Figure 3. Contribution to Monthly Core",
+          "bbox": [
+            2,
+            67,
+            20,
+            68
+          ],
+          "block_id": "p0002_b061"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5670,
+        "end": 5679,
+        "section": "",
+        "page_no": 2,
+        "block_index": 61,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Inflation",
+          "bbox": [
+            2,
+            68,
+            6,
+            69
+          ],
+          "block_id": "p0002_b062"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5681,
+        "end": 5690,
+        "section": "",
+        "page_no": 2,
+        "block_index": 62,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "(in p.p.)",
+          "bbox": [
+            2,
+            69,
+            6,
+            70
+          ],
+          "block_id": "p0002_b063"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5692,
+        "end": 5730,
+        "section": "",
+        "page_no": 2,
+        "block_index": 63,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "3. = Services Retail Items = Core Food",
+          "bbox": [
+            2,
+            70,
+            20,
+            71
+          ],
+          "block_id": "p0002_b064"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5732,
+        "end": 5734,
+        "section": "",
+        "page_no": 2,
+        "block_index": 64,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "24",
+          "bbox": [
+            2,
+            72,
+            4,
+            73
+          ],
+          "block_id": "p0002_b065"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5736,
+        "end": 5767,
+        "section": "",
+        "page_no": 2,
+        "block_index": 65,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ww ww ww w w w w w w [<o} o o o",
+          "bbox": [
+            2,
+            74,
+            19,
+            74
+          ],
+          "block_id": "p0002_b066"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5769,
+        "end": 5790,
+        "section": "",
+        "page_no": 2,
+        "block_index": 66,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "NVQ yg gy gd YY YY YY",
+          "bbox": [
+            2,
+            74,
+            13,
+            75
+          ],
+          "block_id": "p0002_b067"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5792,
+        "end": 5824,
+        "section": "",
+        "page_no": 2,
+        "block_index": 67,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "DoD [2) a 4 Cc DoD [2) a 4 Cc oO",
+          "bbox": [
+            2,
+            75,
+            17,
+            76
+          ],
+          "block_id": "p0002_b068"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5826,
+        "end": 5851,
+        "section": "",
+        "page_no": 2,
+        "block_index": 68,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "5 6 © © 2 5 5 6 © © 2 5 5",
+          "bbox": [
+            2,
+            76,
+            15,
+            77
+          ],
+          "block_id": "p0002_b069"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5853,
+        "end": 5879,
+        "section": "",
+        "page_no": 2,
+        "block_index": 69,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "<x qgaurtootog qgaurtootog",
+          "bbox": [
+            2,
+            77,
+            15,
+            78
+          ],
+          "block_id": "p0002_b070"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5881,
+        "end": 5906,
+        "section": "",
+        "page_no": 2,
+        "block_index": 70,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Source: CBE calculations.",
+          "bbox": [
+            2,
+            79,
+            14,
+            80
+          ],
+          "block_id": "p0002_b071"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5908,
+        "end": 6109,
+        "section": "",
+        "page_no": 2,
+        "block_index": 71,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0002_fig_004.png"
+          },
+          "bbox": [
+            160,
+            22,
+            231,
+            76
+          ],
+          "block_id": "p0002_b072"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 6111,
+        "end": 6312,
+        "section": "",
+        "page_no": 2,
+        "block_index": 72,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0002_fig_005.png"
+          },
+          "bbox": [
+            606,
+            160,
+            941,
+            349
+          ],
+          "block_id": "p0002_b073"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 6314,
+        "end": 6515,
+        "section": "",
+        "page_no": 2,
+        "block_index": 73,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "figure",
+          "lang": "unknown",
+          "figure": {
+            "kind": "image",
+            "description": "Description unavailable",
+            "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0002_fig_006.png"
+          },
+          "bbox": [
+            598,
+            562,
+            935,
+            756
+          ],
+          "block_id": "p0002_b074"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 6517,
+        "end": 6523,
+        "section": "",
+        "page_no": 3,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 3
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ees al",
+          "bbox": [
+            2,
+            1,
+            5,
+            2
+          ],
+          "block_id": "p0003_b001"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 6525,
+        "end": 6546,
+        "section": "",
+        "page_no": 3,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 3
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "CENTRAL BANK OF EGYPT",
+          "bbox": [
+            2,
+            3,
+            14,
+            4
+          ],
+          "block_id": "p0003_b002"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 6548,
+        "end": 6578,
+        "section": "",
+        "page_no": 3,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 3
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Monthly Inflation Developments",
+          "bbox": [
+            2,
+            4,
+            17,
+            5
+          ],
+          "block_id": "p0003_b003"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 6580,
+        "end": 6627,
+        "section": "",
+        "page_no": 3,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 3
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Key Drivers of Annual Inflation in August 2026:",
+          "bbox": [
+            2,
+            6,
+            24,
+            7
+          ],
+          "block_id": "p0003_b004"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 6629,
+        "end": 6692,
+        "section": "",
+        "page_no": 3,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 3
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Annual food inflation decelerated to 6.3 percent in August 2026",
+          "bbox": [
+            2,
+            8,
+            31,
+            8
+          ],
+          "block_id": "p0003_b005"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 512,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}
