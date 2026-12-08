@@ -50,6 +50,9 @@ def main(argv: list[str] | None = None) -> int:
         search_main()
         return 0
     if args.command == "plugins":
+        # Importing the package runs @register on BGEM3Embedder.
+        import finroute.embeddings  # noqa: F401
+
         print(json.dumps(list_registered(), indent=2))
         return 0
     return 0
