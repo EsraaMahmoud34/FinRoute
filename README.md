@@ -1,106 +1,122 @@
-# FinRoute — Document Ingestion Module
+# FinRoute — Multilingual Financial Document Ingestion & Retrieval
 
-Extracts structured FinRoute v4.2 JSON from Arabic and English financial PDFs (Docling + Arabic table RTL fixer + optional VLM figure enrichment + schema validation) and evaluates extraction accuracy against ground truth.
+**FinRoute** is a modular, budget-aware retrieval platform for bilingual (Arabic & English) Egyptian banking and financial documents. It covers end-to-end PDF extraction to FinRoute v4.2 JSON, extraction accuracy evaluation, structure-aware & baseline chunking, API-free contextual retrieval enrichment, BGE-M3 embeddings, persistent Qdrant indexing, and semantic search.
 
-The chunking stage exports BGE-M3 measured baseline chunks and bilingual contexts
-authored by Codex itself, without an external LLM API. See
-[Current contextual-retrieval experiment and outputs](document%20ingestion%20module/MASTER_EXPERIMENT.md).
-The embedding/indexing handoff is now implemented separately with BGE-M3 and a
-persistent Qdrant collection.
+For the full modular architecture and future experiment roadmap (BM25, Qwen3 embeddings/reranker, DuckDB tables, LightGBM & contextual-bandit routing), see [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md).
 
-## Project Structure
+---
 
-```text
-document ingestion module/
-├── config/settings.py           # Paths and pipeline configuration
-├── schemas/                     # FinRoute v4.2 JSON schema
-├── src/
-│   ├── pipeline.py              # End-to-end ingestion runner
-│   ├── organizer.py             # File/category routing
-│   ├── docling_extractor.py     # PDF parsing & block extraction
-│   ├── arabic_table_fixer.py    # Arabic RTL table HTML post-processor
-│   ├── vlm_enricher.py          # VLM descriptions for charts/figures
-│   └── validator.py             # JSON schema validation
-├── evaluation/
-│   ├── compare_folders.py       # Ground-truth vs prediction metrics
-│   └── export_excel.py          # Multi-sheet Excel report generator
-├── results.zip                  # Latest evaluation reports
-└── requirements.txt
-```
+## Repository Structure
 
-## Dataset folders
+The active codebase lives in the installable `finroute/` package:
 
 ```text
-data/
-  docs/
-    banking laws/
-    Circulars/
-    Monetary Policy Committee/
-    Regulations Book/
-  jsons/
-    banking laws/
-    Circulars/
-    Monetary Policy Committee/
-    Regulations Book/
-contextual retrieval/
-  baseline/          # 553 individual chunk JSON files, grouped by source
-  contextualized/    # 553 matching files with generated context
-  chunked/           # Combined JSONL versions for bulk processing
-  reports/           # Validation and review artifacts
+finroute/
+├── pyproject.toml                  # Installable `finroute` package + CLI entry point
+├── docker-compose.yml              # Local Qdrant vector database (v1.13.4)
+├── configs/
+│   ├── base.yaml                   # Shared paths and ingestion settings
+│   ├── contextual/                 # Chunking/contextualization configs (extracted_json.json, codex.json, prompts)
+│   ├── chunkers/                   # Future chunker presets
+│   ├── embedders/                  # Future embedder presets
+│   └── experiments/                # Future end-to-end experiment presets
+├── src/finroute/
+│   ├── core/                       # Config loader, @register plugin registry, Pydantic schemas & Option 1 page_id
+│   ├── ingestion/                  # Docling PDF parser, Arabic RTL table fixer, PaddleOCR-VL enricher, organizer, validator
+│   ├── chunking/                   # Structure-aware, recursive, sentence, fixed-character chunkers & contextualization
+│   ├── embeddings/                 # BAAI/bge-m3 embedding wrapper & demo
+│   ├── stores/                     # QdrantChunkStore & chunk indexing CLI
+│   ├── retrieval/                  # Semantic search CLI (BGE-M3 + Qdrant)
+│   ├── evaluation/                 # Ground-truth ingestion comparison & Excel report exporter
+│   ├── cli.py                      # Unified CLI (`ingest`, `eval-ingestion`, `chunk`, `index`, `search`, `plugins`)
+│   └── routing/, generation/, api/ # Next-phase module placeholders
+├── schemas/                        # FinRoute v4.2, chunk_input, and contextual_chunk JSON schemas
+├── data/
+│   ├── documents/                  # Raw PDFs (local, gitignored)
+│   ├── extracted_json/             # Extracted FinRoute JSONs (PNG figure crops gitignored)
+│   ├── ground_truth/               # Extraction evaluation ground-truth JSONs
+│   └── benchmarks/                 # Retrieval ground-truth query benchmarks
+├── contextual retrieval/           # Frozen 31-document baseline & contextualized chunks + strategy comparison reports
+├── results/docling_only/           # Latest Docling ingestion evaluation reports (.xlsx, .csv, .json)
+├── runs/                           # Auto-saved per-experiment retrieval outputs (gitignored)
+├── docs/                           # MASTER_EXPERIMENT.md, CONTEXTUAL_RETRIEVAL.md, license
+└── tests/                          # Contract tests & unit tests for chunking, contextualization, and embeddings
 ```
 
-Raw PDFs and complete source JSON documents are separate from all chunk outputs.
-See [raw-data notes](data/README.md) and [chunk handoff](contextual%20retrieval/README.md).
-Only 19 PDFs are available locally; Circulars and Regulations Book PDF folders are placeholders.
+> **Note:** The top-level `document ingestion module/`, `data/`, and `contextual retrieval/` folders are preserved as legacy/reference copies from before the `finroute/` reorganization.
 
-## Setup & Usage
+---
 
-```bash
-cd "document ingestion module"
-pip install -r requirements.txt
+## Setup
+
+```powershell
+cd finroute
+pip install -e ".[ingestion,retrieval,dev]"
 ```
 
-**1. Run ingestion pipeline:**
-```bash
-python -m src.pipeline
+If you run commands without installing the package, set `PYTHONPATH`:
+
+```powershell
+cd finroute
+$env:PYTHONPATH = "src"
 ```
 
-**2. Run evaluation & export Excel reports:**
-```bash
-python -m evaluation.compare_folders --xlsx
+---
+
+## Usage
+
+### 1. Document Ingestion (PDF → FinRoute v4.2 JSON)
+Configured via [finroute/configs/base.yaml](finroute/configs/base.yaml) (OCR disabled; optional PaddleOCR-VL figure/page enrichment; `skip_existing: true` by default):
+
+```powershell
+python -m finroute.cli ingest
 ```
 
-## Embed and index the chunks
+### 2. Ingestion Evaluation (Extracted JSON vs. Ground Truth)
+Compares `finroute/data/extracted_json/` against `finroute/data/ground_truth/` and writes JSON, CSV, and Excel reports to `finroute/results/docling_only/`:
 
-Start the local vector database (Docker Desktop must be running):
-
-```bash
-cd "document ingestion module"
-docker compose -f docker-compose.vector-db.yml up -d
-python -m src.index_chunks --recreate
+```powershell
+python -m finroute.evaluation.ingestion_eval --xlsx
 ```
 
-The default command embeds `contextual retrieval/chunked/dataset_b.contextualized.jsonl`,
-upserts its frozen chunk IDs into Qdrant's `finroute_chunks` collection, and
-verifies that the saved point count matches the input. Use `--original-text` to
-index the baseline text without generated context, or `--chunks` to index a
-different JSONL chunk export.
+Use `--results-dir results/<method_name>` to save another parser/VLM configuration separately.
 
-## Search the indexed chunks
+### 3. Chunking & Contextual Retrieval
+Defaults to `finroute/configs/contextual/extracted_json.json` (`Circulars` + `Monetary Policy Inflation` in `finroute/data/extracted_json/`) and outputs to `finroute/data/extracted_chunks/`:
 
-With Qdrant running, query the same BGE-M3 model against the stored vectors:
-
-```bash
-python -m src.search_chunks "ما هي شروط ترخيص البنوك في مصر؟" --device cuda
+```powershell
+python -m finroute.cli chunk preprocess
 ```
 
-The command prints the highest-scoring original chunks together with their
-source document and page metadata. Add `--json` for complete machine-readable
-payloads.
+Requires the BGE-M3 SentencePiece tokenizer (`sentencepiece.bpe.model`, ~5 MB) at `C:\external\bge-m3-tokenizer\sentencepiece.bpe.model` (or pass `--tokenizer <dir>`).
 
-If BGE-M3 was downloaded into the project cache, set the same cache location in
-each new PowerShell session before indexing or searching:
+* To inspect the frozen 31-document contextual-retrieval experiment (`553` baseline & `553` contextualized chunks), see [MASTER_EXPERIMENT.md](finroute/docs/MASTER_EXPERIMENT.md) and [contextual retrieval/README.md](finroute/contextual%20retrieval/README.md).
+* To compare `structure_aware`, `recursive`, `sentence`, and `fixed_character` chunking strategies, see [comparison_report.md](finroute/contextual%20retrieval/chunked/comparison_report.md).
+
+### 4. Embed & Index Chunks in Qdrant
+Start Qdrant (Docker Desktop required), then embed and upsert chunks with `BAAI/bge-m3`:
+
+```powershell
+docker compose up -d
+python -m finroute.cli index --device cuda --recreate
+```
+
+By default, this embeds `finroute/contextual retrieval/chunked/dataset_b.contextualized.jsonl` into the `finroute_chunks` collection. Use `--original-text` to index baseline text without generated context, or `--chunks <path.jsonl>` to index a different chunk export.
+
+### 5. Search Indexed Chunks
+```powershell
+python -m finroute.cli search "ما هي شروط ترخيص البنوك في مصر؟" --device cuda
+```
+
+Add `--json` for full machine-readable payloads (`document_id`, `chunk_id`, `source`, `page_numbers`, `original_text`, `score`).
+
+If BGE-M3 is stored in a custom HuggingFace cache directory, set `HF_HOME` before indexing or searching:
 
 ```powershell
 $env:HF_HOME = "D:\FinRoute\model_cache"
+```
+
+### 6. Run Tests
+```powershell
+python -m unittest discover -s tests -v
 ```
