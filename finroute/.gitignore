@@ -10,5 +10,6 @@ data/documents/
 data/extracted_json/
 data/ground_truth/
 qdrant_storage/
+indexes/
 runs/
 .pytest_cache/

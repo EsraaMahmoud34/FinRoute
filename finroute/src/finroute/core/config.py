@@ -93,3 +93,7 @@ VLM_MAX_NEW_TOKENS: int = int(_ING.get("vlm_max_new_tokens", 1024))
 QDRANT_URL: str = str(_QDRANT.get("url", "http://localhost:6333"))
 QDRANT_COLLECTION: str = str(_QDRANT.get("collection", "finroute_chunks"))
 QDRANT_TIMEOUT_SECONDS: float = float(_QDRANT.get("timeout_seconds", 120.0))
+
+BM25_INDEX_DIR: Path = PROJECT_ROOT / _PATHS.get("bm25_index_dir", "indexes/bm25")
+_RET = _CFG.get("retrieval", {})
+RETRIEVAL_CONFIG: dict[str, Any] = dict(_RET) if isinstance(_RET, dict) else {}
