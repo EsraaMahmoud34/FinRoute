@@ -318,6 +318,7 @@ class Embedder:
         return block_embeddings
 
 
+
 @register("embedder", "bge_m3")
 class BGEM3Embedder:
     """Protocol-compliant dense embedder registered under ``('embedder', 'bge_m3')``."""
@@ -332,7 +333,7 @@ class BGEM3Embedder:
         return [result.dense for result in self.embedder.encode(texts)]
 
 
-# ─── Helpers ─────────────────────────────────────────────────────────
+
 
 def _extract_block_text(block: dict) -> str:
     """Pull the best plain-text representation from a FinRoute block."""

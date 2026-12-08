@@ -1,0 +1,186 @@
+{
+  "document_id": "fa49cced9362144e91a3",
+  "chunk_id": "fa49cced9362144e91a3:00033689-00033727:81345be24b3d",
+  "language": "ar",
+  "original_text": "الباب الرابع\nرسم توثيق محاضر التصالح\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ١٠١ لسنة ٢٠٠٤ بإصدار اللائحة التنفيذية لقانون البنك المركزى والجهاز المصرفى والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      },
+      {
+        "page_no": 12
+      },
+      {
+        "page_no": 13
+      },
+      {
+        "page_no": 14
+      },
+      {
+        "page_no": 15
+      },
+      {
+        "page_no": 16
+      },
+      {
+        "page_no": 17
+      },
+      {
+        "page_no": 18
+      },
+      {
+        "page_no": 19
+      },
+      {
+        "page_no": 20
+      },
+      {
+        "page_no": 21
+      },
+      {
+        "page_no": 22
+      },
+      {
+        "page_no": 23
+      },
+      {
+        "page_no": 24
+      },
+      {
+        "page_no": 25
+      },
+      {
+        "page_no": 26
+      },
+      {
+        "page_no": 27
+      },
+      {
+        "page_no": 28
+      },
+      {
+        "page_no": 29
+      },
+      {
+        "page_no": 30
+      },
+      {
+        "page_no": 31
+      },
+      {
+        "page_no": 32
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/ExecutiveRegulationsoftheCBEBankingSectorandMoneyLawArabic.json",
+    "char_start": 33689,
+    "char_end": 33727,
+    "page_numbers": [
+      28
+    ],
+    "section_hierarchy": [
+      {
+        "level": 0,
+        "title": "الباب الرابع",
+        "start": 33689,
+        "kind": "الباب"
+      }
+    ],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 33689,
+        "end": 33725,
+        "section": "الباب الرابع\nرسم توثيق محاضر التصالح",
+        "page_no": 28,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 28
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "الباب الرابع\nرسم توثيق محاضر التصالح"
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "الباب الرابع",
+            "start": 33689,
+            "kind": "الباب"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 10,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "عنوان الباب الرابع من اللائحة التنفيذية لقانون البنك المركزي والجهاز المصرفي والنقد رقم ٨٨ لسنة ٢٠٠٣، المخصص لرسم توثيق محاضر التصالح التي تتم مع البنوك.",
+  "contextualized_text": "عنوان الباب الرابع من اللائحة التنفيذية لقانون البنك المركزي والجهاز المصرفي والنقد رقم ٨٨ لسنة ٢٠٠٣، المخصص لرسم توثيق محاضر التصالح التي تتم مع البنوك.\n\nالباب الرابع\nرسم توثيق محاضر التصالح\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "b4c2d42f1a948e6fac9cac3ff0ba373cea9752b7b746ba1c202633ad18887505",
+    "request_hash": "8c0155292e7b8e2590090565e44bfa9bf44b0fc5cdb0bf8481c1c27b948c33c6",
+    "context_chars": 153,
+    "context_tokens_bge": 45,
+    "scope": {
+      "type": "chapter",
+      "char_start": 33689,
+      "char_end": 34060
+    }
+  }
+}

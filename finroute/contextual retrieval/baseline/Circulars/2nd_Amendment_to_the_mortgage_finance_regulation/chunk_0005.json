@@ -1,0 +1,531 @@
+{
+  "document_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+  "chunk_id": "2nd_Amendment_to_the_mortgage_finance_regulation:00004555-00005757:617f748a6db6",
+  "language": "en",
+  "original_text": "١ ) .\n\nوبــصفة عامــة يتعــين عـــلى البنــك مراعــاة الدقــة فــي اختيــار أذون الخزانــة مــن حيــث القــيم الاســمية وتــواريخ الاسـتحقاق ومواعيـد التقــــدم وذلـك حتـى يتيـسر تنفيـذ طلـب البنـك لكـل نـوع أو تمديـد المبـالغ الـسابق من حهـا . و فـي حالـة عــدم الالتــزام بــالإجراءات الــسابقة يكــون للبنــك المركــزي الحــق فــي اتخــــاذ كافـــــة الإجــراءات والتــدابير التــي يراهــا مناسبة .\n\n( مرفق١ )\n\nReference is made to CBE Board of Directors decree dated 18/02/2014, CBE Governor circular dated 19/02/2014 and CBE rules and detailed procedures respect (activation of real estate sector for limited and moderate-income initiative) and their amendments if any, we hereby sell of the following treasury bills in EGP. And undertake to re-purchase them by the end of Repo transaction according to amount required or granted in the above mentioned initiative\n\nAmount Required\n\n----------------------\n\nMaturity date Face Value of T-Bills\n\n1-------------------\n\n-------------------\n\n2------------------\n\n-------------------\n\n3------------------\n\n-------------------\n\n4-------------------\n\n-------------------\n\n5-------------------\n\n-------------------\n\n6-------------------\n\n-------------------",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+      "title": "2nd_Amendment_to_the_mortgage_finance_regulation",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+        "title": "2nd_Amendment_to_the_mortgage_finance_regulation",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0001_page.png"
+      },
+      {
+        "page_no": 2,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0002_page.png"
+      },
+      {
+        "page_no": 3,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/2nd_Amendment_to_the_mortgage_finance_regulation.json",
+    "char_start": 4555,
+    "char_end": 5757,
+    "page_numbers": [
+      3
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 4357,
+        "end": 4560,
+        "section": "و يجب أن يتطابق المبلغ المطلوب تمديده بشاشة نظام CMMS مع المبلغ الوارد برسالة السويفت .",
+        "page_no": 3,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "يـــتم تقـــديم الرســـائل الـــسابق الإشـــارة إليهـــا حتـــى الـــساعة العاشـــرة ًصـــباحا فـــي أول يـــوم عمـــل مـــن كـــل شـــهر ويكـــون مضمون الرسالة ( حقل ٩٧ ) كما هو وارد بالمرفق رقم ( ١ ) .",
+          "bbox": [
+            121,
+            138,
+            879,
+            167
+          ],
+          "block_id": "p0003_b001"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 4562,
+        "end": 4956,
+        "section": "و يجب أن يتطابق المبلغ المطلوب تمديده بشاشة نظام CMMS مع المبلغ الوارد برسالة السويفت .",
+        "page_no": 3,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وبــصفة عامــة يتعــين عـــلى البنــك مراعــاة الدقــة فــي اختيــار أذون الخزانــة مــن حيــث القــيم الاســمية وتــواريخ الاسـتحقاق ومواعيـد التقــــدم وذلـك حتـى يتيـسر تنفيـذ طلـب البنـك لكـل نـوع أو تمديـد المبـالغ الـسابق من حهـا . و فـي حالـة عــدم الالتــزام بــالإجراءات الــسابقة يكــون للبنــك المركــزي الحــق فــي اتخــــاذ كافـــــة الإجــراءات والتــدابير التــي يراهــا مناسبة .",
+          "bbox": [
+            121,
+            187,
+            879,
+            249
+          ],
+          "block_id": "p0003_b002"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 4958,
+        "end": 4967,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "( مرفق١ )",
+          "bbox": [
+            470,
+            302,
+            530,
+            314
+          ],
+          "block_id": "p0003_b003"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 4969,
+        "end": 5423,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Reference is made to CBE Board of Directors decree dated 18/02/2014, CBE Governor circular dated 19/02/2014 and CBE rules and detailed procedures respect (activation of real estate sector for limited and moderate-income initiative) and their amendments if any, we hereby sell of the following treasury bills in EGP. And undertake to re-purchase them by the end of Repo transaction according to amount required or granted in the above mentioned initiative",
+          "bbox": [
+            121,
+            334,
+            879,
+            429
+          ],
+          "block_id": "p0003_b004"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5425,
+        "end": 5440,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Amount Required",
+          "bbox": [
+            121,
+            449,
+            278,
+            462
+          ],
+          "block_id": "p0003_b005"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5442,
+        "end": 5464,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "----------------------",
+          "bbox": [
+            121,
+            465,
+            269,
+            478
+          ],
+          "block_id": "p0003_b006"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5466,
+        "end": 5501,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "Maturity date Face Value of T-Bills",
+          "bbox": [
+            121,
+            498,
+            238,
+            511
+          ],
+          "block_id": "p0003_b007"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5503,
+        "end": 5523,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "1-------------------",
+          "bbox": [
+            121,
+            531,
+            260,
+            544
+          ],
+          "block_id": "p0003_b008"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5525,
+        "end": 5544,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "-------------------",
+          "bbox": [
+            302,
+            531,
+            430,
+            544
+          ],
+          "block_id": "p0003_b009"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5546,
+        "end": 5565,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "2------------------",
+          "bbox": [
+            121,
+            547,
+            253,
+            560
+          ],
+          "block_id": "p0003_b010"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5567,
+        "end": 5586,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 10,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "-------------------",
+          "bbox": [
+            302,
+            547,
+            430,
+            560
+          ],
+          "block_id": "p0003_b011"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5588,
+        "end": 5607,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 11,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "3------------------",
+          "bbox": [
+            121,
+            564,
+            253,
+            576
+          ],
+          "block_id": "p0003_b012"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5609,
+        "end": 5628,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 12,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "-------------------",
+          "bbox": [
+            302,
+            564,
+            430,
+            576
+          ],
+          "block_id": "p0003_b013"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5630,
+        "end": 5650,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 13,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "4-------------------",
+          "bbox": [
+            121,
+            580,
+            260,
+            593
+          ],
+          "block_id": "p0003_b014"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5652,
+        "end": 5671,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 14,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "-------------------",
+          "bbox": [
+            302,
+            580,
+            430,
+            593
+          ],
+          "block_id": "p0003_b015"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5673,
+        "end": 5693,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 15,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "5-------------------",
+          "bbox": [
+            121,
+            596,
+            260,
+            609
+          ],
+          "block_id": "p0003_b016"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5695,
+        "end": 5714,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 16,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "-------------------",
+          "bbox": [
+            302,
+            596,
+            430,
+            609
+          ],
+          "block_id": "p0003_b017"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5716,
+        "end": 5736,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 17,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "6-------------------",
+          "bbox": [
+            121,
+            613,
+            260,
+            625
+          ],
+          "block_id": "p0003_b018"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 5738,
+        "end": 5757,
+        "section": "( مرفق١ )",
+        "page_no": 3,
+        "block_index": 18,
+        "page_metadata": {
+          "page_no": 3,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\2nd_Amendment_to_the_mortgage_finance_regulation_images\\p0003_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "-------------------",
+          "bbox": [
+            310,
+            613,
+            438,
+            625
+          ],
+          "block_id": "p0003_b019"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 353,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

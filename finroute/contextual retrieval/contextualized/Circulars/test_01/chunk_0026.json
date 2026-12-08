@@ -1,0 +1,438 @@
+{
+  "document_id": "test_01",
+  "chunk_id": "test_01:00033900-00034847:d8fb563c69fb",
+  "language": "ar",
+  "original_text": "ويأتي هذا المسار المتوقع للتضخم مدعوما باتباع سياسة\n\nنقدية تتسم بدرجة مناسبة من التقييد» بما يضمن ترسيخ توقعات التضخم في المدى المتوسط. ومع ذلك؛ تظل توقعات\n\nُرضة لمخاطر صعودية:؛ لا سيما تفاقم الصراع الإقليمي؛ الأمر الذي قد يؤدي إلى تقويض التحسن الأخير\n\nالتضخم ع\n\nفي مؤشرات المخاطر وزيادة حالة عدم اليقين.\n\nوفي ضوء ما تقدم» قررت لجنة السياسة النقدية الإبقاء على أسعار العائد الأساسية دون تغيير للحفاظ على هامش موجب\n\nمناسب في سعر العائد الحقيقي في المتوسط على مدى الأفق الزمنى للتوقعات» مدعوما بالتطورات الاقتصادية الكلية\n\nوالتي جاءت أفضل من توقعات اللجنة في اجتماعها السابق. وسوف تواصل اللجنة تقييم الأوضاع النقدية استنادا إلى\n\nالتطورات الاقتصادية المستجدة» والعوامل المغذية للضغوط التضخمية» ومسار التضخم المتوقع في ظل المخاطر\n\nالمحيطة. وتؤكد اللجنة أنها لن تتوانى عن اتخاذ ما يلزم من إجراءات لتعزيز التقييد النقدي حفاظا على استقرار الأسعار\n\nوضمانا لعودة التضخم إلى مستواه المستهدف في المدى القريب.\n\nقطاع السياسة النقدية\n\n.تان 7513161011 .7321102 ©",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "test_01",
+      "title": "test_01",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "test_01",
+        "title": "test_01",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+      },
+      {
+        "page_no": 7,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+      },
+      {
+        "page_no": 8,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0010_page.png"
+      },
+      {
+        "page_no": 11,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0011_page.png"
+      },
+      {
+        "page_no": 12,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0012_page.png"
+      },
+      {
+        "page_no": 13,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0013_page.png"
+      },
+      {
+        "page_no": 14,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/test_01.json",
+    "char_start": 33900,
+    "char_end": 34847,
+    "page_numbers": [
+      14
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 33847,
+        "end": 33951,
+        "section": "",
+        "page_no": 14,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 14,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "0 +( 7\" نقطة مئوية) خلال النصف الثاني من عام .٠5١717 ويأتي هذا المسار المتوقع للتضخم مدعوما باتباع سياسة",
+          "bbox": [
+            2,
+            6,
+            57,
+            7
+          ],
+          "block_id": "p0014_b008"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 33953,
+        "end": 34055,
+        "section": "",
+        "page_no": 14,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 14,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "نقدية تتسم بدرجة مناسبة من التقييد» بما يضمن ترسيخ توقعات التضخم في المدى المتوسط. ومع ذلك؛ تظل توقعات",
+          "bbox": [
+            2,
+            7,
+            61,
+            8
+          ],
+          "block_id": "p0014_b009"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 34057,
+        "end": 34151,
+        "section": "",
+        "page_no": 14,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 14,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ُرضة لمخاطر صعودية:؛ لا سيما تفاقم الصراع الإقليمي؛ الأمر الذي قد يؤدي إلى تقويض التحسن الأخير",
+          "bbox": [
+            2,
+            8,
+            51,
+            8
+          ],
+          "block_id": "p0014_b010"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 34153,
+        "end": 34161,
+        "section": "",
+        "page_no": 14,
+        "block_index": 10,
+        "page_metadata": {
+          "page_no": 14,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "التضخم ع",
+          "bbox": [
+            51,
+            8,
+            56,
+            8
+          ],
+          "block_id": "p0014_b011"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 34163,
+        "end": 34204,
+        "section": "",
+        "page_no": 14,
+        "block_index": 11,
+        "page_metadata": {
+          "page_no": 14,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "في مؤشرات المخاطر وزيادة حالة عدم اليقين.",
+          "bbox": [
+            2,
+            9,
+            23,
+            9
+          ],
+          "block_id": "p0014_b012"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 34206,
+        "end": 34313,
+        "section": "",
+        "page_no": 14,
+        "block_index": 12,
+        "page_metadata": {
+          "page_no": 14,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وفي ضوء ما تقدم» قررت لجنة السياسة النقدية الإبقاء على أسعار العائد الأساسية دون تغيير للحفاظ على هامش موجب",
+          "bbox": [
+            2,
+            10,
+            59,
+            11
+          ],
+          "block_id": "p0014_b013"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 34315,
+        "end": 34419,
+        "section": "",
+        "page_no": 14,
+        "block_index": 13,
+        "page_metadata": {
+          "page_no": 14,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "مناسب في سعر العائد الحقيقي في المتوسط على مدى الأفق الزمنى للتوقعات» مدعوما بالتطورات الاقتصادية الكلية",
+          "bbox": [
+            2,
+            11,
+            59,
+            12
+          ],
+          "block_id": "p0014_b014"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 34421,
+        "end": 34525,
+        "section": "",
+        "page_no": 14,
+        "block_index": 14,
+        "page_metadata": {
+          "page_no": 14,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "والتي جاءت أفضل من توقعات اللجنة في اجتماعها السابق. وسوف تواصل اللجنة تقييم الأوضاع النقدية استنادا إلى",
+          "bbox": [
+            2,
+            12,
+            58,
+            13
+          ],
+          "block_id": "p0014_b015"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 34527,
+        "end": 34625,
+        "section": "",
+        "page_no": 14,
+        "block_index": 15,
+        "page_metadata": {
+          "page_no": 14,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "التطورات الاقتصادية المستجدة» والعوامل المغذية للضغوط التضخمية» ومسار التضخم المتوقع في ظل المخاطر",
+          "bbox": [
+            2,
+            13,
+            56,
+            14
+          ],
+          "block_id": "p0014_b016"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 34627,
+        "end": 34739,
+        "section": "",
+        "page_no": 14,
+        "block_index": 16,
+        "page_metadata": {
+          "page_no": 14,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المحيطة. وتؤكد اللجنة أنها لن تتوانى عن اتخاذ ما يلزم من إجراءات لتعزيز التقييد النقدي حفاظا على استقرار الأسعار",
+          "bbox": [
+            2,
+            14,
+            59,
+            15
+          ],
+          "block_id": "p0014_b017"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 34741,
+        "end": 34797,
+        "section": "",
+        "page_no": 14,
+        "block_index": 17,
+        "page_metadata": {
+          "page_no": 14,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وضمانا لعودة التضخم إلى مستواه المستهدف في المدى القريب.",
+          "bbox": [
+            2,
+            15,
+            33,
+            15
+          ],
+          "block_id": "p0014_b018"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 34799,
+        "end": 34819,
+        "section": "",
+        "page_no": 14,
+        "block_index": 18,
+        "page_metadata": {
+          "page_no": 14,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "قطاع السياسة النقدية",
+          "bbox": [
+            2,
+            16,
+            14,
+            17
+          ],
+          "block_id": "p0014_b019"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 34821,
+        "end": 34847,
+        "section": "",
+        "page_no": 14,
+        "block_index": 19,
+        "page_metadata": {
+          "page_no": 14,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": ".تان 7513161011 .7321102 ©",
+          "bbox": [
+            2,
+            18,
+            16,
+            19
+          ],
+          "block_id": "p0014_b020"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 261,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تختتم الوثيقة شرح مبررات تثبيت أسعار العائد الأساسية من جانب لجنة السياسة النقدية، وربط القرار بالتطورات الاقتصادية والتضخم المتوقع والمخاطر الصعودية، مع تأكيد الاستعداد لتشديد السياسة النقدية للحفاظ على استقرار الأسعار.",
+  "contextualized_text": "تختتم الوثيقة شرح مبررات تثبيت أسعار العائد الأساسية من جانب لجنة السياسة النقدية، وربط القرار بالتطورات الاقتصادية والتضخم المتوقع والمخاطر الصعودية، مع تأكيد الاستعداد لتشديد السياسة النقدية للحفاظ على استقرار الأسعار.\n\nويأتي هذا المسار المتوقع للتضخم مدعوما باتباع سياسة\n\nنقدية تتسم بدرجة مناسبة من التقييد» بما يضمن ترسيخ توقعات التضخم في المدى المتوسط. ومع ذلك؛ تظل توقعات\n\nُرضة لمخاطر صعودية:؛ لا سيما تفاقم الصراع الإقليمي؛ الأمر الذي قد يؤدي إلى تقويض التحسن الأخير\n\nالتضخم ع\n\nفي مؤشرات المخاطر وزيادة حالة عدم اليقين.\n\nوفي ضوء ما تقدم» قررت لجنة السياسة النقدية الإبقاء على أسعار العائد الأساسية دون تغيير للحفاظ على هامش موجب\n\nمناسب في سعر العائد الحقيقي في المتوسط على مدى الأفق الزمنى للتوقعات» مدعوما بالتطورات الاقتصادية الكلية\n\nوالتي جاءت أفضل من توقعات اللجنة في اجتماعها السابق. وسوف تواصل اللجنة تقييم الأوضاع النقدية استنادا إلى\n\nالتطورات الاقتصادية المستجدة» والعوامل المغذية للضغوط التضخمية» ومسار التضخم المتوقع في ظل المخاطر\n\nالمحيطة. وتؤكد اللجنة أنها لن تتوانى عن اتخاذ ما يلزم من إجراءات لتعزيز التقييد النقدي حفاظا على استقرار الأسعار\n\nوضمانا لعودة التضخم إلى مستواه المستهدف في المدى القريب.\n\nقطاع السياسة النقدية\n\n.تان 7513161011 .7321102 ©",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "02341c21b058be4192c2f0ce71f21ebd73f7bbdbef6aba24bd9aa6d278cb4fa3",
+    "request_hash": "622a049230ebcbb328b4d3526fbb5a758e0469ad4a27ed81a766235cfd0c7d93",
+    "context_chars": 220,
+    "context_tokens_bge": 54,
+    "scope": {
+      "type": "window_fallback",
+      "char_start": 28818,
+      "char_end": 34847
+    }
+  }
+}

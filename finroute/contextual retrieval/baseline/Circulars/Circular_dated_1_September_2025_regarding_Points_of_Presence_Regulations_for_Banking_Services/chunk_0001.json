@@ -1,0 +1,262 @@
+{
+  "document_id": "Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services",
+  "chunk_id": "Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services:00000000-00001663:023f086910da",
+  "language": "ar",
+  "original_text": "القاهرة في : 1 سبتمبر 2025\n\nالسيد الأستاذ / رئيس مجلس الإدارة\n\nبنك\n\nتحية طيبة وبعد،\n\nفي إطار توجه البنك المركزي نحو إتاحة الخدمات المصرفية لكافة شرائح المجتمع من الأفراد والشركات المتوسطة والصغيرة ومتناهية الصغر بشكل ميسر وبجودة عالية بهدف تعزيز الشمول المالي، وبالأخص بالمناطق النائية والأماكن التي لا يتوافر بها فروع للبنوك، فقد وافق مجلس إدارة البنك المركزي المصري بجلسته المنعقدة في 27 أغسطس 2025 على القرار التالي :\n\nيُ سمح للبنوك بفتح وحدات تواجد الخدمات المصرفية خارج نطاق فروعها، وتُ ستثنى تلك الوحدات من متطلبات التخصيص من رأس مال البنك الأساسي الخاص بفتح الفروع، وذلك وفقاً للمحددات التالية :\n\n1 . أنواع وحدات تواجد الخدمات المصرفية :\n\n<table><tbody><tr><th dir=\"rtl\">التعريف</th><th dir=\"rtl\">بها المسموح الخدمات</th></tr><tr><td dir=\"rtl\">الوحدات المتنقلة (Mobile branches) وحدة تواجد خدمات مصرفية متنقلة غير مرتبطة بموقع ثابت، وقد تتخذ أحد الأشكال التالية ) أتوبيس مجهز، سيارة مجهزة، وحدات مجهزة . . . الخ ( الوحدات الثابتة (Community branches) وحدة تواجد خدمات مصرفية ثابتة ذات بنية تحتية غير مكلفة، وقد تتخذ تلك الوحدات أحد الاشكال التالية على سبيل المثال لا الحصر :</td><td dir=\"rtl\">. السياق هذا في البنك عده يُ لما وفقاً الرقمية المالية والخدمات المصرفية بالخدمات والتوعية المالي التثقيف برامج تقديم . 4 . المصرفية البطاقات تسليم . 3 . الشكاوى استقبال خدمة عن فضلاً إجراءاتها، لاستكمال بالبنك المختصة للإدارات وارسالها ( الخ . . . . . الرقمية المالية الخدمات التحويلات، المصرفية، البطاقات صإدار القروض، منح العملاء، بيانات تحديث الحسابات، فتح ) المختلفة المصرفية بالمعاملات الخاصة الطلبات تلقي . 2 . فقط الآلي الصراف ماكينات خلال من وإيداع سحب من النقدية العمليات . 1 : يلي لما وفقاً والمتوسطة والصغيرة الصغر متناهية والمشروعات للأفراد المصرفية ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services",
+      "title": "Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services",
+        "title": "Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services_images\\p0001_page.png"
+      },
+      {
+        "page_no": 2,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services_images\\p0002_page.png"
+      },
+      {
+        "page_no": 3,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services_images\\p0003_page.png"
+      },
+      {
+        "page_no": 4,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services_images\\p0004_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services.json",
+    "char_start": 0,
+    "char_end": 1663,
+    "page_numbers": [
+      1
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 0,
+        "end": 26,
+        "section": "القاهرة في : 1 سبتمبر 2025",
+        "page_no": 1,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "القاهرة في : 1 سبتمبر 2025",
+          "bbox": [
+            149,
+            138,
+            327,
+            150
+          ],
+          "block_id": "p0001_b001"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 28,
+        "end": 61,
+        "section": "السيد الأستاذ / رئيس مجلس الإدارة",
+        "page_no": 1,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "السيد الأستاذ / رئيس مجلس الإدارة",
+          "bbox": [
+            653,
+            276,
+            917,
+            291
+          ],
+          "block_id": "p0001_b002"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 63,
+        "end": 66,
+        "section": "السيد الأستاذ / رئيس مجلس الإدارة",
+        "page_no": 1,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بنك",
+          "bbox": [
+            892,
+            304,
+            917,
+            319
+          ],
+          "block_id": "p0001_b003"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 68,
+        "end": 83,
+        "section": "تحية طيبة وبعد،",
+        "page_no": 1,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "heading",
+          "lang": "unknown",
+          "text": "تحية طيبة وبعد،",
+          "bbox": [
+            793,
+            348,
+            917,
+            362
+          ],
+          "block_id": "p0001_b004"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 85,
+        "end": 420,
+        "section": "تحية طيبة وبعد،",
+        "page_no": 1,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "في إطار توجه البنك المركزي نحو إتاحة الخدمات المصرفية لكافة شرائح المجتمع من الأفراد والشركات المتوسطة والصغيرة ومتناهية الصغر بشكل ميسر وبجودة عالية بهدف تعزيز الشمول المالي، وبالأخص بالمناطق النائية والأماكن التي لا يتوافر بها فروع للبنوك، فقد وافق مجلس إدارة البنك المركزي المصري بجلسته المنعقدة في 27 أغسطس 2025 على القرار التالي :",
+          "bbox": [
+            63,
+            394,
+            917,
+            488
+          ],
+          "block_id": "p0001_b005"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 422,
+        "end": 602,
+        "section": "تحية طيبة وبعد،",
+        "page_no": 1,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "يُ سمح للبنوك بفتح وحدات تواجد الخدمات المصرفية خارج نطاق فروعها، وتُ ستثنى تلك الوحدات من متطلبات التخصيص من رأس مال البنك الأساسي الخاص بفتح الفروع، وذلك وفقاً للمحددات التالية :",
+          "bbox": [
+            63,
+            508,
+            917,
+            549
+          ],
+          "block_id": "p0001_b006"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 604,
+        "end": 644,
+        "section": "تحية طيبة وبعد،",
+        "page_no": 1,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "list",
+          "lang": "unknown",
+          "text": "1 . أنواع وحدات تواجد الخدمات المصرفية :",
+          "bbox": [
+            577,
+            569,
+            887,
+            583
+          ],
+          "block_id": "p0001_b007"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 646,
+        "end": 1707,
+        "section": "تحية طيبة وبعد،",
+        "page_no": 1,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 1,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services_images\\p0001_page.png"
+        },
+        "block": {
+          "type": "table",
+          "lang": "mixed",
+          "table": {
+            "html": "<table><tbody><tr><th dir=\"rtl\">التعريف</th><th dir=\"rtl\">بها المسموح الخدمات</th></tr><tr><td dir=\"rtl\">الوحدات المتنقلة (Mobile branches) وحدة تواجد خدمات مصرفية متنقلة غير مرتبطة بموقع ثابت، وقد تتخذ أحد الأشكال التالية ) أتوبيس مجهز، سيارة مجهزة، وحدات مجهزة . . . الخ ( الوحدات الثابتة (Community branches) وحدة تواجد خدمات مصرفية ثابتة ذات بنية تحتية غير مكلفة، وقد تتخذ تلك الوحدات أحد الاشكال التالية على سبيل المثال لا الحصر :</td><td dir=\"rtl\">. السياق هذا في البنك عده يُ لما وفقاً الرقمية المالية والخدمات المصرفية بالخدمات والتوعية المالي التثقيف برامج تقديم . 4 . المصرفية البطاقات تسليم . 3 . الشكاوى استقبال خدمة عن فضلاً إجراءاتها، لاستكمال بالبنك المختصة للإدارات وارسالها ( الخ . . . . . الرقمية المالية الخدمات التحويلات، المصرفية، البطاقات صإدار القروض، منح العملاء، بيانات تحديث الحسابات، فتح ) المختلفة المصرفية بالمعاملات الخاصة الطلبات تلقي . 2 . فقط الآلي الصراف ماكينات خلال من وإيداع سحب من النقدية العمليات . 1 : يلي لما وفقاً والمتوسطة والصغيرة الصغر متناهية والمشروعات للأفراد المصرفية الخدمات جميع تقديم</td></tr></tbody></table>"
+          },
+          "bbox": [
+            47,
+            597,
+            932,
+            957
+          ],
+          "block_id": "p0001_b008"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 512,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

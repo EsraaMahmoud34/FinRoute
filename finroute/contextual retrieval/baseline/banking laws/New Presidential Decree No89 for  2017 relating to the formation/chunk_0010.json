@@ -1,0 +1,185 @@
+{
+  "document_id": "fac2a3edbe945883d31e",
+  "chunk_id": "fac2a3edbe945883d31e:00004126-00004331:2b17e58c0f3a",
+  "language": "ar",
+  "original_text": "( المادة التاسعة )\n\nيُنشر هذا القرار فى الجريدة الرسمية ، ويُعمل به من اليوم التالى لتاريخ نشره .\n\nصدر برئاسة الجمهورية فى ١٦ جمادى الأولى سنة ١٤٣٨ هـ\n\n( الموافق ١٣ فبراير سنة ٢٠١٧ م ) .\n\nعبد الفتاح السيسى",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٨٩ لسنة ٢٠١٧ بإنشاء المجلس القومى للمدفوعات",
+      "language": "ar",
+      "doc_type": "قرار رئيس جمهورية مصر العربية",
+      "issue_date": "2017-02-13"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٨٩ لسنة ٢٠١٧ بإنشاء المجلس القومى للمدفوعات",
+        "language": "ar",
+        "doc_type": "قرار رئيس جمهورية مصر العربية",
+        "issue_date": "2017-02-13"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/New Presidential Decree No89 for  2017 relating to the formation.json",
+    "char_start": 4126,
+    "char_end": 4331,
+    "page_numbers": [
+      4
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "( المادة التاسعة )",
+        "start": 4126,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "( المادة التاسعة )"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 4126,
+        "end": 4144,
+        "section": "( المادة التاسعة )",
+        "page_no": 4,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "( المادة التاسعة )"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة التاسعة )",
+            "start": 4126,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 4146,
+        "end": 4223,
+        "section": "( المادة التاسعة )",
+        "page_no": 4,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يُنشر هذا القرار فى الجريدة الرسمية ، ويُعمل به من اليوم التالى لتاريخ نشره ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة التاسعة )",
+            "start": 4126,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 4225,
+        "end": 4276,
+        "section": "( المادة التاسعة )",
+        "page_no": 4,
+        "block_index": 10,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "صدر برئاسة الجمهورية فى ١٦ جمادى الأولى سنة ١٤٣٨ هـ"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة التاسعة )",
+            "start": 4126,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 4278,
+        "end": 4312,
+        "section": "( المادة التاسعة )",
+        "page_no": 4,
+        "block_index": 11,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "( الموافق ١٣ فبراير سنة ٢٠١٧ م ) ."
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة التاسعة )",
+            "start": 4126,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 4314,
+        "end": 4331,
+        "section": "( المادة التاسعة )",
+        "page_no": 4,
+        "block_index": 12,
+        "page_metadata": {
+          "page_no": 4
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "عبد الفتاح السيسى"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "( المادة التاسعة )",
+            "start": 4126,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 61,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

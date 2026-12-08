@@ -1,0 +1,167 @@
+{
+  "document_id": "bfe4948113ac8ce84b41",
+  "chunk_id": "bfe4948113ac8ce84b41:00012123-00012409:dedb3d408d78",
+  "language": "ar",
+  "original_text": "مادة ٣٧– يعمل البنك مستشارًا ووكيلاً ماليًا عن الحكومة، ويقوم بأعمال مصرف الحكومة.\n\nومع عدم الإخلال بحكم المادة (٣٩) من هذا النظام يقوم البنك بمزاولة العمليات المصرفية العائدة لها وللأشخاص الاعتبارية العامة والتمويل الداخلي والخارجي مع البنوك وذلك وفقا للشروط التي يضعها مجلس الإدارة.\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/CBEStatuteArabic.json",
+    "char_start": 12123,
+    "char_end": 12409,
+    "page_numbers": [
+      10
+    ],
+    "section_hierarchy": [
+      {
+        "level": 0,
+        "title": "(الباب الرابع)",
+        "start": 12078,
+        "kind": "الباب"
+      },
+      {
+        "level": 3,
+        "title": "مادة ٣٧– يعمل البنك مستشارًا ووكيلاً ماليًا عن الحكومة، ويقوم بأعمال مصرف الحكومة.",
+        "start": 12123,
+        "kind": "مادة"
+      }
+    ],
+    "article_numbers": [
+      "مادة ٣٧– يعمل البنك مستشارًا ووكيلاً ماليًا عن الحكومة، ويقوم بأعمال مصرف الحكومة."
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 12123,
+        "end": 12205,
+        "section": "(الباب الرابع)\nعلاقة البنك المركزي بالحكومة",
+        "page_no": 10,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 10
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "مادة ٣٧– يعمل البنك مستشارًا ووكيلاً ماليًا عن الحكومة، ويقوم بأعمال مصرف الحكومة."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "(الباب الرابع)",
+            "start": 12078,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ٣٧– يعمل البنك مستشارًا ووكيلاً ماليًا عن الحكومة، ويقوم بأعمال مصرف الحكومة.",
+            "start": 12123,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 12207,
+        "end": 12407,
+        "section": "(الباب الرابع)\nعلاقة البنك المركزي بالحكومة",
+        "page_no": 10,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 10
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "ومع عدم الإخلال بحكم المادة (٣٩) من هذا النظام يقوم البنك بمزاولة العمليات المصرفية العائدة لها وللأشخاص الاعتبارية العامة والتمويل الداخلي والخارجي مع البنوك وذلك وفقا للشروط التي يضعها مجلس الإدارة."
+        },
+        "hierarchy": [
+          {
+            "level": 0,
+            "title": "(الباب الرابع)",
+            "start": 12078,
+            "kind": "الباب"
+          },
+          {
+            "level": 3,
+            "title": "مادة ٣٧– يعمل البنك مستشارًا ووكيلاً ماليًا عن الحكومة، ويقوم بأعمال مصرف الحكومة.",
+            "start": 12123,
+            "kind": "مادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 84,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "تقرر المادة السابعة والثلاثون من النظام الأساسي للبنك المركزي المصري الصادر سنة ٢٠٠٤ دوره كمستشار ووكيل مالي للحكومة ومصرف لها، ومزاولة العمليات المصرفية والتمويل وفق الشروط التي يضعها مجلس الإدارة.",
+  "contextualized_text": "تقرر المادة السابعة والثلاثون من النظام الأساسي للبنك المركزي المصري الصادر سنة ٢٠٠٤ دوره كمستشار ووكيل مالي للحكومة ومصرف لها، ومزاولة العمليات المصرفية والتمويل وفق الشروط التي يضعها مجلس الإدارة.\n\nمادة ٣٧– يعمل البنك مستشارًا ووكيلاً ماليًا عن الحكومة، ويقوم بأعمال مصرف الحكومة.\n\nومع عدم الإخلال بحكم المادة (٣٩) من هذا النظام يقوم البنك بمزاولة العمليات المصرفية العائدة لها وللأشخاص الاعتبارية العامة والتمويل الداخلي والخارجي مع البنوك وذلك وفقا للشروط التي يضعها مجلس الإدارة.\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "482189e290f9e234c23f4705ece50c06ddbfe27c4ed255fff1e36af8bb81f974",
+    "request_hash": "a0149326fe0ca2387a6782aeef958245759ab1318b122eeb2af6ed271b66458c",
+    "context_chars": 198,
+    "context_tokens_bge": 50,
+    "scope": {
+      "type": "chapter",
+      "char_start": 12078,
+      "char_end": 13039
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "input_dir": "../../data/extracted_json",
+  "include": [
+    "Circulars/*.json",
+    "Monetary Policy Inflation/Arabic/*.json",
+    "Monetary Policy Inflation/English/*.json"
+  ],
+  "tokenizer_dir": "C:/external/bge-m3-tokenizer",
+  "chunk_tokens": 512,
+  "overlap_tokens": 64,
+  "execution": "Codex in-session inference only",
+  "prompt_file": "contextual_codex_v1.txt",
+  "batch_chunks": 15
+}

@@ -1,0 +1,86 @@
+{
+  "document_id": "85011b1228aa872471d2",
+  "chunk_id": "85011b1228aa872471d2:00003898-00004362:c78c59558b71",
+  "language": "en",
+  "original_text": "risks, preserving the projected disinflation path. Looking ahead, the Committee will continue to evaluate its monetary stance in light of evolving economic conditions, the forecasted inflation trajectory, and the prevailing balance of risks. The MPC will remain vigilant toward risks and developments affecting the inflation outlook and stands ready to deploy all available policy tools to ensure price stability.\n\nMonetary Policy Sector\nmonetary.policy@cbe.org.eg",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "MPC decides to keep key policy rates unchanged",
+      "language": "en",
+      "source_org": "Central Bank of Egypt",
+      "doc_type": "Press Release",
+      "issue_date": "September 24, 2026"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "MPC decides to keep key policy rates unchanged",
+        "language": "en",
+        "source_org": "Central Bank of Egypt",
+        "doc_type": "Press Release",
+        "issue_date": "September 24, 2026"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Monetary Policy Committee/json/jsons/English/MPC Press Release - 24 September 2026.json",
+    "char_start": 3898,
+    "char_end": 4362,
+    "page_numbers": [
+      2
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 3711,
+        "end": 4311,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 2,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "In light of these dynamics, the MPC decided to keep the key policy rates unchanged, given that the current degree of policy restrictiveness serves as a buffer against the above-mentioned risks, preserving the projected disinflation path. Looking ahead, the Committee will continue to evaluate its monetary stance in light of evolving economic conditions, the forecasted inflation trajectory, and the prevailing balance of risks. The MPC will remain vigilant toward risks and developments affecting the inflation outlook and stands ready to deploy all available policy tools to ensure price stability."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 4313,
+        "end": 4362,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 2,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "footer",
+          "lang": "en",
+          "text": "Monetary Policy Sector\nmonetary.policy@cbe.org.eg"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 109,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

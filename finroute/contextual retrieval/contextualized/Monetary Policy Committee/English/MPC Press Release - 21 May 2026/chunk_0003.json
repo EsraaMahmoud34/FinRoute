@@ -1,0 +1,105 @@
+{
+  "document_id": "a6df1af1b58e17de03ab",
+  "chunk_id": "a6df1af1b58e17de03ab:00003835-00004572:1f30a74193f1",
+  "language": "en",
+  "original_text": "of the above, the MPC has decided to maintain key policy rates, with the decision partially predicated on the drivers of inflationary pressures and their realized dynamics in light of prevailing uncertainty. Considering an adequately positive real interest margin over the forecast horizon, this approach avails more room for assessing possible second-round effects from the current supply shock and its impact on underlying inflation. Moving forward, the Committee will calibrate its monetary stance in a manner conducive to bringing inflation toward the target level in H2 2027, guided by evolving economic conditions, forecasted inflation trajectory, and prevailing balance of risks.\n\nMonetary Policy Sector\nmonetary.policy@cbe.org.eg",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "MPC decides to keep key policy rates unchanged",
+      "language": "en",
+      "source_org": "Central Bank of Egypt",
+      "doc_type": "Press Release",
+      "issue_date": "May 21, 2026"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "MPC decides to keep key policy rates unchanged",
+        "language": "en",
+        "source_org": "Central Bank of Egypt",
+        "doc_type": "Press Release",
+        "issue_date": "May 21, 2026"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Monetary Policy Committee/json/jsons/English/MPC Press Release - 21 May 2026.json",
+    "char_start": 3835,
+    "char_end": 4572,
+    "page_numbers": [
+      2
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 3827,
+        "end": 4521,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 2,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "In view of the above, the MPC has decided to maintain key policy rates, with the decision partially predicated on the drivers of inflationary pressures and their realized dynamics in light of prevailing uncertainty. Considering an adequately positive real interest margin over the forecast horizon, this approach avails more room for assessing possible second-round effects from the current supply shock and its impact on underlying inflation. Moving forward, the Committee will calibrate its monetary stance in a manner conducive to bringing inflation toward the target level in H2 2027, guided by evolving economic conditions, forecasted inflation trajectory, and prevailing balance of risks."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 4523,
+        "end": 4572,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 2,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "Monetary Policy Sector\nmonetary.policy@cbe.org.eg"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 167,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "The concluding section of the CBE’s May 21, 2026 MPC press release explains the decision to keep policy rates unchanged. It emphasizes a positive real interest margin, monitoring second-round effects of supply shocks, and calibrating future decisions to support inflation’s convergence toward the target in the second half of 2027.",
+  "contextualized_text": "The concluding section of the CBE’s May 21, 2026 MPC press release explains the decision to keep policy rates unchanged. It emphasizes a positive real interest margin, monitoring second-round effects of supply shocks, and calibrating future decisions to support inflation’s convergence toward the target in the second half of 2027.\n\nof the above, the MPC has decided to maintain key policy rates, with the decision partially predicated on the drivers of inflationary pressures and their realized dynamics in light of prevailing uncertainty. Considering an adequately positive real interest margin over the forecast horizon, this approach avails more room for assessing possible second-round effects from the current supply shock and its impact on underlying inflation. Moving forward, the Committee will calibrate its monetary stance in a manner conducive to bringing inflation toward the target level in H2 2027, guided by evolving economic conditions, forecasted inflation trajectory, and prevailing balance of risks.\n\nMonetary Policy Sector\nmonetary.policy@cbe.org.eg",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "a05168accbc3d58a352c0d1c2243722dc2bcead6540d1a59de49abe63d7a7a05",
+    "request_hash": "83c02846b7dc5a2a41fcf838a1a36723a706144f6ec4c6af836b883ea2984d7f",
+    "context_chars": 331,
+    "context_tokens_bge": 77,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 4572
+    }
+  }
+}

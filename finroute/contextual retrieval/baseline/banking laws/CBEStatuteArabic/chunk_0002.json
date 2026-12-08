@@ -1,0 +1,130 @@
+{
+  "document_id": "bfe4948113ac8ce84b41",
+  "chunk_id": "bfe4948113ac8ce84b41:00000351-00000424:409b20eaf08d",
+  "language": "ar",
+  "original_text": "(المادة الأولى)\n\nيعمل بأحكام النظام الأساسي للبنك المركزي المصري المرفق\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/CBEStatuteArabic.json",
+    "char_start": 351,
+    "char_end": 424,
+    "page_numbers": [
+      1
+    ],
+    "section_hierarchy": [
+      {
+        "level": 3,
+        "title": "(المادة الأولى)",
+        "start": 351,
+        "kind": "المادة"
+      }
+    ],
+    "article_numbers": [
+      "(المادة الأولى)"
+    ],
+    "ingestion_blocks": [
+      {
+        "start": 351,
+        "end": 366,
+        "section": "(المادة الأولى)",
+        "page_no": 1,
+        "block_index": 7,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "(المادة الأولى)"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "(المادة الأولى)",
+            "start": 351,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      },
+      {
+        "start": 368,
+        "end": 422,
+        "section": "(المادة الأولى)",
+        "page_no": 1,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "يعمل بأحكام النظام الأساسي للبنك المركزي المصري المرفق"
+        },
+        "hierarchy": [
+          {
+            "level": 3,
+            "title": "(المادة الأولى)",
+            "start": 351,
+            "kind": "المادة"
+          }
+        ],
+        "structure_method": "marker_or_metadata"
+      }
+    ],
+    "token_count": 16,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  }
+}

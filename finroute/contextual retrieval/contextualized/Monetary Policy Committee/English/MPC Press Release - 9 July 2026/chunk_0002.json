@@ -1,0 +1,140 @@
+{
+  "document_id": "c3967d7d8f9a1653cb11",
+  "chunk_id": "c3967d7d8f9a1653cb11:00001929-00004136:cc248e3b9a91",
+  "language": "en",
+  "original_text": "convergence to that level is expected by H1 2027. Accordingly, the current output gap trajectory suggests that demand-driven inflationary pressures will remain limited in the short term.\n\nRegarding inflation outturns, annual headline inflation in June 2026 eased to 14.3 percent, with monthly headline inflation declining markedly to negative 0.4 percent. Meanwhile, annual core inflation edged up to 14.3 percent, largely reflecting an unfavorable base effect, despite monthly dynamics decelerating to 0.3 percent from the previous month. Both monthly headline and core readings are below their historical averages, reflecting the gradual dissipation of earlier seasonal shocks.\n\nTurning to the outlook, CBE projections indicate that annual headline inflation will accelerate through Q3 2026, albeit at a more moderate pace than projected at the May 2026 MPC meeting. This assessment is supported by favorable exchange-rate developments as well as a broad-based decline in inflationary pressures. These developments will help mitigate unfavorable base effects in Q3 2026, after which inflation is expected to gradually decline and reach single digits, aligning with the targeted level of 7 percent (± 2 p.p.) in H2 2027. The projected disinflation path will be sustained by an adequately tight monetary stance, which will keep medium-term inflation expectations anchored. Nevertheless, the inflation outlook remains subject to heightened risks, notably the resurgence of conflict, which could reverse recent improvements in risk sentiment and intensify uncertainty.\n\nIn view of the above, the MPC has decided to keep key policy rates unchanged to maintain an adequately positive real interest margin on average over the forecast horizon, supported by better-than-expected macroeconomic developments compared to the last MPC meeting. The Committee will continue to evaluate its monetary stance based on evolving economic conditions, drivers of inflationary pressures, the forecasted inflation trajectory, and the prevailing balance of risks. Looking ahead, the MPC remains firmly committed to price stability and will not hesitate to tighten policy further to ensure inflation returns to target in the near ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "MPC decides to keep key policy rates unchanged",
+      "language": "en",
+      "source_org": "Central Bank of Egypt",
+      "doc_type": "Press Release",
+      "issue_date": "July 9, 2026"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "MPC decides to keep key policy rates unchanged",
+        "language": "en",
+        "source_org": "Central Bank of Egypt",
+        "doc_type": "Press Release",
+        "issue_date": "July 9, 2026"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Monetary Policy Committee/json/jsons/English/MPC Press Release - 9 July 2026.json",
+    "char_start": 1929,
+    "char_end": 4136,
+    "page_numbers": [
+      1,
+      2
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 1573,
+        "end": 2115,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 1,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "Domestically, the nowcast for real GDP growth in Q2 2026 points to a mild deceleration, reflecting the adverse impact of the regional conflict on economic activity, following a moderation to 5.0 percent in Q1 2026. As such, the CBE projects that real GDP growth will average around 5.0 percent for FY 2025/26, with output remaining below potential, though convergence to that level is expected by H1 2027. Accordingly, the current output gap trajectory suggests that demand-driven inflationary pressures will remain limited in the short term."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2117,
+        "end": 2608,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 1,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "Regarding inflation outturns, annual headline inflation in June 2026 eased to 14.3 percent, with monthly headline inflation declining markedly to negative 0.4 percent. Meanwhile, annual core inflation edged up to 14.3 percent, largely reflecting an unfavorable base effect, despite monthly dynamics decelerating to 0.3 percent from the previous month. Both monthly headline and core readings are below their historical averages, reflecting the gradual dissipation of earlier seasonal shocks."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 2610,
+        "end": 3495,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 2,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "Turning to the outlook, CBE projections indicate that annual headline inflation will accelerate through Q3 2026, albeit at a more moderate pace than projected at the May 2026 MPC meeting. This assessment is supported by favorable exchange-rate developments as well as a broad-based decline in inflationary pressures. These developments will help mitigate unfavorable base effects in Q3 2026, after which inflation is expected to gradually decline and reach single digits, aligning with the targeted level of 7 percent (± 2 p.p.) in H2 2027. The projected disinflation path will be sustained by an adequately tight monetary stance, which will keep medium-term inflation expectations anchored. Nevertheless, the inflation outlook remains subject to heightened risks, notably the resurgence of conflict, which could reverse recent improvements in risk sentiment and intensify uncertainty."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 3497,
+        "end": 4141,
+        "section": "MPC decides to keep key policy rates unchanged",
+        "page_no": 2,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 2
+        },
+        "block": {
+          "type": "text",
+          "lang": "en",
+          "text": "In view of the above, the MPC has decided to keep key policy rates unchanged to maintain an adequately positive real interest margin on average over the forecast horizon, supported by better-than-expected macroeconomic developments compared to the last MPC meeting. The Committee will continue to evaluate its monetary stance based on evolving economic conditions, drivers of inflationary pressures, the forecasted inflation trajectory, and the prevailing balance of risks. Looking ahead, the MPC remains firmly committed to price stability and will not hesitate to tighten policy further to ensure inflation returns to target in the near term."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 511,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "This part of the CBE MPC’s July 9, 2026 press release examines June inflation, base effects and the projected inflation trajectory. It situates the unchanged-rate decision within the committee’s assessment of exchange-rate developments, fading earlier shocks and risks to the disinflation path.",
+  "contextualized_text": "This part of the CBE MPC’s July 9, 2026 press release examines June inflation, base effects and the projected inflation trajectory. It situates the unchanged-rate decision within the committee’s assessment of exchange-rate developments, fading earlier shocks and risks to the disinflation path.\n\nconvergence to that level is expected by H1 2027. Accordingly, the current output gap trajectory suggests that demand-driven inflationary pressures will remain limited in the short term.\n\nRegarding inflation outturns, annual headline inflation in June 2026 eased to 14.3 percent, with monthly headline inflation declining markedly to negative 0.4 percent. Meanwhile, annual core inflation edged up to 14.3 percent, largely reflecting an unfavorable base effect, despite monthly dynamics decelerating to 0.3 percent from the previous month. Both monthly headline and core readings are below their historical averages, reflecting the gradual dissipation of earlier seasonal shocks.\n\nTurning to the outlook, CBE projections indicate that annual headline inflation will accelerate through Q3 2026, albeit at a more moderate pace than projected at the May 2026 MPC meeting. This assessment is supported by favorable exchange-rate developments as well as a broad-based decline in inflationary pressures. These developments will help mitigate unfavorable base effects in Q3 2026, after which inflation is expected to gradually decline and reach single digits, aligning with the targeted level of 7 percent (± 2 p.p.) in H2 2027. The projected disinflation path will be sustained by an adequately tight monetary stance, which will keep medium-term inflation expectations anchored. Nevertheless, the inflation outlook remains subject to heightened risks, notably the resurgence of conflict, which could reverse recent improvements in risk sentiment and intensify uncertainty.\n\nIn view of the above, the MPC has decided to keep key policy rates unchanged to maintain an adequately positive real interest margin on average over the forecast horizon, supported by better-than-expected macroeconomic developments compared to the last MPC meeting. The Committee will continue to evaluate its monetary stance based on evolving economic conditions, drivers of inflationary pressures, the forecasted inflation trajectory, and the prevailing balance of risks. Looking ahead, the MPC remains firmly committed to price stability and will not hesitate to tighten policy further to ensure inflation returns to target in the near ",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "790347b5ca8784f5e732b2f0a1e27b52009a873347ae226ee5a8dd9c824c76b4",
+    "request_hash": "b854a4164f572bf154363d707c4df6f7d31b0458bb9070ff3f8a755e0b39d301",
+    "context_chars": 294,
+    "context_tokens_bge": 72,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 4192
+    }
+  }
+}

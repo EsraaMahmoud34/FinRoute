@@ -1,0 +1,211 @@
+{
+  "document_id": "bfe4948113ac8ce84b41",
+  "chunk_id": "bfe4948113ac8ce84b41:00000000-00000351:66d6599108d8",
+  "language": "ar",
+  "original_text": "قرار رئيس جمهورية مصر العربية\nرقم ٦٤ لسنة ٢٠٠٤\nبإصدار النظام الأساسي للبنك المركزي المصري\n\nرئيس الجمهورية\n\nبعد الإطلاع على الدستور:\n\nوعلى قانون البنك المركزي والجهاز المصرفي والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣.\n\nوعلى قرار رئيس جمهورية مصر العربية رقم ٥٩ لسنة ١٩٩٣ بإصدار النظام الأساسي للبنك المركزي المصري؛\n\nوبناء على ما ارتآه مجلس الدولة؛\n\nقرر\n\n",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+      "language": "ar"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "title": "قرار رئيس جمهورية مصر العربية رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري",
+        "language": "ar"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6
+      },
+      {
+        "page_no": 7
+      },
+      {
+        "page_no": 8
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10
+      },
+      {
+        "page_no": 11
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "banking laws/CBEStatuteArabic.json",
+    "char_start": 0,
+    "char_end": 351,
+    "page_numbers": [
+      1
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 0,
+        "end": 89,
+        "section": "قرار رئيس جمهورية مصر العربية\nرقم ٦٤ لسنة ٢٠٠٤\nبإصدار النظام الأساسي للبنك المركزي المصري",
+        "page_no": 1,
+        "block_index": 0,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "heading",
+          "lang": "ar",
+          "text": "قرار رئيس جمهورية مصر العربية\nرقم ٦٤ لسنة ٢٠٠٤\nبإصدار النظام الأساسي للبنك المركزي المصري"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 91,
+        "end": 105,
+        "section": "قرار رئيس جمهورية مصر العربية\nرقم ٦٤ لسنة ٢٠٠٤\nبإصدار النظام الأساسي للبنك المركزي المصري",
+        "page_no": 1,
+        "block_index": 1,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "رئيس الجمهورية"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 107,
+        "end": 131,
+        "section": "قرار رئيس جمهورية مصر العربية\nرقم ٦٤ لسنة ٢٠٠٤\nبإصدار النظام الأساسي للبنك المركزي المصري",
+        "page_no": 1,
+        "block_index": 2,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "بعد الإطلاع على الدستور:"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 133,
+        "end": 214,
+        "section": "قرار رئيس جمهورية مصر العربية\nرقم ٦٤ لسنة ٢٠٠٤\nبإصدار النظام الأساسي للبنك المركزي المصري",
+        "page_no": 1,
+        "block_index": 3,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "وعلى قانون البنك المركزي والجهاز المصرفي والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣."
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 216,
+        "end": 311,
+        "section": "قرار رئيس جمهورية مصر العربية\nرقم ٦٤ لسنة ٢٠٠٤\nبإصدار النظام الأساسي للبنك المركزي المصري",
+        "page_no": 1,
+        "block_index": 4,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "وعلى قرار رئيس جمهورية مصر العربية رقم ٥٩ لسنة ١٩٩٣ بإصدار النظام الأساسي للبنك المركزي المصري؛"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 313,
+        "end": 344,
+        "section": "قرار رئيس جمهورية مصر العربية\nرقم ٦٤ لسنة ٢٠٠٤\nبإصدار النظام الأساسي للبنك المركزي المصري",
+        "page_no": 1,
+        "block_index": 5,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "وبناء على ما ارتآه مجلس الدولة؛"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 346,
+        "end": 349,
+        "section": "قرار رئيس جمهورية مصر العربية\nرقم ٦٤ لسنة ٢٠٠٤\nبإصدار النظام الأساسي للبنك المركزي المصري",
+        "page_no": 1,
+        "block_index": 6,
+        "page_metadata": {
+          "page_no": 1
+        },
+        "block": {
+          "type": "text",
+          "lang": "ar",
+          "text": "قرر"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 93,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "يعرض المقطع مقدمة القرار الجمهوري رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري، ومستنداته التشريعية السابقة. ويمهد للأحكام المنظمة لشخصية البنك وأهدافه وإدارته ونظامه المالي وتقاريره في النظام الأساسي المرفق.",
+  "contextualized_text": "يعرض المقطع مقدمة القرار الجمهوري رقم ٦٤ لسنة ٢٠٠٤ بإصدار النظام الأساسي للبنك المركزي المصري، ومستنداته التشريعية السابقة. ويمهد للأحكام المنظمة لشخصية البنك وأهدافه وإدارته ونظامه المالي وتقاريره في النظام الأساسي المرفق.\n\nقرار رئيس جمهورية مصر العربية\nرقم ٦٤ لسنة ٢٠٠٤\nبإصدار النظام الأساسي للبنك المركزي المصري\n\nرئيس الجمهورية\n\nبعد الإطلاع على الدستور:\n\nوعلى قانون البنك المركزي والجهاز المصرفي والنقد الصادر بالقانون رقم ٨٨ لسنة ٢٠٠٣.\n\nوعلى قرار رئيس جمهورية مصر العربية رقم ٥٩ لسنة ١٩٩٣ بإصدار النظام الأساسي للبنك المركزي المصري؛\n\nوبناء على ما ارتآه مجلس الدولة؛\n\nقرر\n\n",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "4b50e379192023a018da74ce46da5decdfb79e51f035c5b70d3602bb6c4f87e3",
+    "request_hash": "cde56a772e01442732f9d7e186083cb087aefb415d59fa831193411bb682ab68",
+    "context_chars": 223,
+    "context_tokens_bge": 64,
+    "scope": {
+      "type": "full_document",
+      "char_start": 0,
+      "char_end": 14524
+    }
+  }
+}

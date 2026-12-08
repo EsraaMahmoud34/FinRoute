@@ -1,0 +1,613 @@
+{
+  "document_id": "test_01",
+  "chunk_id": "test_01:00017030-00018529:4eec90bafa2b",
+  "language": "ar",
+  "original_text": "رئيسية تراجع أسعار الخضروات الطازجة بنسبة 8,7غ» وكذا تراجع أسعار د ذو 4ه 5ه 2 أي بو ده د 3\n\nالفواكه الطازجة بنسبة ١7, /زء وذلك خلافا لأنماطهما الموسمية المعتادة. 1 5 370 53 1 م 1 3 3\n\n> تراجعت أسعار السلع الغذائية الأساسية إلى سالب ١,١ ن» لتسهم بنحو سالب ل كاه اخ ات\n\n٠, نقطة مئوية في المعدل الشهري للتضخم العام. وجاء هذا الانخفاض مخارى المصدر: البنك المركزي المصري.\n\nللنمط الموسمي المعتاد» وذلك إثر تراجع أسعار الدواجن (إلى سالب )7,53\n\nوالأسماك والمأكولات البحرية (إلى سالب »)\"٠9, في حين ارتفعت أسعار بيض\n\nالمائدة بنسبة 6,١ كز.\n\nوسجل المعدل الشهري لتضخم السلع غير الغذائية /ار69. في أغسطس 25١77\n\nليسهم بنحو ١15, نقطة مئوية في المعدل الشهري للتضخم العام» وهو ما يعكس\n\nالتطورات التالية:\n\n> سجل تضخم مجموعة السلع والخدمات المحددة أسعارها إداريا ١,١ /زء ليسهم شكل - المساهمة النسبية في المعدل الشهري للتضخم الأساسي\n\nبمقدار ١77, نقطة مئوية في المعدل الشهري للتضخم العام» وذلك إثر تحريك < (نقطة مئوية)\n\nأسعار الكهرباء (باستثناء الشريحة الأولى) بنسبة 7,9 /زء والذي أسهم بمقدار ١, ١9 002\n\nنقطة مئوية في المعدل الشهري للتضخم العام» بينما أسهمت فيه الزيادات مجموعة السلع ا 5\n\nالطفيفة في أسعار منتجات التبغ بمقدار ٠,١7 نقطة مئوية. السلع الغذائية الأساسية ها :\n\n> ارتفع تضخم مجموعة الخدمات بنسبة ٠05, /زء» ليسهم بمقدار1 ٠,١ نقطة مئوية\n\nفي المعدل الشهري للتضخم العام. ويعكس ذلك بشكل رئيسي الزيادة في الإيجارات 0\n\nوارتفاع الإنفاق على المطاعم والمقاهي. 0\n\n> زاد تضخم مجموعة السلع الاستهلاكية بشكل طفيف بمقدار 1,١/ز» ليسهم |\n\nبمقدار ,./ ٠ نقطة مئوية في المعدل الشهري للتضخم العام. وجاء هذا الارتفاع 00 1 5 1 3 3 3 ",
+  "metadata": {
+    "schema_version": "4.2",
+    "document": {
+      "language": "unknown",
+      "doc_id": "test_01",
+      "title": "test_01",
+      "category": "Circulars"
+    },
+    "ingestion_metadata": {
+      "schema_version": "4.2",
+      "document": {
+        "language": "unknown",
+        "doc_id": "test_01",
+        "title": "test_01",
+        "category": "Circulars"
+      }
+    },
+    "ingestion_pages": [
+      {
+        "page_no": 1
+      },
+      {
+        "page_no": 2
+      },
+      {
+        "page_no": 3
+      },
+      {
+        "page_no": 4
+      },
+      {
+        "page_no": 5
+      },
+      {
+        "page_no": 6,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0006_page.png"
+      },
+      {
+        "page_no": 7,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+      },
+      {
+        "page_no": 8,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0008_page.png"
+      },
+      {
+        "page_no": 9
+      },
+      {
+        "page_no": 10,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0010_page.png"
+      },
+      {
+        "page_no": 11,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0011_page.png"
+      },
+      {
+        "page_no": 12,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0012_page.png"
+      },
+      {
+        "page_no": 13,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0013_page.png"
+      },
+      {
+        "page_no": 14,
+        "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0014_page.png"
+      }
+    ],
+    "non_text_blocks": [],
+    "source": "Circulars/test_01.json",
+    "char_start": 17030,
+    "char_end": 18529,
+    "page_numbers": [
+      7
+    ],
+    "section_hierarchy": [],
+    "article_numbers": [],
+    "ingestion_blocks": [
+      {
+        "start": 17024,
+        "end": 17120,
+        "section": "",
+        "page_no": 7,
+        "block_index": 8,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بصورة رئيسية تراجع أسعار الخضروات الطازجة بنسبة 8,7غ» وكذا تراجع أسعار د ذو 4ه 5ه 2 أي بو ده د 3",
+          "bbox": [
+            2,
+            13,
+            50,
+            13
+          ],
+          "block_id": "p0007_b009"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17122,
+        "end": 17212,
+        "section": "",
+        "page_no": 7,
+        "block_index": 9,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الفواكه الطازجة بنسبة ١7, /زء وذلك خلافا لأنماطهما الموسمية المعتادة. 1 5 370 53 1 م 1 3 3",
+          "bbox": [
+            2,
+            14,
+            46,
+            14
+          ],
+          "block_id": "p0007_b010"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17214,
+        "end": 17296,
+        "section": "",
+        "page_no": 7,
+        "block_index": 10,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> تراجعت أسعار السلع الغذائية الأساسية إلى سالب ١,١ ن» لتسهم بنحو سالب ل كاه اخ ات",
+          "bbox": [
+            2,
+            15,
+            46,
+            16
+          ],
+          "block_id": "p0007_b011"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17298,
+        "end": 17396,
+        "section": "",
+        "page_no": 7,
+        "block_index": 11,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "٠, نقطة مئوية في المعدل الشهري للتضخم العام. وجاء هذا الانخفاض مخارى المصدر: البنك المركزي المصري.",
+          "bbox": [
+            2,
+            16,
+            53,
+            17
+          ],
+          "block_id": "p0007_b012"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17398,
+        "end": 17465,
+        "section": "",
+        "page_no": 7,
+        "block_index": 12,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "للنمط الموسمي المعتاد» وذلك إثر تراجع أسعار الدواجن (إلى سالب )7,53",
+          "bbox": [
+            2,
+            17,
+            36,
+            18
+          ],
+          "block_id": "p0007_b013"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17467,
+        "end": 17535,
+        "section": "",
+        "page_no": 7,
+        "block_index": 13,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "والأسماك والمأكولات البحرية (إلى سالب »)\"٠9, في حين ارتفعت أسعار بيض",
+          "bbox": [
+            2,
+            18,
+            39,
+            19
+          ],
+          "block_id": "p0007_b014"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17537,
+        "end": 17558,
+        "section": "",
+        "page_no": 7,
+        "block_index": 14,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "المائدة بنسبة 6,١ كز.",
+          "bbox": [
+            2,
+            19,
+            13,
+            20
+          ],
+          "block_id": "p0007_b015"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17560,
+        "end": 17625,
+        "section": "",
+        "page_no": 7,
+        "block_index": 15,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وسجل المعدل الشهري لتضخم السلع غير الغذائية /ار69. في أغسطس 25١77",
+          "bbox": [
+            2,
+            20,
+            38,
+            21
+          ],
+          "block_id": "p0007_b016"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17627,
+        "end": 17696,
+        "section": "",
+        "page_no": 7,
+        "block_index": 16,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "ليسهم بنحو ١15, نقطة مئوية في المعدل الشهري للتضخم العام» وهو ما يعكس",
+          "bbox": [
+            2,
+            22,
+            40,
+            23
+          ],
+          "block_id": "p0007_b017"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17698,
+        "end": 17715,
+        "section": "",
+        "page_no": 7,
+        "block_index": 17,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "التطورات التالية:",
+          "bbox": [
+            2,
+            24,
+            11,
+            24
+          ],
+          "block_id": "p0007_b018"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17717,
+        "end": 17841,
+        "section": "",
+        "page_no": 7,
+        "block_index": 18,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> سجل تضخم مجموعة السلع والخدمات المحددة أسعارها إداريا ١,١ /زء ليسهم شكل - المساهمة النسبية في المعدل الشهري للتضخم الأساسي",
+          "bbox": [
+            2,
+            25,
+            68,
+            26
+          ],
+          "block_id": "p0007_b019"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17843,
+        "end": 17926,
+        "section": "",
+        "page_no": 7,
+        "block_index": 19,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بمقدار ١77, نقطة مئوية في المعدل الشهري للتضخم العام» وذلك إثر تحريك < (نقطة مئوية)",
+          "bbox": [
+            2,
+            26,
+            47,
+            27
+          ],
+          "block_id": "p0007_b020"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 17928,
+        "end": 18010,
+        "section": "",
+        "page_no": 7,
+        "block_index": 20,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "أسعار الكهرباء (باستثناء الشريحة الأولى) بنسبة 7,9 /زء والذي أسهم بمقدار ١, ١9 002",
+          "bbox": [
+            2,
+            27,
+            44,
+            28
+          ],
+          "block_id": "p0007_b021"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 18012,
+        "end": 18095,
+        "section": "",
+        "page_no": 7,
+        "block_index": 21,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "نقطة مئوية في المعدل الشهري للتضخم العام» بينما أسهمت فيه الزيادات مجموعة السلع ا 5",
+          "bbox": [
+            2,
+            28,
+            47,
+            29
+          ],
+          "block_id": "p0007_b022"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 18097,
+        "end": 18179,
+        "section": "",
+        "page_no": 7,
+        "block_index": 22,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "الطفيفة في أسعار منتجات التبغ بمقدار ٠,١7 نقطة مئوية. السلع الغذائية الأساسية ها :",
+          "bbox": [
+            2,
+            29,
+            46,
+            30
+          ],
+          "block_id": "p0007_b023"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 18181,
+        "end": 18253,
+        "section": "",
+        "page_no": 7,
+        "block_index": 23,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> ارتفع تضخم مجموعة الخدمات بنسبة ٠05, /زء» ليسهم بمقدار1 ٠,١ نقطة مئوية",
+          "bbox": [
+            2,
+            30,
+            41,
+            31
+          ],
+          "block_id": "p0007_b024"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 18255,
+        "end": 18329,
+        "section": "",
+        "page_no": 7,
+        "block_index": 24,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "في المعدل الشهري للتضخم العام. ويعكس ذلك بشكل رئيسي الزيادة في الإيجارات 0",
+          "bbox": [
+            2,
+            31,
+            43,
+            32
+          ],
+          "block_id": "p0007_b025"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 18331,
+        "end": 18370,
+        "section": "",
+        "page_no": 7,
+        "block_index": 25,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "وارتفاع الإنفاق على المطاعم والمقاهي. 0",
+          "bbox": [
+            2,
+            32,
+            22,
+            33
+          ],
+          "block_id": "p0007_b026"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 18372,
+        "end": 18439,
+        "section": "",
+        "page_no": 7,
+        "block_index": 26,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "> زاد تضخم مجموعة السلع الاستهلاكية بشكل طفيف بمقدار 1,١/ز» ليسهم |",
+          "bbox": [
+            2,
+            34,
+            39,
+            35
+          ],
+          "block_id": "p0007_b027"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      },
+      {
+        "start": 18441,
+        "end": 18542,
+        "section": "",
+        "page_no": 7,
+        "block_index": 27,
+        "page_metadata": {
+          "page_no": 7,
+          "image_path": "E:\\GP documents\\the document ingestion module(lastttt)\\data\\extracted_json\\Circulars\\test_01_images\\p0007_page.png"
+        },
+        "block": {
+          "type": "text",
+          "lang": "unknown",
+          "text": "بمقدار ,./ ٠ نقطة مئوية في المعدل الشهري للتضخم العام. وجاء هذا الارتفاع 00 1 5 1 3 3 3 1 5 1 3 3 3 1",
+          "bbox": [
+            2,
+            35,
+            51,
+            36
+          ],
+          "block_id": "p0007_b028"
+        },
+        "hierarchy": [],
+        "structure_method": "paragraph_fallback"
+      }
+    ],
+    "token_count": 512,
+    "chunking": {
+      "method": "structure_aware_recursive",
+      "target_chunk_size": 512,
+      "target_overlap": 64,
+      "tokenizer": "bge-m3-sentencepiece-local"
+    }
+  },
+  "generated_context": "يتناول هذا الجزء من وثيقة تطورات التضخم مساهمات الغذاء والسلع والخدمات غير الغذائية في التضخم الشهري، مع أمثلة من الخضروات والفواكه والدواجن والكهرباء والتبغ والإيجارات والمطاعم. بعض الأرقام والرسوم مشوشة في المصدر المستخرج، فلا يعتمد السياق نسبها غير الواضحة.",
+  "contextualized_text": "يتناول هذا الجزء من وثيقة تطورات التضخم مساهمات الغذاء والسلع والخدمات غير الغذائية في التضخم الشهري، مع أمثلة من الخضروات والفواكه والدواجن والكهرباء والتبغ والإيجارات والمطاعم. بعض الأرقام والرسوم مشوشة في المصدر المستخرج، فلا يعتمد السياق نسبها غير الواضحة.\n\nرئيسية تراجع أسعار الخضروات الطازجة بنسبة 8,7غ» وكذا تراجع أسعار د ذو 4ه 5ه 2 أي بو ده د 3\n\nالفواكه الطازجة بنسبة ١7, /زء وذلك خلافا لأنماطهما الموسمية المعتادة. 1 5 370 53 1 م 1 3 3\n\n> تراجعت أسعار السلع الغذائية الأساسية إلى سالب ١,١ ن» لتسهم بنحو سالب ل كاه اخ ات\n\n٠, نقطة مئوية في المعدل الشهري للتضخم العام. وجاء هذا الانخفاض مخارى المصدر: البنك المركزي المصري.\n\nللنمط الموسمي المعتاد» وذلك إثر تراجع أسعار الدواجن (إلى سالب )7,53\n\nوالأسماك والمأكولات البحرية (إلى سالب »)\"٠9, في حين ارتفعت أسعار بيض\n\nالمائدة بنسبة 6,١ كز.\n\nوسجل المعدل الشهري لتضخم السلع غير الغذائية /ار69. في أغسطس 25١77\n\nليسهم بنحو ١15, نقطة مئوية في المعدل الشهري للتضخم العام» وهو ما يعكس\n\nالتطورات التالية:\n\n> سجل تضخم مجموعة السلع والخدمات المحددة أسعارها إداريا ١,١ /زء ليسهم شكل - المساهمة النسبية في المعدل الشهري للتضخم الأساسي\n\nبمقدار ١77, نقطة مئوية في المعدل الشهري للتضخم العام» وذلك إثر تحريك < (نقطة مئوية)\n\nأسعار الكهرباء (باستثناء الشريحة الأولى) بنسبة 7,9 /زء والذي أسهم بمقدار ١, ١9 002\n\nنقطة مئوية في المعدل الشهري للتضخم العام» بينما أسهمت فيه الزيادات مجموعة السلع ا 5\n\nالطفيفة في أسعار منتجات التبغ بمقدار ٠,١7 نقطة مئوية. السلع الغذائية الأساسية ها :\n\n> ارتفع تضخم مجموعة الخدمات بنسبة ٠05, /زء» ليسهم بمقدار1 ٠,١ نقطة مئوية\n\nفي المعدل الشهري للتضخم العام. ويعكس ذلك بشكل رئيسي الزيادة في الإيجارات 0\n\nوارتفاع الإنفاق على المطاعم والمقاهي. 0\n\n> زاد تضخم مجموعة السلع الاستهلاكية بشكل طفيف بمقدار 1,١/ز» ليسهم |\n\nبمقدار ,./ ٠ نقطة مئوية في المعدل الشهري للتضخم العام. وجاء هذا الارتفاع 00 1 5 1 3 3 3 ",
+  "contextualization": {
+    "method": "anthropic_contextual_retrieval_adapted",
+    "execution": "Codex in-session inference",
+    "external_api_used": false,
+    "model": "current Codex session model; precise identifier not exposed",
+    "prompt_version": "codex-v1",
+    "prompt_sha256": "6a52b93081a0a2b764c1b3c5b16701e8472f72c392034fa3c1013453e93c5a3a",
+    "scope_id": "0256cf1035ddda42412511fad2eca124698e42738692be125be2d4972a15f58e",
+    "request_hash": "52f597d4b022fb290eb585f450c2c93e4da5915048703aabc35f4725c919cddd",
+    "context_chars": 260,
+    "context_tokens_bge": 79,
+    "scope": {
+      "type": "window_fallback",
+      "char_start": 14716,
+      "char_end": 20931
+    }
+  }
+}
