@@ -9,8 +9,9 @@ SRC = Path(__file__).resolve().parents[2]
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 
-from finroute.embeddings.embeddings import Embedder, EmbeddingResult
-from finroute.embeddings.vector_store import chunk_payload, point_id
+from finroute.core.registry import get
+from finroute.core.schemas import BaseEmbedder, ChunkRecord, RetrievedItem
+from finroute.embeddings import BGEM3Embedder, Embedder, EmbeddingResult, chunk_payload, point_id
 
 
 class FakeEmbedder(Embedder):
@@ -90,6 +91,68 @@ class ChunkEmbeddingTests(unittest.TestCase):
         self.assertEqual(results, [{"score": 0.91, "payload": Point.payload}])
         self.assertEqual(store.client.kwargs["limit"], 3)
         self.assertFalse(store.client.kwargs["with_vectors"])
+
+    def test_chunk_record_model_is_accepted_and_payload_includes_page_ids(self):
+        chunk_model = ChunkRecord(**record())
+        embedding = FakeEmbedder().embed_chunk_records([chunk_model])[0]
+        payload = chunk_payload(embedding)
+
+        self.assertEqual(embedding.chunk_id, chunk_model.chunk_id)
+        self.assertEqual(payload["page_ids"], ["banking laws/example/page_1.pdf"])
+
+    def test_bge_m3_registered_and_satisfies_base_embedder(self):
+        self.assertIs(get("embedder", "bge_m3"), BGEM3Embedder)
+        adapter = BGEM3Embedder.__new__(BGEM3Embedder)
+        adapter.embedder = FakeEmbedder()
+        self.assertIsInstance(adapter, BaseEmbedder)
+        self.assertEqual(adapter.encode(["hello", "world"]), [[0.0, 1.0], [1.0, 1.0]])
+
+    def test_search_items_returns_canonical_retrieved_items(self):
+        class Point:
+            score = 0.88
+            payload = {
+                "chunk_id": "document:chunk",
+                "document_id": "document",
+                "source": "Circulars/test_01.json",
+                "page_numbers": [3],
+                "original_text": "النص الأصلي",
+                "metadata": {"source": "Circulars/test_01.json", "page_numbers": [3]},
+            }
+
+        class Client:
+            def query_points(self, **kwargs):
+                return type("Response", (), {"points": [Point()]})()
+
+        from finroute.embeddings.vector_store import QdrantChunkStore
+
+        store = QdrantChunkStore.__new__(QdrantChunkStore)
+        store.collection = "finroute_chunks"
+        store.client = Client()
+        items = store.search_items([0.1, 0.2], limit=2)
+
+        self.assertEqual(len(items), 1)
+        self.assertIsInstance(items[0], RetrievedItem)
+        self.assertEqual(items[0].page_ids, ["Circulars/test_01/page_3.pdf"])
+        self.assertEqual(items[0].original_text, "النص الأصلي")
+
+    def test_cpu_device_disables_fp16(self):
+        from finroute.embeddings import embeddings as emb_mod
+
+        captured: dict = {}
+
+        class DummyFlagModel:
+            def __init__(self, model_name, use_fp16=True, device=None):
+                captured["use_fp16"] = use_fp16
+                captured["device"] = device
+
+        original = emb_mod.BGEM3FlagModel
+        emb_mod.BGEM3FlagModel = DummyFlagModel
+        try:
+            Embedder(use_fp16=True, device="cpu")
+        finally:
+            emb_mod.BGEM3FlagModel = original
+
+        self.assertEqual(captured, {"use_fp16": False, "device": "cpu"})
 
 
 if __name__ == "__main__":

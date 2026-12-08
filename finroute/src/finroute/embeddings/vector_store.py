@@ -11,6 +11,7 @@ import uuid
 from collections.abc import Iterable
 from typing import Any
 
+from finroute.core.schemas import RetrievedItem, make_page_id
 from finroute.embeddings.embeddings import ChunkEmbedding
 
 
@@ -26,20 +27,53 @@ def chunk_payload(chunk: ChunkEmbedding) -> dict[str, Any]:
     """Create the retrieval payload while retaining source identity and text."""
     metadata = chunk.metadata
     document = metadata.get("document", {}) if isinstance(metadata.get("document"), dict) else {}
+    source = metadata.get("source")
+    page_numbers = metadata.get("page_numbers") or []
+    page_ids = (
+        [make_page_id(str(source), int(page_no)) for page_no in page_numbers]
+        if source
+        else []
+    )
     return {
         "chunk_id": chunk.chunk_id,
         "document_id": chunk.document_id,
         "language": chunk.language,
         "text": chunk.text,
         "original_text": chunk.original_text,
-        "source": metadata.get("source"),
+        "source": source,
         "title": document.get("title"),
-        "page_numbers": metadata.get("page_numbers", []),
+        "page_numbers": page_numbers,
+        "page_ids": page_ids,
         "char_start": metadata.get("char_start"),
         "char_end": metadata.get("char_end"),
         "section_hierarchy": metadata.get("section_hierarchy", []),
         "metadata": metadata,
     }
+
+
+def to_retrieved_item(hit: dict[str, Any]) -> RetrievedItem:
+    """Convert a Qdrant search hit dict into a canonical ``RetrievedItem``."""
+    payload = hit.get("payload") or {}
+    source = str(payload.get("source") or "")
+    page_numbers = [int(p) for p in (payload.get("page_numbers") or [])]
+    raw_page_ids = payload.get("page_ids")
+    if isinstance(raw_page_ids, list) and raw_page_ids:
+        page_ids = [str(pid) for pid in raw_page_ids]
+    elif source:
+        page_ids = [make_page_id(source, page_no) for page_no in page_numbers]
+    else:
+        page_ids = []
+
+    return RetrievedItem(
+        chunk_id=str(payload.get("chunk_id") or ""),
+        document_id=str(payload.get("document_id") or ""),
+        score=float(hit.get("score", 0.0)),
+        source=source,
+        page_numbers=page_numbers,
+        page_ids=page_ids,
+        original_text=str(payload.get("original_text") or ""),
+        metadata=dict(payload.get("metadata") or {}),
+    )
 
 
 class QdrantChunkStore:
@@ -123,3 +157,7 @@ class QdrantChunkStore:
             {"score": float(point.score), "payload": dict(point.payload or {})}
             for point in response.points
         ]
+
+    def search_items(self, dense_vector: list[float], *, limit: int = 5) -> list[RetrievedItem]:
+        """Return nearest chunks as canonical ``RetrievedItem`` records."""
+        return [to_retrieved_item(hit) for hit in self.search(dense_vector, limit=limit)]
