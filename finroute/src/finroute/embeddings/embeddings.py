@@ -27,8 +27,6 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Optional
 
-from FlagEmbedding import BGEM3FlagModel
-
 logger = logging.getLogger(__name__)
 
 # ─── Configuration ───────────────────────────────────────────────────
@@ -107,6 +105,8 @@ class Embedder:
             return_colbert:  Include ColBERT token-level vectors (heavier).
         """
         logger.info("Loading %s …", model_name)
+        from FlagEmbedding import BGEM3FlagModel
+
         self.model = BGEM3FlagModel(
             model_name,
             use_fp16=use_fp16,

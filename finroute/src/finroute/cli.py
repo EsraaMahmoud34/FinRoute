@@ -18,6 +18,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("chunk", help="Run master chunking pipeline (forwards extra flags)")
     sub.add_parser("index", help="Embed and index chunks into Qdrant (forwards extra flags)")
     sub.add_parser("search", help="Search indexed chunks in Qdrant (forwards extra flags)")
+    sub.add_parser("eval", help="Evaluate & compare retrievers and export Excel (forwards extra flags)")
     sub.add_parser("plugins", help="List registered prototype components")
 
     args, remaining = parser.parse_known_args(argv)
@@ -49,7 +50,13 @@ def main(argv: list[str] | None = None) -> int:
         sys.argv = ["finroute-search", *remaining]
         search_main()
         return 0
+    if args.command == "eval":
+        from finroute.evaluation.compare_retrievers import main as eval_ret_main
+
+        return eval_ret_main(remaining)
     if args.command == "plugins":
+        import finroute.retrieval  # noqa: F401
+
         print(json.dumps(list_registered(), indent=2))
         return 0
     return 0

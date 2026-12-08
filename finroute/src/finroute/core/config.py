@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import hashlib
+import json
 from pathlib import Path
 from typing import Any
 
@@ -20,9 +22,44 @@ def _load_yaml(path: Path) -> dict[str, Any]:
     return data if isinstance(data, dict) else {}
 
 
+def _deep_merge(base: dict[str, Any], override: dict[str, Any]) -> dict[str, Any]:
+    merged: dict[str, Any] = dict(base)
+    for key, value in override.items():
+        if isinstance(value, dict) and isinstance(merged.get(key), dict):
+            merged[key] = _deep_merge(merged[key], value)
+        else:
+            merged[key] = value
+    return merged
+
+
+def load_config(
+    config_path: str | Path | None = None,
+    overrides: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    """Load ``configs/base.yaml`` merged with an optional YAML preset and overrides."""
+    cfg = _load_yaml(DEFAULT_CONFIG_PATH)
+    if config_path is not None:
+        resolved = Path(config_path)
+        if not resolved.is_absolute():
+            resolved = PROJECT_ROOT / resolved
+        if not resolved.is_file():
+            raise FileNotFoundError(f"Config file not found: {resolved}")
+        cfg = _deep_merge(cfg, _load_yaml(resolved))
+    if overrides:
+        cfg = _deep_merge(cfg, overrides)
+    return cfg
+
+
+def config_hash(cfg: dict[str, Any], *, length: int = 12) -> str:
+    """Return a deterministic short SHA-256 hex digest for a resolved config."""
+    canonical = json.dumps(cfg, sort_keys=True, ensure_ascii=False, default=str)
+    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()[:length]
+
+
 _CFG = _load_yaml(DEFAULT_CONFIG_PATH)
 _PATHS = _CFG.get("paths", {})
 _ING = _CFG.get("ingestion", {})
+_QDRANT = _CFG.get("qdrant", {})
 
 DATA_ROOT = PROJECT_ROOT / _PATHS.get("data_root", "data")
 DOCUMENTS_DIR = PROJECT_ROOT / _PATHS.get("documents_dir", "data/documents")
@@ -52,3 +89,7 @@ FIX_SPLIT_NUMBERS: bool = bool(_ING.get("fix_split_numbers", True))
 FIX_ARABIC_TABLES: bool = bool(_ING.get("fix_arabic_tables", True))
 VLM_DEVICE: str = str(_ING.get("vlm_device", "auto"))
 VLM_MAX_NEW_TOKENS: int = int(_ING.get("vlm_max_new_tokens", 1024))
+
+QDRANT_URL: str = str(_QDRANT.get("url", "http://localhost:6333"))
+QDRANT_COLLECTION: str = str(_QDRANT.get("collection", "finroute_chunks"))
+QDRANT_TIMEOUT_SECONDS: float = float(_QDRANT.get("timeout_seconds", 120.0))
