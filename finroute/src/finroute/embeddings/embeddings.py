@@ -9,13 +9,13 @@ BGE-M3 natively supports Arabic + English and produces:
   • ColBERT embeddings (token-level)  — for late interaction reranking
 
 Usage:
-    from embeddings import Embedder
+    from finroute.embeddings.embeddings import Embedder
 
     emb = Embedder()                       # loads model once
     results = emb.encode(["النص هنا"])     # list of strings → EmbeddingResult list
 
 The module can also consume the stable JSONL chunk contract produced by
-``src.master`` / ``src.chunking``.  Use that path for retrieval indexing:
+``finroute.chunking``.  Use that path for retrieval indexing:
 chunk IDs, source text, and chunk metadata are retained unchanged.
 """
 
@@ -23,9 +23,12 @@ from __future__ import annotations
 
 import json
 import logging
+from collections.abc import Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Optional
+
+from FlagEmbedding import BGEM3FlagModel
 
 logger = logging.getLogger(__name__)
 
@@ -105,11 +108,9 @@ class Embedder:
             return_colbert:  Include ColBERT token-level vectors (heavier).
         """
         logger.info("Loading %s …", model_name)
-        from FlagEmbedding import BGEM3FlagModel
-
         self.model = BGEM3FlagModel(
             model_name,
-            use_fp16=use_fp16,
+            use_fp16=effective_fp16,
             device=device,
         )
         self.batch_size = batch_size
@@ -168,7 +169,7 @@ class Embedder:
 
     def embed_chunk_records(
         self,
-        records: list[dict],
+        records: Sequence[dict[str, Any] | ChunkRecord],
         *,
         text_field: str = "contextualized_text",
     ) -> list[ChunkEmbedding]:
@@ -182,9 +183,12 @@ class Embedder:
         if not records:
             return []
 
-        validated: list[tuple[dict, str]] = []
+        validated: list[tuple[dict[str, Any], str]] = []
         seen_ids: set[str] = set()
-        for row_number, record in enumerate(records, 1):
+        for row_number, raw in enumerate(records, 1):
+            record = raw.model_dump() if isinstance(raw, ChunkRecord) else raw
+            if not isinstance(record, dict):
+                raise ValueError(f"Chunk record {row_number}: must be a dict or ChunkRecord")
             for field_name in ("document_id", "chunk_id", "language", "original_text", "metadata"):
                 if field_name not in record:
                     raise ValueError(f"Chunk record {row_number}: missing {field_name}")
@@ -302,7 +306,22 @@ class Embedder:
         return block_embeddings
 
 
-# ─── Helpers ─────────────────────────────────────────────────────────
+
+@register("embedder", "bge_m3")
+class BGEM3Embedder:
+    """Protocol-compliant dense embedder registered under ``('embedder', 'bge_m3')``."""
+
+    def __init__(self, **kwargs: Any) -> None:
+        kwargs.setdefault("return_sparse", False)
+        kwargs.setdefault("return_colbert", False)
+        self.embedder = Embedder(**kwargs)
+
+    def encode(self, texts: list[str]) -> list[list[float]]:
+        """Encode texts into 1024-d dense vectors matching ``BaseEmbedder``."""
+        return [result.dense for result in self.embedder.encode(texts)]
+
+
+
 
 def _extract_block_text(block: dict) -> str:
     """Pull the best plain-text representation from a FinRoute block."""

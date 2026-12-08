@@ -1,29 +1,32 @@
 """
 Quick demo / smoke test for the embeddings module.
 
-Run:
-    python embed_demo.py
+Run (from the finroute/ directory):
+    python -m finroute.embeddings.embed_demo
 
 What it does:
   1. Loads BGE-M3 (first run downloads ~2 GB).
-  2. Embeds every FinRoute JSON in  output/ .
+  2. Embeds every FinRoute JSON in  data/extracted_json/ .
   3. Runs a sample Arabic query and finds the most similar blocks.
-  4. Saves all embeddings to  embeddings_output/  as JSON.
+  4. Saves all embeddings to  runs/embeddings_output/  as JSON.
 """
 
 import json
+import sys
 import time
 from pathlib import Path
 
 import numpy as np
 
-from finroute.embeddings.embeddings import Embedder, BlockEmbedding
+SRC = Path(__file__).resolve().parents[2]
+if str(SRC) not in sys.path:
+    sys.path.insert(0, str(SRC))
+
+from finroute.core.config import OUTPUT_DIR, RUNS_DIR
+from finroute.embeddings.embeddings import BlockEmbedding, Embedder
 
 # ─── Paths ───────────────────────────────────────────────────────────
-BASE_DIR = Path(__file__).resolve().parents[3]
-OUTPUT_DIR = BASE_DIR / "output"
-EMBEDDINGS_DIR = BASE_DIR / "embeddings_output"
-EMBEDDINGS_DIR.mkdir(exist_ok=True)
+EMBEDDINGS_DIR = RUNS_DIR / "embeddings_output"
 
 # ─── Sample queries to test retrieval ────────────────────────────────
 SAMPLE_QUERIES = [
@@ -48,8 +51,10 @@ def main():
     embedder = Embedder(return_colbert=False)  # dense + sparse only
     print(f"\nModel loaded in {time.time() - t0:.1f}s\n")
 
+    EMBEDDINGS_DIR.mkdir(parents=True, exist_ok=True)
+
     # 2. Embed all documents
-    json_files = sorted(OUTPUT_DIR.glob("*.json"))
+    json_files = sorted(p for p in OUTPUT_DIR.rglob("*.json") if p.is_file())
     if not json_files:
         print(f"No JSON files found in {OUTPUT_DIR}")
         return
@@ -57,14 +62,16 @@ def main():
     all_blocks: list[BlockEmbedding] = []
 
     for jf in json_files:
-        print(f"Embedding: {jf.name}")
+        rel_path = jf.relative_to(OUTPUT_DIR)
+        print(f"Embedding: {rel_path}")
         t1 = time.time()
         blocks = embedder.embed_document(jf)
         print(f"  → {len(blocks)} blocks in {time.time() - t1:.1f}s")
         all_blocks.extend(blocks)
 
         # Save per-document embeddings
-        out_path = EMBEDDINGS_DIR / jf.name
+        out_path = EMBEDDINGS_DIR / rel_path
+        out_path.parent.mkdir(parents=True, exist_ok=True)
         records = []
         for b in blocks:
             records.append({
