@@ -6,6 +6,7 @@ paths:
   benchmarks_dir: data/benchmarks
   results_dir: results
   runs_dir: runs
+  bm25_index_dir: indexes/bm25
   schema_path: schemas/finroute_v4_2_lite.schema (1).json
 
 ingestion:
@@ -35,3 +36,10 @@ retrieval:
   strategy: dense
   top_k: 5
   score_threshold: null
+  bm25_index_name: finroute_chunks
+  embedding_model: BAAI/bge-m3
+  rrf_k: 60
+  bm25_top_k: 20
+  dense_top_k: 20
+  bm25_weight: 1.0
+  dense_weight: 1.0

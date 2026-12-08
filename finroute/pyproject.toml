@@ -28,6 +28,7 @@ retrieval = [
   "FlagEmbedding>=1.2.10",
   "numpy",
   "qdrant-client>=1.13,<2",
+  "rank-bm25>=0.2.2",
   "sentencepiece>=0.2.3,<0.3",
   "langchain-text-splitters==1.2.0",
 ]
