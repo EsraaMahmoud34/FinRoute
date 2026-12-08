@@ -26,7 +26,9 @@ import logging
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Optional
+from typing import Any, Optional
+from finroute.core.registry import register
+from finroute.core.schemas import ChunkRecord
 
 from FlagEmbedding import BGEM3FlagModel
 
@@ -109,10 +111,10 @@ class Embedder:
         """
         logger.info("Loading %s …", model_name)
         self.model = BGEM3FlagModel(
-            model_name,
-            use_fp16=effective_fp16,
-            device=device,
-        )
+        model_name,
+        use_fp16=use_fp16,
+        device=device,
+    )
         self.batch_size = batch_size
         self.max_length = max_length
         self.return_sparse = return_sparse
