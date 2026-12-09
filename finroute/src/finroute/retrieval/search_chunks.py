@@ -35,7 +35,7 @@ def build_parser() -> argparse.ArgumentParser:
         default=None,
         help="Path to a retriever Python file (e.g. src/finroute/retrieval/dot/dense.py)",
     )
-    parser.add_argument("--metric", choices=("cosine", "dot", "euclidean"), default=None)
+    parser.add_argument("--metric", choices=("cosine", "dot", "euclidean"), default="cosine")
     parser.add_argument("--qdrant-url", default=None)
     parser.add_argument("--qdrant-api-key", default=None)
     parser.add_argument("--collection", default=None)
