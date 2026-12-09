@@ -76,6 +76,8 @@ def main(argv: list[str] | None = None) -> int:
         eval_retrieval_main()
         return 0
     if args.command == "plugins":
+        # Importing the packages runs @register on the embedder and retrievers.
+        import finroute.embeddings  # noqa: F401
         import finroute.retrieval  # noqa: F401
 
         print(json.dumps(list_registered(), indent=2))

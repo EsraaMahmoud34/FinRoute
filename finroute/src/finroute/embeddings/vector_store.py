@@ -100,11 +100,29 @@ class QdrantChunkStore:
         self.client = QdrantClient(url=url, api_key=api_key, timeout=timeout_seconds)
         self.collection = collection
 
-    def ensure_collection(self, vector_size: int, *, recreate: bool = False) -> None:
+    def ensure_collection(
+        self,
+        vector_size: int,
+        *,
+        recreate: bool = False,
+        distance: str = "cosine",
+    ) -> None:
         """Create the collection once, or intentionally replace it."""
         if vector_size <= 0:
             raise ValueError("vector_size must be positive")
         from qdrant_client.models import Distance, VectorParams
+
+        distance_map = {
+            "cosine": Distance.COSINE,
+            "dot": Distance.DOT,
+            "euclidean": Distance.EUCLID,
+            "euclid": Distance.EUCLID,
+        }
+        key = distance.strip().lower()
+        if key not in distance_map:
+            raise ValueError(
+                f"Unsupported Qdrant distance {distance!r}. Expected one of: cosine, dot, euclidean"
+            )
 
         exists = self.client.collection_exists(self.collection)
         if exists and recreate:
@@ -113,8 +131,61 @@ class QdrantChunkStore:
         if not exists:
             self.client.create_collection(
                 collection_name=self.collection,
-                vectors_config=VectorParams(size=vector_size, distance=Distance.COSINE),
+                vectors_config=VectorParams(size=vector_size, distance=distance_map[key]),
             )
+
+    def collection_distance(self) -> str | None:
+        """Return the collection metric: cosine, dot, or euclidean."""
+        try:
+            info = self.client.get_collection(self.collection)
+            vectors = info.config.params.vectors
+            dist = getattr(vectors, "distance", None)
+            if dist is None:
+                return None
+            raw = str(getattr(dist, "value", dist)).strip().lower()
+            if "cos" in raw:
+                return "cosine"
+            if "dot" in raw:
+                return "dot"
+            if "euclid" in raw:
+                return "euclidean"
+            return raw
+        except Exception:
+            return None
+
+    def scroll_vectors(
+        self,
+        *,
+        batch_size: int = 256,
+        filters: dict[str, Any] | None = None,
+    ) -> list[dict[str, Any]]:
+        """Fetch stored vectors and payloads from the collection via Qdrant scroll."""
+        query_filter = _build_qdrant_filter(filters) if filters else None
+        records: list[dict[str, Any]] = []
+        offset: Any = None
+        while True:
+            points, next_offset = self.client.scroll(
+                collection_name=self.collection,
+                scroll_filter=query_filter,
+                limit=batch_size,
+                offset=offset,
+                with_payload=True,
+                with_vectors=True,
+            )
+            for point in points:
+                vec = point.vector
+                if isinstance(vec, dict):
+                    vec = next(iter(vec.values()), [])
+                records.append(
+                    {
+                        "vector": list(vec or []),
+                        "payload": dict(point.payload or {}),
+                    }
+                )
+            if next_offset is None or not points:
+                break
+            offset = next_offset
+        return records
 
     def upsert(self, chunks: Iterable[ChunkEmbedding]) -> int:
         """Upsert embeddings and return the number of stored chunk points."""
@@ -140,24 +211,55 @@ class QdrantChunkStore:
         """Return the exact number of stored chunk points."""
         return int(self.client.count(collection_name=self.collection, exact=True).count)
 
-    def search(self, dense_vector: list[float], *, limit: int = 5) -> list[dict[str, Any]]:
-        """Return the nearest chunks and their retrieval payloads by cosine score."""
+    def search(
+        self,
+        dense_vector: list[float],
+        *,
+        limit: int = 5,
+        filters: dict[str, Any] | None = None,
+    ) -> list[dict[str, Any]]:
+        """Return the nearest chunks and their retrieval payloads."""
         if not dense_vector:
             raise ValueError("Cannot search with an empty dense vector")
         if limit < 1:
             raise ValueError("limit must be positive")
-        response = self.client.query_points(
-            collection_name=self.collection,
-            query=dense_vector,
-            limit=limit,
-            with_payload=True,
-            with_vectors=False,
-        )
+
+        query_kwargs: dict[str, Any] = {
+            "collection_name": self.collection,
+            "query": dense_vector,
+            "limit": limit,
+            "with_payload": True,
+            "with_vectors": False,
+        }
+        if filters:
+            query_kwargs["query_filter"] = _build_qdrant_filter(filters)
+
+        response = self.client.query_points(**query_kwargs)
         return [
             {"score": float(point.score), "payload": dict(point.payload or {})}
             for point in response.points
         ]
 
-    def search_items(self, dense_vector: list[float], *, limit: int = 5) -> list[RetrievedItem]:
+    def search_items(
+        self,
+        dense_vector: list[float],
+        *,
+        limit: int = 5,
+        filters: dict[str, Any] | None = None,
+    ) -> list[RetrievedItem]:
         """Return nearest chunks as canonical ``RetrievedItem`` records."""
-        return [to_retrieved_item(hit) for hit in self.search(dense_vector, limit=limit)]
+        return [to_retrieved_item(hit) for hit in self.search(dense_vector, limit=limit, filters=filters)]
+
+
+def _build_qdrant_filter(filters: dict[str, Any]) -> Any:
+    """Convert a {payload_field: value_or_values} dict into a Qdrant Filter."""
+    from qdrant_client.models import FieldCondition, Filter, MatchAny, MatchValue
+
+    conditions = []
+    for field_name, value in filters.items():
+        if isinstance(value, (list, tuple, set)):
+            match = MatchAny(any=list(value))
+        else:
+            match = MatchValue(value=value)
+        conditions.append(FieldCondition(key=str(field_name), match=match))
+    return Filter(must=conditions)

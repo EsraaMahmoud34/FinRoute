@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -38,6 +39,53 @@ logger = logging.getLogger(__name__)
 MODEL_NAME = "BAAI/bge-m3"
 DEFAULT_BATCH_SIZE = 16
 MAX_LENGTH = 8192          # BGE-M3 supports up to 8192 tokens
+_WEIGHT_FILES = ("model.safetensors", "pytorch_model.bin")
+
+
+def _snapshot_with_weights(repo_dir: Path) -> Path | None:
+    ref = repo_dir / "refs" / "main"
+    candidates: list[Path] = []
+    if ref.is_file():
+        candidates.append(repo_dir / "snapshots" / ref.read_text(encoding="utf-8").strip())
+    snapshots = repo_dir / "snapshots"
+    if snapshots.is_dir():
+        candidates.extend(path for path in sorted(snapshots.iterdir()) if path.is_dir())
+    for snapshot in candidates:
+        if any((snapshot / name).is_file() for name in _WEIGHT_FILES):
+            return snapshot
+    return None
+
+
+def local_model_snapshot(model_name: str, cache_roots: list[Path] | None = None) -> Path | None:
+    """Return a local Hugging Face snapshot that already contains this model's weights."""
+    direct = Path(model_name)
+    if direct.is_dir() and any((direct / name).is_file() for name in _WEIGHT_FILES):
+        return direct
+    if model_name.count("/") != 1:
+        return None
+    folder = "models--" + model_name.replace("/", "--")
+    if cache_roots is None:
+        cache_roots = []
+        hub_cache = os.environ.get("HF_HUB_CACHE") or os.environ.get("HUGGINGFACE_HUB_CACHE")
+        if hub_cache:
+            cache_roots.append(Path(hub_cache))
+        hf_home = os.environ.get("HF_HOME")
+        if hf_home:
+            cache_roots.append(Path(hf_home) / "hub")
+        from finroute.core.config import PROJECT_ROOT
+
+        cache_roots.append(PROJECT_ROOT.parent / "model_cache" / "hub")
+        cache_roots.append(Path.home() / ".cache" / "huggingface" / "hub")
+    seen: set[str] = set()
+    for root in cache_roots:
+        key = str(root).casefold()
+        if key in seen:
+            continue
+        seen.add(key)
+        snapshot = _snapshot_with_weights(root / folder)
+        if snapshot is not None:
+            return snapshot
+    return None
 
 
 # ─── Data classes ────────────────────────────────────────────────────
@@ -109,12 +157,36 @@ class Embedder:
             return_sparse:   Include lexical sparse vectors (for hybrid search).
             return_colbert:  Include ColBERT token-level vectors (heavier).
         """
-        logger.info("Loading %s …", model_name)
-        self.model = BGEM3FlagModel(
-        model_name,
-        use_fp16=use_fp16,
-        device=device,
-    )
+        local_snapshot = local_model_snapshot(model_name)
+        if local_snapshot is not None:
+            logger.info("Loading %s from local snapshot %s", model_name, local_snapshot)
+            model_name = str(local_snapshot)
+        else:
+            logger.info("Loading %s …", model_name)
+        model_cls = BGEM3FlagModel
+        if model_cls is None:
+            try:
+                from FlagEmbedding import BGEM3FlagModel as model_cls
+            except ImportError as error:
+                raise RuntimeError(
+                    'FlagEmbedding is not installed. Run `pip install -e ".[retrieval]"` from `finroute/`.'
+                ) from error
+        # Half precision is only valid on CUDA. An omitted device follows the
+        # machine, so a CPU-only run does not request fp16 and fail at load.
+        on_cpu = device == "cpu"
+        if device is None and use_fp16:
+            try:
+                import torch
+            except ImportError:
+                on_cpu = True
+            else:
+                on_cpu = not torch.cuda.is_available()
+        effective_fp16 = use_fp16 and not on_cpu
+        self.model = model_cls(
+            model_name,
+            use_fp16=effective_fp16,
+            device=device,
+        )
         self.batch_size = batch_size
         self.max_length = max_length
         self.return_sparse = return_sparse
