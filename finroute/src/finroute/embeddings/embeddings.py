@@ -28,11 +28,10 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Optional
-
 from finroute.core.registry import register
 from finroute.core.schemas import ChunkRecord
 
-BGEM3FlagModel: Any = None
+from FlagEmbedding import BGEM3FlagModel
 
 logger = logging.getLogger(__name__)
 

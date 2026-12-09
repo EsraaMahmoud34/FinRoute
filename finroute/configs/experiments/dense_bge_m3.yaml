@@ -1,0 +1,19 @@
+experiment:
+  name: dense_bge_m3
+  description: Dense retrieval baseline using BAAI/bge-m3 over Qdrant chunks
+
+embedder:
+  name: bge_m3
+  model_name: BAAI/bge-m3
+  device: null
+  batch_size: 16
+
+qdrant:
+  url: http://localhost:6333
+  collection: finroute_chunks
+  timeout_seconds: 120.0
+
+retrieval:
+  strategy: dense
+  top_k: 5
+  score_threshold: null

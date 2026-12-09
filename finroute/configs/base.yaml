@@ -6,6 +6,7 @@ paths:
   benchmarks_dir: data/benchmarks
   results_dir: results
   runs_dir: runs
+  bm25_index_dir: indexes/bm25
   schema_path: schemas/finroute_v4_2_lite.schema (1).json
 
 ingestion:
@@ -25,3 +26,20 @@ ingestion:
   fix_arabic_tables: true
   vlm_device: auto
   vlm_max_new_tokens: 1024
+
+qdrant:
+  url: http://localhost:6333
+  collection: finroute_chunks
+  timeout_seconds: 120.0
+
+retrieval:
+  strategy: dense
+  top_k: 5
+  score_threshold: null
+  bm25_index_name: finroute_chunks
+  embedding_model: BAAI/bge-m3
+  rrf_k: 60
+  bm25_top_k: 20
+  dense_top_k: 20
+  bm25_weight: 1.0
+  dense_weight: 1.0

@@ -1,0 +1,189 @@
+[
+  {
+    "id": "ar_exact_01",
+    "category": "ar_exact",
+    "query": "قانون رقم 194 لسنة 2020 المادة الرابعة مدة توفيق الأوضاع",
+    "gold_sources": [
+      "banking laws/CBE Law No. 194 of 2020.json"
+    ],
+    "gold_page_ids": [
+      "banking laws/CBE Law No. 194 of 2020/page_3.pdf"
+    ]
+  },
+  {
+    "id": "ar_exact_02",
+    "category": "ar_exact",
+    "query": "المادة الأولى من قانون البنك المركزي والجهاز المصرفي شركات الصرافة ومقدمي خدمات الدفع",
+    "gold_sources": [
+      "banking laws/CBE Law No. 194 of 2020.json"
+    ],
+    "gold_page_ids": [
+      "banking laws/CBE Law No. 194 of 2020/page_2.pdf"
+    ]
+  },
+  {
+    "id": "ar_exact_03",
+    "category": "ar_exact",
+    "query": "قرار رئيس الجمهورية رقم 584 لسنة 2021 بشأن تشكيل المجلس التنسيقي",
+    "gold_sources": [
+      "banking laws/Presidential Decree No584 for 2021 establishing the Coordinating Council.json"
+    ],
+    "gold_page_ids": [
+      "banking laws/Presidential Decree No584 for 2021 establishing the Coordinating Council/page_1.pdf",
+      "banking laws/Presidential Decree No584 for 2021 establishing the Coordinating Council/page_2.pdf"
+    ]
+  },
+  {
+    "id": "ar_exact_04",
+    "category": "ar_exact",
+    "query": "الكتاب الدوري بتاريخ 5 مارس 2017 الشركات والمنشآت متناهية الصغر وزن مخاطر 75%",
+    "gold_sources": [
+      "Circulars/Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives.json"
+    ],
+    "gold_page_ids": [
+      "Circulars/Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives/page_3.pdf",
+      "Circulars/Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives/page_4.pdf"
+    ]
+  },
+  {
+    "id": "ar_semantic_01",
+    "category": "ar_semantic",
+    "query": "ما هي شروط ترخيص البنوك والحد الأدنى لرأس المال المصدر والمدفوع في مصر؟",
+    "gold_sources": [
+      "Regulations Book/cbe_bank_licensing_ch1_1.json"
+    ],
+    "gold_page_ids": [
+      "Regulations Book/cbe_bank_licensing_ch1_1/page_1.pdf",
+      "Regulations Book/cbe_bank_licensing_ch1_1/page_2.pdf"
+    ]
+  },
+  {
+    "id": "ar_semantic_02",
+    "category": "ar_semantic",
+    "query": "ما هي ضوابط تمويل الاستحواذ على الشركات وتقييم الشهرة؟",
+    "gold_sources": [
+      "Circulars/Acquisition_Finance_and_Good_will.json"
+    ],
+    "gold_page_ids": [
+      "Circulars/Acquisition_Finance_and_Good_will/page_1.pdf",
+      "Circulars/Acquisition_Finance_and_Good_will/page_3.pdf",
+      "Circulars/Acquisition_Finance_and_Good_will/page_4.pdf"
+    ]
+  },
+  {
+    "id": "ar_semantic_03",
+    "category": "ar_semantic",
+    "query": "ما هي شروط فتح مكتب تمثيل لبنك أجنبي في جمهورية مصر العربية؟",
+    "gold_sources": [
+      "Regulations Book/cbe_bank_licensing_ch1_2.json"
+    ],
+    "gold_page_ids": [
+      "Regulations Book/cbe_bank_licensing_ch1_2/page_1.pdf",
+      "Regulations Book/cbe_bank_licensing_ch1_2/page_2.pdf"
+    ]
+  },
+  {
+    "id": "ar_semantic_04",
+    "category": "ar_semantic",
+    "query": "ما هو قرار لجنة السياسة النقدية في 29 أكتوبر 2026 بشأن أسعار العائد الأساسية؟",
+    "gold_sources": [
+      "Monetary Policy Committee/json/jsons/Arabic/بيان صحفي لجنة السياسة النقدية 29 أكتوبر 2026.json"
+    ],
+    "gold_page_ids": [
+      "Monetary Policy Committee/json/jsons/Arabic/بيان صحفي لجنة السياسة النقدية 29 أكتوبر 2026/page_1.pdf"
+    ]
+  },
+  {
+    "id": "en_fin_01",
+    "category": "en_financial",
+    "query": "MPC October 29 2026 raise key policy rates by 100 bps",
+    "gold_sources": [
+      "Monetary Policy Committee/json/jsons/English/MPC Press Release - 29 October 2026.json"
+    ],
+    "gold_page_ids": [
+      "Monetary Policy Committee/json/jsons/English/MPC Press Release - 29 October 2026/page_1.pdf"
+    ]
+  },
+  {
+    "id": "en_fin_02",
+    "category": "en_financial",
+    "query": "CBE inflation target level of 7 percent plus or minus 2 percentage points in Q4 2027",
+    "gold_sources": [
+      "Monetary Policy Committee/json/jsons/English/MPC Press Release - 29 October 2026.json"
+    ],
+    "gold_page_ids": [
+      "Monetary Policy Committee/json/jsons/English/MPC Press Release - 29 October 2026/page_2.pdf"
+    ]
+  },
+  {
+    "id": "en_fin_03",
+    "category": "en_financial",
+    "query": "September 24 2026 annual headline inflation eased to 14.5 percent in August",
+    "gold_sources": [
+      "Monetary Policy Committee/json/jsons/English/MPC Press Release - 24 September 2026.json"
+    ],
+    "gold_page_ids": [
+      "Monetary Policy Committee/json/jsons/English/MPC Press Release - 24 September 2026/page_1.pdf",
+      "Monetary Policy Committee/json/jsons/English/MPC Press Release - 24 September 2026/page_2.pdf"
+    ]
+  },
+  {
+    "id": "en_fin_04",
+    "category": "en_financial",
+    "query": "August 20 2026 annual headline inflation inched up to 14.9 percent in July 2026",
+    "gold_sources": [
+      "Monetary Policy Committee/json/jsons/English/MPC Press Release - 20 August 2026.json"
+    ],
+    "gold_page_ids": [
+      "Monetary Policy Committee/json/jsons/English/MPC Press Release - 20 August 2026/page_1.pdf",
+      "Monetary Policy Committee/json/jsons/English/MPC Press Release - 20 August 2026/page_2.pdf"
+    ]
+  },
+  {
+    "id": "cross_01",
+    "category": "cross_lingual",
+    "query": "What is the minimum paid-up capital required to license a bank in Egypt?",
+    "gold_sources": [
+      "Regulations Book/cbe_bank_licensing_ch1_1.json"
+    ],
+    "gold_page_ids": [
+      "Regulations Book/cbe_bank_licensing_ch1_1/page_1.pdf",
+      "Regulations Book/cbe_bank_licensing_ch1_1/page_2.pdf"
+    ]
+  },
+  {
+    "id": "cross_02",
+    "category": "cross_lingual",
+    "query": "What is the compliance grace period under Article 4 of CBE Law No. 194 of 2020?",
+    "gold_sources": [
+      "banking laws/CBE Law No. 194 of 2020.json"
+    ],
+    "gold_page_ids": [
+      "banking laws/CBE Law No. 194 of 2020/page_3.pdf"
+    ]
+  },
+  {
+    "id": "cross_03",
+    "category": "cross_lingual",
+    "query": "How is the Coordinating Council between monetary and fiscal policy formed under Presidential Decree 584 of 2021?",
+    "gold_sources": [
+      "banking laws/Presidential Decree No584 for 2021 establishing the Coordinating Council.json"
+    ],
+    "gold_page_ids": [
+      "banking laws/Presidential Decree No584 for 2021 establishing the Coordinating Council/page_1.pdf",
+      "banking laws/Presidential Decree No584 for 2021 establishing the Coordinating Council/page_2.pdf"
+    ]
+  },
+  {
+    "id": "cross_04",
+    "category": "cross_lingual",
+    "query": "What are the points of presence regulations for banking services issued in September 2025?",
+    "gold_sources": [
+      "Circulars/Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services.json"
+    ],
+    "gold_page_ids": [
+      "Circulars/Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services/page_1.pdf",
+      "Circulars/Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services/page_2.pdf"
+    ]
+  }
+]

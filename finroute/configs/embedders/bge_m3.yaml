@@ -1,0 +1,7 @@
+embedder:
+  name: bge_m3
+  model_name: BAAI/bge-m3
+  device: null
+  batch_size: 16
+  max_length: 8192
+  use_fp16: true
