@@ -1,4 +1,4 @@
-__pycache__/
+﻿__pycache__/
 *.py[cod]
 .venv/
 *.egg-info/
@@ -13,3 +13,7 @@ qdrant_storage/
 indexes/
 runs/
 .pytest_cache/
+# Router checkpoints and large benchmark sheets
+models/
+data/hf_test/
+data/benchmarks/*.xlsx
