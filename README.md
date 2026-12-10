@@ -89,7 +89,9 @@ python -m unittest discover -s tests -v
 
 We trained a budget-aware 3-arm query router (`Qwen/Qwen3-0.6B-Base` + LoRA) to dynamically pick the best retrieval arm per query using the reward objective:
 
-$$\text{reward}_i = (1 - \lambda)\cdot\text{nDCG@5}_i + \lambda\cdot(1 - \text{normalized\_latency}_i), \quad \lambda = 0.1,\; T = 0.1$$
+```math
+\text{reward}_i = (1 - \lambda)\cdot\text{nDCG@5}_i + \lambda\cdot(1 - \text{latency}^{\text{norm}}_i), \quad \lambda = 0.1,\; T = 0.1
+```
 
 ### Retrieval Pipeline Settings (Shared Across Both Stages)
 * **Arms (`top_k = 5`):**
