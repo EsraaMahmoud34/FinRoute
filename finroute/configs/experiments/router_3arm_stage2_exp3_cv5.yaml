@@ -1,0 +1,84 @@
+experiment:
+  name: router_3arm_stage2_exp3_cv5
+  stage: 2
+  description: Stage 2 3-arm RetrievalRouter 5-Fold Stratified Cross-Validation from scratch across all 488 AR+EN GP queries
+
+data:
+  benchmark_file: data/benchmarks/stage2_gp_3arms.xlsx
+  queries_file: data/benchmarks/gp_stage2_queries.json
+  chunks_file: contextual retrieval/chunked/dataset_structure_aware.baseline.jsonl
+  total_chunks: 3785
+  datasets:
+    - circulars
+    - inflation_ar
+    - inflation_en
+  total_queries: 488
+  cv:
+    method: StratifiedKFold
+    n_splits: 5
+    shuffle: true
+    random_state: 42
+    stratify_by: DATASET
+    folds_per_split:
+      train: 3
+      val: 1
+      test: 1
+
+embedder:
+  name: bge_m3
+  model_name: BAAI/bge-m3
+  device: cuda
+  batch_size: 16
+
+qdrant:
+  version: "1.13.4"
+  url: http://localhost:6333
+  collection: finroute_chunks
+  timeout_seconds: 120.0
+
+retrieval:
+  arms:
+    - BM25
+    - HYBRID
+    - DENSE
+  top_k: 5
+  bm25_top_k: 20
+  dense_top_k: 20
+  rrf_k: 60
+  bm25_weight: 1.0
+  dense_weight: 1.0
+  bm25_k1: 1.5
+  bm25_b: 0.75
+  score_threshold: null
+
+router:
+  base_model: Qwen/Qwen3-0.6B-Base
+  init_adapter: null
+  objective: retrievalrouter
+  lambda: 0.01
+  temperature: 0.05
+  max_length: 128
+  epochs: 3
+  per_device_train_batch_size: 8
+  gradient_accumulation_steps: 2
+  learning_rate: 5.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  lr_scheduler_type: cosine
+  precision: bfloat16
+  policy_latency_seconds: 0.015
+  lora:
+    r: 16
+    alpha: 32
+    dropout: 0.05
+    target_modules:
+      - q_proj
+      - k_proj
+      - v_proj
+      - o_proj
+      - gate_proj
+      - up_proj
+      - down_proj
+  artifacts:
+    adapter_dir: models/router_3arm_stage2_exp3_cv5/fold1_lora_adapter
+    run_dir: runs/2026-12-11__router_3arm_stage2_exp3_cv5_l01
