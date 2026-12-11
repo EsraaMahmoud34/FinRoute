@@ -1,0 +1,726 @@
+{
+  "dataset": "docling_vlm",
+  "input_directory": "C:\\finroute\\FinRoute\\finroute\\data\\extracted_json\\docling_vlm",
+  "input_files": 29,
+  "tokenizer": "bge-m3-sentencepiece-local",
+  "tokenizer_sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+  "versions": {
+    "sentencepiece": "0.2.3",
+    "langchain-text-splitters": "1.2.0"
+  },
+  "configuration": {
+    "token_limit": 512,
+    "token_overlap": 64,
+    "fixed_character_size": 2048,
+    "fixed_character_overlap": 256
+  },
+  "document_id_disambiguations": [
+    {
+      "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/Monthly Statistical Bulletin  334.json",
+      "original_document_id": "Monthly Statistical Bulletin  334",
+      "document_id": "Monthly Statistical Bulletin  334:3bd110c5e9b2"
+    },
+    {
+      "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Monthly Statistical Bulletin  334.json",
+      "original_document_id": "Monthly Statistical Bulletin  334",
+      "document_id": "Monthly Statistical Bulletin  334:0731f8207137"
+    }
+  ],
+  "input_failures": [],
+  "source_sha256": {
+    "data/extracted_json/docling_vlm/Circulars/2nd_Amendment_to_the_mortgage_finance_regulation.json": "75de7a5cf37757fcd7466112dba03b5080b4f0a6bacfeb2c63f872efa4b1f056",
+    "data/extracted_json/docling_vlm/Circulars/Accepting_subscription_on_behalf_of_other_entities.json": "a5117e68fa3bf7082f3d6e40906d507d46da595751861f33c317068e7511543a",
+    "data/extracted_json/docling_vlm/Circulars/Account_no_306_306_Egypt_support.json": "0990c061828701f4fd4e710c65e5a4a7895a2322683caeed457e432a2064eff5",
+    "data/extracted_json/docling_vlm/Circulars/Acquisition_Finance_and_Good_will.json": "21855509a92571773ec9b417ceac376bc6b805d9309c46ff9f22ce38d5419994",
+    "data/extracted_json/docling_vlm/Circulars/Circular_dated_1_July_2026_regarding_rules_governing_banks_investm.json": "305e1df02273d83d6f2eda7018627294f1d547727a0f5fdfc83dfd3287e2bf2d",
+    "data/extracted_json/docling_vlm/Circulars/Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services.json": "00ae7adafd1da18e9f8606ba8c67f753a7805e489e4284d261dec4ece9bdb0f8",
+    "data/extracted_json/docling_vlm/Circulars/Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives.json": "3d64e72727ee3ff1aaebb81c40c4ec43c8904afe04d5f956ec73805783d234dc",
+    "data/extracted_json/docling_vlm/Circulars/test_01.json": "a333de46c7eac025749fb83f0fb0f4e7add729c76c9f37e6b12f52eb18755d29",
+    "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_20_أغسطس_2026.json": "47601b4947c9ac776cf838d44e76bc8957d8e7a42b6f13536abc0229d275a95b",
+    "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_21_مايو_2026.json": "20fb829f6ee30182f3d02d059cf52ad8214b3cbb175674a2b7bbbdc772b7830e",
+    "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_24_سبتمبر_2026.json": "e0bb25dfb715465f98819c814296f55db59630c9b4e75012e7eaf4fed86ff866",
+    "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_29_أكتوبر_2026.json": "6a70ebfb1d9ea17f27c83197720e700c1b91584b8668ff7a32587a050175296a",
+    "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_9_يوليو_2026.json": "75f27afc0ab20464d043113442168981a9775497bd3f11521af40ed1a9873198",
+    "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 20 August 2026.json": "3b8b7b08520d8aaf905c427f011f5e52d3d96a1c7d8dfc6a058d13480b1ca096",
+    "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 21 May 2026.json": "2ea7336111a7532ec4e9864a3262e87cd18d8e4f2eecf035b619cf6319038721",
+    "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 24 September 2026.json": "11950a8c9b8c72dd069818ffeddbb42ff32150925c4dcc5765b205701b04dc17",
+    "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 29 October 2026.json": "c843d873f83ed3e98d81b46489cea77c1c208525a0cb4f293d72c58b71b695ce",
+    "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 9 July 2026.json": "cf8529d7732db58f91b492be4a7e6fe41b7c8de5c700398d0c64adb37819f784",
+    "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/_____±___± _§___§_³_____±_§_± _§_____§____ - ___§_±_³ 2025.json": "0172004ac6d8c70623f6eee951c0317f7f93b766278112d141a35cf3062d4e90",
+    "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/___¬___¯ 64 _±____ 4 - Updated.json": "c7edc2f816b20a1746cd1efbb2ed9bedf16e118fb0596ffdabd5d48a858effce",
+    "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/INF_Sep 2026 AR (2).json": "2f9abf64cdd6c9a6fe5f9b47f313a264f2c971ed3b0da8ebc74ecbdc9d412d52",
+    "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/Monthly Statistical Bulletin  334.json": "2b1b8a090e577a3ec411fae28820ba64d7530ecf91647081e08c2eb798500a6b",
+    "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/تقرير-السياسة-النقدية---الربع-الثالث-من-عام-2025.json": "60bda0a9d0bf433677245a633a6fb1ffb9a0e496aff941a3b76846b10a75215b",
+    "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/External Position 87.json": "a80913e15694fb86060b4ba1a9c18cb89bd1ef373b37bf1935dc2721fdd5a04d",
+    "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Financial Stability Report-March 2025-Eng.json": "83fbad8081710940cfa3ea27da1d0727a442d98303b0d74e386b0cdb0b272213",
+    "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/IN_JUL_2025 EN.json": "5a9c472243488bd3fdb8f0d14a7b58663a300e44972bc44a6ff8ac7fafa0c837",
+    "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Monetary Policy Report  Q1 2025 (1).json": "a3ea0a399d48eb18366646419129ccbcd6f8bfb44c22e29e231be6772926cdcb",
+    "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Monthly Statistical Bulletin  334.json": "373b54d03fd69502fa2056ac3b28163239672f30261f84bea28b627f2c7712df",
+    "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Vol. 65 No. 2.json": "3eaefd5dcb5f8049357531b53e2f8204256b61f21b3eb47f0cc206f8e56a7364"
+  },
+  "strategies": {
+    "structure_aware": {
+      "file": "structure_aware.jsonl",
+      "chunks": 3723,
+      "documents_processed": 29,
+      "per_document": [
+        {
+          "document_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+          "source": "data/extracted_json/docling_vlm/Circulars/2nd_Amendment_to_the_mortgage_finance_regulation.json",
+          "chunks": 5
+        },
+        {
+          "document_id": "Accepting_subscription_on_behalf_of_other_entities",
+          "source": "data/extracted_json/docling_vlm/Circulars/Accepting_subscription_on_behalf_of_other_entities.json",
+          "chunks": 1
+        },
+        {
+          "document_id": "Account_no_306_306_Egypt_support",
+          "source": "data/extracted_json/docling_vlm/Circulars/Account_no_306_306_Egypt_support.json",
+          "chunks": 2
+        },
+        {
+          "document_id": "Acquisition_Finance_and_Good_will",
+          "source": "data/extracted_json/docling_vlm/Circulars/Acquisition_Finance_and_Good_will.json",
+          "chunks": 13
+        },
+        {
+          "document_id": "Circular_dated_1_July_2026_regarding_rules_governing_banks_investm",
+          "source": "data/extracted_json/docling_vlm/Circulars/Circular_dated_1_July_2026_regarding_rules_governing_banks_investm.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services",
+          "source": "data/extracted_json/docling_vlm/Circulars/Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services.json",
+          "chunks": 5
+        },
+        {
+          "document_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+          "source": "data/extracted_json/docling_vlm/Circulars/Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives.json",
+          "chunks": 5
+        },
+        {
+          "document_id": "test_01",
+          "source": "data/extracted_json/docling_vlm/Circulars/test_01.json",
+          "chunks": 34
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_20_أغسطس_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_20_أغسطس_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_21_مايو_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_21_مايو_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_24_سبتمبر_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_24_سبتمبر_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_29_أكتوبر_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_29_أكتوبر_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_9_يوليو_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_9_يوليو_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 20 August 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 20 August 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 21 May 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 21 May 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 24 September 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 24 September 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 29 October 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 29 October 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 9 July 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 9 July 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "_____±___± _§___§_³_____±_§_± _§_____§____ - ___§_±_³ 2025",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/_____±___± _§___§_³_____±_§_± _§_____§____ - ___§_±_³ 2025.json",
+          "chunks": 447
+        },
+        {
+          "document_id": "___¬___¯ 64 _±____ 4 - Updated",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/___¬___¯ 64 _±____ 4 - Updated.json",
+          "chunks": 507
+        },
+        {
+          "document_id": "INF_Sep 2026 AR (2)",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/INF_Sep 2026 AR (2).json",
+          "chunks": 17
+        },
+        {
+          "document_id": "Monthly Statistical Bulletin  334:3bd110c5e9b2",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/Monthly Statistical Bulletin  334.json",
+          "chunks": 703
+        },
+        {
+          "document_id": "تقرير-السياسة-النقدية---الربع-الثالث-من-عام-2025",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/تقرير-السياسة-النقدية---الربع-الثالث-من-عام-2025.json",
+          "chunks": 167
+        },
+        {
+          "document_id": "External Position 87",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/External Position 87.json",
+          "chunks": 164
+        },
+        {
+          "document_id": "Financial Stability Report-March 2025-Eng",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Financial Stability Report-March 2025-Eng.json",
+          "chunks": 364
+        },
+        {
+          "document_id": "IN_JUL_2025 EN",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/IN_JUL_2025 EN.json",
+          "chunks": 14
+        },
+        {
+          "document_id": "Monetary Policy Report  Q1 2025 (1)",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Monetary Policy Report  Q1 2025 (1).json",
+          "chunks": 128
+        },
+        {
+          "document_id": "Monthly Statistical Bulletin  334:0731f8207137",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Monthly Statistical Bulletin  334.json",
+          "chunks": 737
+        },
+        {
+          "document_id": "Vol. 65 No. 2",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Vol. 65 No. 2.json",
+          "chunks": 377
+        }
+      ],
+      "failures": [],
+      "processing_seconds": 224.459,
+      "sha256": "1203c5a953b7b9da48a09b25127d637565263bfc44ad2fbae931ff12d1128766",
+      "validation": {
+        "jsonl_reread": true,
+        "schema_consistent": true,
+        "exact_source_offsets": true,
+        "source_metadata_preserved": true,
+        "full_nonwhitespace_coverage": true,
+        "token_counts_recomputed": true,
+        "unique_chunk_ids_across_strategies": true,
+        "all_input_documents_processed": true
+      }
+    },
+    "recursive": {
+      "file": "recursive.jsonl",
+      "chunks": 4762,
+      "documents_processed": 29,
+      "per_document": [
+        {
+          "document_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+          "source": "data/extracted_json/docling_vlm/Circulars/2nd_Amendment_to_the_mortgage_finance_regulation.json",
+          "chunks": 6
+        },
+        {
+          "document_id": "Accepting_subscription_on_behalf_of_other_entities",
+          "source": "data/extracted_json/docling_vlm/Circulars/Accepting_subscription_on_behalf_of_other_entities.json",
+          "chunks": 1
+        },
+        {
+          "document_id": "Account_no_306_306_Egypt_support",
+          "source": "data/extracted_json/docling_vlm/Circulars/Account_no_306_306_Egypt_support.json",
+          "chunks": 2
+        },
+        {
+          "document_id": "Acquisition_Finance_and_Good_will",
+          "source": "data/extracted_json/docling_vlm/Circulars/Acquisition_Finance_and_Good_will.json",
+          "chunks": 9
+        },
+        {
+          "document_id": "Circular_dated_1_July_2026_regarding_rules_governing_banks_investm",
+          "source": "data/extracted_json/docling_vlm/Circulars/Circular_dated_1_July_2026_regarding_rules_governing_banks_investm.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services",
+          "source": "data/extracted_json/docling_vlm/Circulars/Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services.json",
+          "chunks": 6
+        },
+        {
+          "document_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+          "source": "data/extracted_json/docling_vlm/Circulars/Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives.json",
+          "chunks": 5
+        },
+        {
+          "document_id": "test_01",
+          "source": "data/extracted_json/docling_vlm/Circulars/test_01.json",
+          "chunks": 36
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_20_أغسطس_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_20_أغسطس_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_21_مايو_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_21_مايو_2026.json",
+          "chunks": 5
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_24_سبتمبر_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_24_سبتمبر_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_29_أكتوبر_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_29_أكتوبر_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_9_يوليو_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_9_يوليو_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 20 August 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 20 August 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 21 May 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 21 May 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 24 September 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 24 September 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 29 October 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 29 October 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 9 July 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 9 July 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "_____±___± _§___§_³_____±_§_± _§_____§____ - ___§_±_³ 2025",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/_____±___± _§___§_³_____±_§_± _§_____§____ - ___§_±_³ 2025.json",
+          "chunks": 568
+        },
+        {
+          "document_id": "___¬___¯ 64 _±____ 4 - Updated",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/___¬___¯ 64 _±____ 4 - Updated.json",
+          "chunks": 611
+        },
+        {
+          "document_id": "INF_Sep 2026 AR (2)",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/INF_Sep 2026 AR (2).json",
+          "chunks": 22
+        },
+        {
+          "document_id": "Monthly Statistical Bulletin  334:3bd110c5e9b2",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/Monthly Statistical Bulletin  334.json",
+          "chunks": 959
+        },
+        {
+          "document_id": "تقرير-السياسة-النقدية---الربع-الثالث-من-عام-2025",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/تقرير-السياسة-النقدية---الربع-الثالث-من-عام-2025.json",
+          "chunks": 230
+        },
+        {
+          "document_id": "External Position 87",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/External Position 87.json",
+          "chunks": 243
+        },
+        {
+          "document_id": "Financial Stability Report-March 2025-Eng",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Financial Stability Report-March 2025-Eng.json",
+          "chunks": 375
+        },
+        {
+          "document_id": "IN_JUL_2025 EN",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/IN_JUL_2025 EN.json",
+          "chunks": 17
+        },
+        {
+          "document_id": "Monetary Policy Report  Q1 2025 (1)",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Monetary Policy Report  Q1 2025 (1).json",
+          "chunks": 155
+        },
+        {
+          "document_id": "Monthly Statistical Bulletin  334:0731f8207137",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Monthly Statistical Bulletin  334.json",
+          "chunks": 996
+        },
+        {
+          "document_id": "Vol. 65 No. 2",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Vol. 65 No. 2.json",
+          "chunks": 486
+        }
+      ],
+      "failures": [],
+      "processing_seconds": 33.783,
+      "sha256": "ce4564e5917b928695dc8acdbe09df15abb2ecf61f27a0b3f7ee1726c3571523",
+      "validation": {
+        "jsonl_reread": true,
+        "schema_consistent": true,
+        "exact_source_offsets": true,
+        "source_metadata_preserved": true,
+        "full_nonwhitespace_coverage": true,
+        "token_counts_recomputed": true,
+        "unique_chunk_ids_across_strategies": true,
+        "all_input_documents_processed": true
+      }
+    },
+    "sentence": {
+      "file": "sentence.jsonl",
+      "chunks": 3902,
+      "documents_processed": 29,
+      "per_document": [
+        {
+          "document_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+          "source": "data/extracted_json/docling_vlm/Circulars/2nd_Amendment_to_the_mortgage_finance_regulation.json",
+          "chunks": 6
+        },
+        {
+          "document_id": "Accepting_subscription_on_behalf_of_other_entities",
+          "source": "data/extracted_json/docling_vlm/Circulars/Accepting_subscription_on_behalf_of_other_entities.json",
+          "chunks": 1
+        },
+        {
+          "document_id": "Account_no_306_306_Egypt_support",
+          "source": "data/extracted_json/docling_vlm/Circulars/Account_no_306_306_Egypt_support.json",
+          "chunks": 2
+        },
+        {
+          "document_id": "Acquisition_Finance_and_Good_will",
+          "source": "data/extracted_json/docling_vlm/Circulars/Acquisition_Finance_and_Good_will.json",
+          "chunks": 12
+        },
+        {
+          "document_id": "Circular_dated_1_July_2026_regarding_rules_governing_banks_investm",
+          "source": "data/extracted_json/docling_vlm/Circulars/Circular_dated_1_July_2026_regarding_rules_governing_banks_investm.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services",
+          "source": "data/extracted_json/docling_vlm/Circulars/Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services.json",
+          "chunks": 5
+        },
+        {
+          "document_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+          "source": "data/extracted_json/docling_vlm/Circulars/Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives.json",
+          "chunks": 5
+        },
+        {
+          "document_id": "test_01",
+          "source": "data/extracted_json/docling_vlm/Circulars/test_01.json",
+          "chunks": 37
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_20_أغسطس_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_20_أغسطس_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_21_مايو_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_21_مايو_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_24_سبتمبر_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_24_سبتمبر_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_29_أكتوبر_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_29_أكتوبر_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_9_يوليو_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_9_يوليو_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 20 August 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 20 August 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 21 May 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 21 May 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 24 September 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 24 September 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 29 October 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 29 October 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 9 July 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 9 July 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "_____±___± _§___§_³_____±_§_± _§_____§____ - ___§_±_³ 2025",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/_____±___± _§___§_³_____±_§_± _§_____§____ - ___§_±_³ 2025.json",
+          "chunks": 455
+        },
+        {
+          "document_id": "___¬___¯ 64 _±____ 4 - Updated",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/___¬___¯ 64 _±____ 4 - Updated.json",
+          "chunks": 534
+        },
+        {
+          "document_id": "INF_Sep 2026 AR (2)",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/INF_Sep 2026 AR (2).json",
+          "chunks": 18
+        },
+        {
+          "document_id": "Monthly Statistical Bulletin  334:3bd110c5e9b2",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/Monthly Statistical Bulletin  334.json",
+          "chunks": 747
+        },
+        {
+          "document_id": "تقرير-السياسة-النقدية---الربع-الثالث-من-عام-2025",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/تقرير-السياسة-النقدية---الربع-الثالث-من-عام-2025.json",
+          "chunks": 188
+        },
+        {
+          "document_id": "External Position 87",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/External Position 87.json",
+          "chunks": 172
+        },
+        {
+          "document_id": "Financial Stability Report-March 2025-Eng",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Financial Stability Report-March 2025-Eng.json",
+          "chunks": 368
+        },
+        {
+          "document_id": "IN_JUL_2025 EN",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/IN_JUL_2025 EN.json",
+          "chunks": 16
+        },
+        {
+          "document_id": "Monetary Policy Report  Q1 2025 (1)",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Monetary Policy Report  Q1 2025 (1).json",
+          "chunks": 141
+        },
+        {
+          "document_id": "Monthly Statistical Bulletin  334:0731f8207137",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Monthly Statistical Bulletin  334.json",
+          "chunks": 780
+        },
+        {
+          "document_id": "Vol. 65 No. 2",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Vol. 65 No. 2.json",
+          "chunks": 382
+        }
+      ],
+      "failures": [],
+      "processing_seconds": 204.404,
+      "sha256": "2d45937a393780fd5dab71895432e6564e0c815f13ee7b3db1a21962450c72e6",
+      "validation": {
+        "jsonl_reread": true,
+        "schema_consistent": true,
+        "exact_source_offsets": true,
+        "source_metadata_preserved": true,
+        "full_nonwhitespace_coverage": true,
+        "token_counts_recomputed": true,
+        "unique_chunk_ids_across_strategies": true,
+        "all_input_documents_processed": true
+      }
+    },
+    "fixed_character": {
+      "file": "fixed_character.jsonl",
+      "chunks": 2213,
+      "documents_processed": 29,
+      "per_document": [
+        {
+          "document_id": "2nd_Amendment_to_the_mortgage_finance_regulation",
+          "source": "data/extracted_json/docling_vlm/Circulars/2nd_Amendment_to_the_mortgage_finance_regulation.json",
+          "chunks": 4
+        },
+        {
+          "document_id": "Accepting_subscription_on_behalf_of_other_entities",
+          "source": "data/extracted_json/docling_vlm/Circulars/Accepting_subscription_on_behalf_of_other_entities.json",
+          "chunks": 1
+        },
+        {
+          "document_id": "Account_no_306_306_Egypt_support",
+          "source": "data/extracted_json/docling_vlm/Circulars/Account_no_306_306_Egypt_support.json",
+          "chunks": 1
+        },
+        {
+          "document_id": "Acquisition_Finance_and_Good_will",
+          "source": "data/extracted_json/docling_vlm/Circulars/Acquisition_Finance_and_Good_will.json",
+          "chunks": 7
+        },
+        {
+          "document_id": "Circular_dated_1_July_2026_regarding_rules_governing_banks_investm",
+          "source": "data/extracted_json/docling_vlm/Circulars/Circular_dated_1_July_2026_regarding_rules_governing_banks_investm.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services",
+          "source": "data/extracted_json/docling_vlm/Circulars/Circular_dated_1_September_2025_regarding_Points_of_Presence_Regulations_for_Banking_Services.json",
+          "chunks": 4
+        },
+        {
+          "document_id": "Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives",
+          "source": "data/extracted_json/docling_vlm/Circulars/Circular_dated_5_March_2017_regarding_amending_some_items_of_the_SMEs_initiatives.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "test_01",
+          "source": "data/extracted_json/docling_vlm/Circulars/test_01.json",
+          "chunks": 23
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_20_أغسطس_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_20_أغسطس_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_21_مايو_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_21_مايو_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_24_سبتمبر_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_24_سبتمبر_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_29_أكتوبر_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_29_أكتوبر_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "بيان_صحفي_لجنة_السياسة_النقدية_9_يوليو_2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/Arabic/بيان_صحفي_لجنة_السياسة_النقدية_9_يوليو_2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 20 August 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 20 August 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 21 May 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 21 May 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 24 September 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 24 September 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 29 October 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 29 October 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "MPC Press Release - 9 July 2026",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Committee/English/MPC Press Release - 9 July 2026.json",
+          "chunks": 3
+        },
+        {
+          "document_id": "_____±___± _§___§_³_____±_§_± _§_____§____ - ___§_±_³ 2025",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/_____±___± _§___§_³_____±_§_± _§_____§____ - ___§_±_³ 2025.json",
+          "chunks": 285
+        },
+        {
+          "document_id": "___¬___¯ 64 _±____ 4 - Updated",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/___¬___¯ 64 _±____ 4 - Updated.json",
+          "chunks": 293
+        },
+        {
+          "document_id": "INF_Sep 2026 AR (2)",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/INF_Sep 2026 AR (2).json",
+          "chunks": 10
+        },
+        {
+          "document_id": "Monthly Statistical Bulletin  334:3bd110c5e9b2",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/Monthly Statistical Bulletin  334.json",
+          "chunks": 368
+        },
+        {
+          "document_id": "تقرير-السياسة-النقدية---الربع-الثالث-من-عام-2025",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/Arabic/تقرير-السياسة-النقدية---الربع-الثالث-من-عام-2025.json",
+          "chunks": 107
+        },
+        {
+          "document_id": "External Position 87",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/External Position 87.json",
+          "chunks": 88
+        },
+        {
+          "document_id": "Financial Stability Report-March 2025-Eng",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Financial Stability Report-March 2025-Eng.json",
+          "chunks": 304
+        },
+        {
+          "document_id": "IN_JUL_2025 EN",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/IN_JUL_2025 EN.json",
+          "chunks": 9
+        },
+        {
+          "document_id": "Monetary Policy Report  Q1 2025 (1)",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Monetary Policy Report  Q1 2025 (1).json",
+          "chunks": 90
+        },
+        {
+          "document_id": "Monthly Statistical Bulletin  334:0731f8207137",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Monthly Statistical Bulletin  334.json",
+          "chunks": 369
+        },
+        {
+          "document_id": "Vol. 65 No. 2",
+          "source": "data/extracted_json/docling_vlm/Monetary Policy Inflation/English/Vol. 65 No. 2.json",
+          "chunks": 214
+        }
+      ],
+      "failures": [],
+      "processing_seconds": 3.31,
+      "sha256": "16662702d230902d9e3572d66a4231e26667eab5c4b6da0132df6d61c903c9ac",
+      "validation": {
+        "jsonl_reread": true,
+        "schema_consistent": true,
+        "exact_source_offsets": true,
+        "source_metadata_preserved": true,
+        "full_nonwhitespace_coverage": true,
+        "token_counts_recomputed": true,
+        "unique_chunk_ids_across_strategies": true,
+        "all_input_documents_processed": true
+      }
+    }
+  },
+  "loaded_documents": 29,
+  "input_files_unchanged": true,
+  "complete": true
+}
