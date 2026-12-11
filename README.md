@@ -90,7 +90,7 @@ python -m unittest discover -s tests -v
 We trained a budget-aware 3-arm query router (`Qwen/Qwen3-0.6B-Base` + LoRA) to dynamically pick the best retrieval arm per query using the reward objective:
 
 ```math
-\text{reward}_i = (1 - \lambda)\cdot\text{nDCG@5}_i + \lambda\cdot(1 - \text{latency}^{\text{norm}}_i), \quad \lambda = 0.1,\; T = 0.1
+\text{reward}_i = (1 - \lambda)\cdot\text{nDCG@5}_i + \lambda\cdot(1 - \text{latency}^{\text{norm}}_i)
 ```
 
 ### Retrieval Pipeline Settings (Shared Across Both Stages)
@@ -102,7 +102,7 @@ We trained a budget-aware 3-arm query router (`Qwen/Qwen3-0.6B-Base` + LoRA) to 
 
 ### Stage 1 — Financial Pre-Training (Hugging Face Corpus)
 * **Corpus & Data:** `9,562` pages and `13,586` English financial queries across `finreport`, `finslides`, `finqa`, and `convfinqa` (`10,872` train / `1,357` val / `1,357` test, `seed = 42`), indexed in Qdrant (`finroute_hf_test`) and BM25.
-* **Training:** `3` epochs, `lr = 1e-4`, batch size `8` (`grad_accum = 2`), cosine scheduler.
+* **Training:** `3` epochs, `lr = 1e-4`, `lambda = 0.1`, `T = 0.1`, batch size `8` (`grad_accum = 2`), cosine scheduler.
 * **Test Results (`n = 1,357`):**
 
 | System | Type | NDCG | MRR | Recall@5 | Latency (s) | P95 (s) | P99 (s) |
@@ -116,19 +116,66 @@ We trained a budget-aware 3-arm query router (`Qwen/Qwen3-0.6B-Base` + LoRA) to 
 
 ### Stage 2 (Exp 1) — Continual Fine-Tuning on Bilingual GP Corpus
 * **Corpus & Data:** `3,785` structure-aware chunks (`finroute/contextual retrieval/chunked/dataset_structure_aware.baseline.jsonl`) indexed in Qdrant (`finroute_chunks`) and BM25, profiled on `488` Arabic + English GP queries (`152` `circulars`, `174` `inflation_ar`, `162` `inflation_en`; `392` train / `48` val / `48` test, `seed = 42`).
-* **Training:** Continual fine-tuning from Stage 1 LoRA + classifier (`6` epochs, `lr = 3e-5`, batch size `8`, `grad_accum = 2`; validation peaked at Epoch 2).
+* **Training:** Continual fine-tuning from Stage 1 LoRA + classifier (`6` epochs, `lr = 3e-5`, `lambda = 0.1`, `T = 0.1`, batch size `8`, `grad_accum = 2`; validation peaked at Epoch 2).
 * **Test Results (`n = 48`):**
 
 | System | Type | NDCG | MRR | Recall@5 | Latency (s) | P95 (s) | P99 (s) |
 |---|---|---:|---:|---:|---:|---:|---:|
 | RetrievalRouter (Stage 1 Zero-Shot) | Selection | 0.6324 | 0.5771 | 0.8125 | 0.0556 | 0.0633 | 0.0639 |
-| **RetrievalRouter (Stage 2 Fine-Tuned)** | Selection | **0.6977** | **0.6474** | **0.8542** | 0.0479 | 0.0614 | 0.0629 |
+| **RetrievalRouter (Stage 2 Exp 1)** | Selection | **0.6977** | **0.6474** | **0.8542** | 0.0479 | 0.0614 | 0.0629 |
 | Hybrid | Base Pipeline | 0.7773 | 0.7090 | 0.9792 | 0.0856 | 0.0978 | 0.1002 |
 | BM25 | Base Pipeline | 0.7525 | 0.7025 | 0.9167 | 0.0290 | 0.0403 | 0.0451 |
 | Dense | Base Pipeline | 0.6444 | 0.5795 | 0.8333 | 0.0460 | 0.0488 | 0.0525 |
 
-* *Observation:* Fine-tuning gained `+0.0653` NDCG over Stage 1 Zero-Shot, while `18.8%` residual `DENSE` routing (`0%` `HYBRID` under `lambda = 0.1`) kept Stage 2 below static `BM25` and `Hybrid`. Follow-up ablations (`2-arm BM25 vs HYBRID`, `lambda = 0.01`, `5-fold CV`) are prepared in [stage2_gp_ablation_kaggle.ipynb](finroute/notebooks/stage2_gp_ablation_kaggle.ipynb).
+* *Observation:* Fine-tuning gained `+0.0653` NDCG over Stage 1 Zero-Shot, but `lambda = 0.1` suppressed `HYBRID` (`0%` routed) while `18.8%` residual `DENSE` routing kept Exp 1 below static `BM25` and `Hybrid`.
 * **Artifacts:** [router_3arm_stage2_exp1.yaml](finroute/configs/experiments/router_3arm_stage2_exp1.yaml), [gp_stage2_queries.json](finroute/data/benchmarks/gp_stage2_queries.json), [stage2_gp_finetuning_kaggle.ipynb](finroute/notebooks/stage2_gp_finetuning_kaggle.ipynb)
+
+### Stage 2 (Exp 2) — Tuned Hyperparameters: From Scratch vs. Stage 1 Continual FT
+* **Data:** Same `392` train / `48` val / `48` test split (`seed = 42`) from `stage2_gp_3arms.xlsx`.
+* **Training:** Lowered `lambda = 0.01`, sharpened target distribution `T = 0.05`, `lr = 5e-5`, batch size `8` (`grad_accum = 2`), comparing:
+  * **`b1` (From Scratch):** Fresh LoRA on `Qwen/Qwen3-0.6B-Base`, `ARM_NAMES = [BM25, HYBRID, DENSE]`, `3` epochs.
+  * **`b2` (Stage 1 → Stage 2):** Continual FT from Stage 1 adapter, `ARM_NAMES = [DENSE, BM25, HYBRID]`, `2` epochs.
+* **Test Results (`n = 48`):**
+
+| System | Type | NDCG | MRR | Recall@5 | Latency (s) | P95 (s) | P99 (s) | Routing (`BM25 / HYB / DENSE`) |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| Hybrid | Base Pipeline | 0.7773 | 0.7090 | 0.9792 | 0.0856 | 0.0978 | 0.1002 | `0.0 / 100.0 / 0.0` |
+| **RetrievalRouter (`b1` Scratch)** | Selection | **0.7733** | **0.7134** | **0.9583** | 0.0706 | 0.1085 | 0.1119 | `43.8 / 41.7 / 14.6` |
+| BM25 | Base Pipeline | 0.7525 | 0.7025 | 0.9167 | 0.0290 | 0.0403 | 0.0451 | `100.0 / 0.0 / 0.0` |
+| RetrievalRouter (`b2` Stage 1→2) | Selection | 0.7057 | 0.6545 | 0.8750 | 0.0460 | 0.0602 | 0.0793 | `93.8 / 2.1 / 4.2` |
+| Dense | Base Pipeline | 0.6444 | 0.5795 | 0.8333 | 0.0460 | 0.0488 | 0.0525 | `0.0 / 0.0 / 100.0` |
+
+* **Artifacts:** [router_3arm_stage2_exp2.yaml](finroute/configs/experiments/router_3arm_stage2_exp2.yaml), [stage2_gp_3arm_exp2_exp3_kaggle.ipynb](finroute/notebooks/stage2_gp_3arm_exp2_exp3_kaggle.ipynb)
+
+### Stage 2 (Exp 3) — 5-Fold Cross-Validation From Scratch (`n = 488` Out-of-Fold)
+* **Data & Evaluation:** `StratifiedKFold(n_splits=5, shuffle=True, random_state=42)` stratified by `DATASET` (`3` train / `1` val / `1` test folds per split), collecting all `488` strictly unseen out-of-fold predictions.
+* **Training:** Same winning `b1` settings (`Qwen/Qwen3-0.6B-Base` fresh LoRA, `ARM_NAMES = [BM25, HYBRID, DENSE]`, `lambda = 0.01`, `T = 0.05`, `3` epochs, `lr = 5e-5`).
+* **Out-of-Fold Results (`n = 488`):**
+
+| System | Type | NDCG | MRR | Recall@5 | Latency (s) | P95 (s) | P99 (s) | Routing (`BM25 / HYB / DENSE`) |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| BM25 | Base Pipeline | 0.7731 | 0.7292 | 0.9098 | 0.0295 | 0.0429 | 0.0478 | `100.0 / 0.0 / 0.0` |
+| Hybrid | Base Pipeline | 0.7570 | 0.7131 | 0.9037 | 0.0876 | 0.1001 | 0.1063 | `0.0 / 100.0 / 0.0` |
+| **RetrievalRouter (`c1` 5-Fold CV)** | Selection | **0.7396** | **0.6993** | **0.8770** | 0.0614 | 0.1096 | 0.1201 | `61.3 / 25.2 / 13.5` |
+| Dense | Base Pipeline | 0.6547 | 0.6210 | 0.7705 | 0.0464 | 0.0499 | 0.0596 | `0.0 / 0.0 / 100.0` |
+
+* **By Language (`c1`, `n = 488`):** Arabic (`n = 323`): `NDCG = 0.7621`, `MRR = 0.7151`, `Recall@5 = 0.9102`, `Latency = 0.0557s` | English (`n = 165`): `NDCG = 0.6955`, `MRR = 0.6684`, `Recall@5 = 0.8121`, `Latency = 0.0726s`.
+* **Artifacts:** [router_3arm_stage2_exp3_cv5.yaml](finroute/configs/experiments/router_3arm_stage2_exp3_cv5.yaml), [stage2_gp_3arm_exp2_exp3_kaggle.ipynb](finroute/notebooks/stage2_gp_3arm_exp2_exp3_kaggle.ipynb)
+
+### Stage 2 Cross-Experiment Comparison & Summary (All 3-Arm Runs)
+
+| Stage 2 Run | Initialization & Key Settings | Eval Set | NDCG | MRR | Recall@5 | Latency (s) |
+|---|---|---|---:|---:|---:|---:|
+| Stage 1 Zero-Shot | Stage 1 adapter (no GP training) | `n = 48` | 0.6324 | 0.5771 | 0.8125 | 0.0556 |
+| Exp 1 (Continual FT) | Stage 1 → Stage 2 (`λ=0.1, T=0.1, 6ep, lr=3e-5`) | `n = 48` | 0.6977 | 0.6474 | 0.8542 | 0.0479 |
+| Exp 2 — `b2` (Tuned FT) | Stage 1 → Stage 2 (`λ=0.01, T=0.05, 2ep, lr=5e-5`) | `n = 48` | 0.7057 | 0.6545 | 0.8750 | 0.0460 |
+| **Exp 2 — `b1` (Scratch)** | **From scratch (`λ=0.01, T=0.05, 3ep, lr=5e-5`)** | **`n = 48`** | **0.7733** | **0.7134** | **0.9583** | 0.0706 |
+| **Exp 3 — `c1` (5-Fold CV)** | **From scratch (`λ=0.01, T=0.05, 3ep, lr=5e-5`)** | **`n = 488` OOF** | **0.7396** | **0.6993** | **0.8770** | 0.0614 |
+
+**Key Takeaways:**
+1. **Hyperparameter tuning (`λ = 0.01`, `T = 0.05`, `2–3` epochs, `lr = 5e-5`)** improved Stage 1 continual fine-tuning across every metric (`0.6977 → 0.7057` NDCG, `66.7% → 75.0%` Pick-Best Acc), cut `DENSE` over-routing from `18.8%` to `4.2%`, and prevented post-Epoch-2 overfitting.
+2. **Direct bilingual training from `Qwen/Qwen3-0.6B-Base` (`b1 = 0.7733`) substantially outperformed Stage 1 continual FT (`b2 = 0.7057`)** because Stage 1 was trained exclusively on English HF queries whereas ~`67%` of the GP benchmark is Arabic.
+3. **5-Fold CV (`c1 = 0.7396` across all `488` queries)** reveals why routing on the current 3 arms has limited headroom: `BM25` is already both the fastest (`29.5 ms`) and highest-scoring static arm (`0.7731`), while standalone `DENSE` (`0.6547`) strictly wins on only `5.1%` (`25/488`) of queries (and `19.1%` `DENSE` routing on `inflation_en` pulled English NDCG to `0.6955` vs Arabic `0.7621`). Future work should introduce a genuinely higher-accuracy, slower 3rd arm (e.g., `HYBRID + Reranker`) and expand the bilingual training set to create a clearer accuracy-vs-latency frontier.
 
 ---
 
